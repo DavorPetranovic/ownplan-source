@@ -1,0 +1,18 @@
+{
+  "fixture": 1,
+  "port": "polygon-triangulation-2d@1",
+  "id": "real/stress-medium/scene2d-Walls2D-buildFill/e4b2cf4a",
+  "tier": "s",
+  "tags": ["real","synthetic","callsite:src/render/scene2d/Walls2D.tsx#buildFill","mirrored"],
+  "source": {"kind":"model","model":"stress-medium","file":"scripts/examples/block-fixtures.ts","generator":"scripts/examples/block-fixtures.ts","seed":1,"site":"src/render/scene2d/Walls2D.tsx#buildFill"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "rings": [
+      [[29850,19900],[29850,-8000],[29750,-8000],[29750,19900]]
+    ]
+  }
+}

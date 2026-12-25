@@ -1,0 +1,21 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "robust/collinear/opening-strip-33deg",
+  "tier": "s",
+  "tags": ["robust","cat:collinear","app-shape","callsite:src/core/wall/mesh.ts#intersectRings"],
+  "source": {"kind":"hand","model":"robust:polygon-boolean-2d","generator":"lab/robust/polygon-boolean-2d.ts"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":{"union":18000820000,"intersection":180000,"difference":820000,"xor":18000640000}},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "subject": [
+      {"outer":[[0,0],[4193.35283972712,2723.1951750751355],[4084.4250327241148,2890.92928866422],[-108.92780700300541,167.7341135890848]],"holes":[]}
+    ],
+    "clip": [
+      {"outer":[[5447396.754831805,-8386052.112612223],[5448151.558342956,-8385561.9374807095],[-5444629.141957585,8387849.421427772],[-5445383.945468736,8387359.246296259]],"holes":[]}
+    ]
+  }
+}

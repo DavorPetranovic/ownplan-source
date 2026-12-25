@@ -1,0 +1,7 @@
+/* Plan display by storey (PlanDisplayRulesDialog.tsx): one compact row per rule. */
+.pdr-sheet { width: min(460px, calc(100vw - 32px)); }
+.pdr-row select { flex: 1 1 0; }
+.pdr-row .param-del { flex: 0 0 auto; padding: 2px 6px; font-size: 12px; }
+.pdr-to { flex: 0 0 auto; color: var(--muted); font-size: 12px; }
+/* The Properties card: the rules as one line (Edit rules… opens the list). */
+.pdr-summary { flex: 1 1 0; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }

@@ -1,0 +1,21 @@
+{
+  "fixture": 1,
+  "port": "polygon-triangulation-2d@1",
+  "id": "robust/collinear/aligned-windows",
+  "tier": "s",
+  "tags": ["robust","cat:collinear"],
+  "source": {"kind":"hand","model":"robust:polygon-triangulation-2d","generator":"lab/robust/polygon-triangulation-2d.ts"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":1500000},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "rings": [
+      [[0,0],[6000,0],[6000,300],[0,300]],
+      [[500,200],[1500,200],[1500,100],[500,100]],
+      [[1500,200],[2500,200],[2500,100],[1500,100]],
+      [[3000,200],[4000,200],[4000,100],[3000,100]]
+    ]
+  }
+}

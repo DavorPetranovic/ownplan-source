@@ -1,0 +1,18 @@
+{
+  "fixture": 1,
+  "port": "polygon-triangulation-2d@1",
+  "id": "harvest/harvest-wall/mesh-extrude-addCaps/46906010",
+  "tier": "s",
+  "tags": ["harvest","callsite:src/core/mesh/extrude.ts#addCaps"],
+  "source": {"kind":"harvest","model":"harvest:wall","file":"tests/wall.test.ts","site":"src/core/mesh/extrude.ts#addCaps"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "rings": [
+      [[0,-100],[1100,-100],[1100,1000],[900,1000],[900,100],[0,100]]
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "fixture": 1,
+  "port": "polygon-triangulation-2d@1",
+  "id": "robust/survey/wall-band-l~mga",
+  "tier": "s",
+  "tags": ["robust","cat:survey","app-shape","metamorphic:translate"],
+  "source": {"kind":"generator","model":"robust:polygon-triangulation-2d","generator":"lab/robust/polygon-triangulation-2d.ts","params":{"base":"robust/collinear/wall-band-l","transform":{"kind":"translate","dx":300000000,"dy":6250000000}}},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":1760000},
+  "tolerance": {},
+  "knownDefect": {},
+  "metamorphic": {"base":"robust/collinear/wall-band-l","transform":{"kind":"translate","dx":300000000,"dy":6250000000}},
+  "input": {
+    "rings": [
+      [[300000000,6250000000],[300002500,6250000000],[300005000,6250000000],[300005000,6250000200],[300000200,6250000200],[300000200,6250002000],[300000200,6250004000],[300000000,6250004000],[300000000,6250002000]]
+    ]
+  }
+}

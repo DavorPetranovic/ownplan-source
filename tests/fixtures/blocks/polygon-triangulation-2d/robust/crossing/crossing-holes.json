@@ -1,0 +1,20 @@
+{
+  "fixture": 1,
+  "port": "polygon-triangulation-2d@1",
+  "id": "robust/crossing/crossing-holes",
+  "tier": "s",
+  "tags": ["robust","cat:crossing","invalid-input"],
+  "source": {"kind":"hand","model":"robust:polygon-triangulation-2d","generator":"lab/robust/polygon-triangulation-2d.ts"},
+  "expect": "may-fail",
+  "requires": [],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "rings": [
+      [[0,0],[10,0],[10,10],[0,10]],
+      [[2,6],[6,6],[6,2],[2,2]],
+      [[4,8],[8,8],[8,4],[4,4]]
+    ]
+  }
+}

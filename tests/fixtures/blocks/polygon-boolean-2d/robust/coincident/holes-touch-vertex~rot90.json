@@ -1,0 +1,22 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "robust/coincident/holes-touch-vertex~rot90",
+  "tier": "s",
+  "tags": ["robust","cat:coincident","metamorphic:rotate90"],
+  "source": {"kind":"generator","model":"robust:polygon-boolean-2d","generator":"lab/robust/polygon-boolean-2d.ts","params":{"base":"robust/coincident/holes-touch-vertex","transform":{"kind":"rotate90","k":1}}},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":{"union":910000,"intersection":210000,"difference":610000,"xor":700000}},
+  "tolerance": {},
+  "knownDefect": {},
+  "metamorphic": {"base":"robust/coincident/holes-touch-vertex","transform":{"kind":"rotate90","k":1}},
+  "input": {
+    "subject": [
+      {"outer":[[0,0],[0,1000],[-1000,1000],[-1000,0]],"holes":[[[-500,200],[-500,500],[-200,500],[-200,200]],[[-800,500],[-800,800],[-500,800],[-500,500]]]}
+    ],
+    "clip": [
+      {"outer":[[0,400],[0,700],[-1000,700],[-1000,400]],"holes":[]}
+    ]
+  }
+}

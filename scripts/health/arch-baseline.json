@@ -1,0 +1,9 @@
+{
+  "upwardImports": 8,
+  "valueCycles": 6,
+  "valueCycleFiles": 16,
+  "corePurity": 0,
+  "filesOver1000": 22,
+  "storeLines": 3808,
+  "workerLines": 2041
+}

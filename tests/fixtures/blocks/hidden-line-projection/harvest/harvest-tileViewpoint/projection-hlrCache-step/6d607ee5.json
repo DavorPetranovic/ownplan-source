@@ -1,0 +1,19 @@
+{
+  "fixture": 1,
+  "port": "hidden-line-projection@1",
+  "id": "harvest/harvest-tileViewpoint/projection-hlrCache-step/6d607ee5",
+  "tier": "s",
+  "tags": ["harvest","callsite:src/render/projection/hlrCache.ts#step"],
+  "source": {"kind":"harvest","model":"harvest:tileViewpoint","file":"tests/tileViewpoint.test.ts","site":"src/render/projection/hlrCache.ts#step"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "mode": "plan",
+    "meshes": [
+      {"positions":{"$f32":"AAAAAAAAAAAAAAAAAAB6RQAAAAAAAAAAAAB6RQAAekQAAAAAAAAAAAAAekQAAAAAAAAAAAAAAAAAgDtFAAB6RQAAAAAAgDtFAAB6RQAAekQAgDtFAAAAAAAAekQAgDtFAAAAAAAAAAAAAAAAAAB6RQAAAAAAAAAAAAB6RQAAekQAAAAAAAAAAAAAekQAAAAAAAAAAAAAAAAAgDtFAAB6RQAAAAAAgDtFAAB6RQAAekQAgDtFAAAAAAAAekQAgDtF"},"indices":{"$u32":"AgAAAAAAAAADAAAABgAAAAcAAAAEAAAAAAAAAAIAAAABAAAABAAAAAUAAAAGAAAACAAAAAkAAAANAAAACAAAAA0AAAAMAAAACQAAAAoAAAAOAAAACQAAAA4AAAANAAAACgAAAAsAAAAPAAAACgAAAA8AAAAOAAAACwAAAAgAAAAMAAAACwAAAAwAAAAPAAAA"}}
+    ]
+  }
+}

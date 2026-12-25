@@ -1,0 +1,18 @@
+{
+  "fixture": 1,
+  "port": "polygon-triangulation-2d@1",
+  "id": "real/stress-medium/scene2d-Faces2D-buildFaceGeometry/2f19d20c",
+  "tier": "s",
+  "tags": ["real","synthetic","callsite:src/render/scene2d/Faces2D.tsx#buildFaceGeometry","mirrored"],
+  "source": {"kind":"model","model":"stress-medium","file":"scripts/examples/block-fixtures.ts","generator":"scripts/examples/block-fixtures.ts","seed":1,"site":"src/render/scene2d/Faces2D.tsx#buildFaceGeometry"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "rings": [
+      [[11726.742844658844,10921.278171049875],[13042.312513759305,11400.10637170537],[13269.104028817108,10777.001805159403],[11953.534359716838,10298.173604503469]]
+    ]
+  }
+}

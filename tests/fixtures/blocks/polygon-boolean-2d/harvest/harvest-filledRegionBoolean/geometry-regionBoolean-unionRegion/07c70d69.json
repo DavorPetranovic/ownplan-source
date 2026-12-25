@@ -1,0 +1,21 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "harvest/harvest-filledRegionBoolean/geometry-regionBoolean-unionRegion/07c70d69",
+  "tier": "s",
+  "tags": ["harvest","callsite:src/core/geometry/regionBoolean.ts#unionRegion","op:union"],
+  "source": {"kind":"harvest","model":"harvest:filledRegionBoolean","file":"tests/filledRegionBoolean.test.ts","site":"src/core/geometry/regionBoolean.ts#unionRegion","op":"union"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "subject": [
+      {"outer":[[0,0],[100,0],[100,100],[0,100]],"holes":[]}
+    ],
+    "clip": [
+      {"outer":[[300,300],[310,300],[310,310],[300,310]],"holes":[]}
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "real/stress-medium/wall-mesh-layerCells/40eeae0e",
+  "tier": "s",
+  "tags": ["real","synthetic","callsite:src/core/wall/mesh.ts#layerCells","op:difference","op:intersection"],
+  "source": {"kind":"model","model":"stress-medium","file":"scripts/examples/block-fixtures.ts","generator":"scripts/examples/block-fixtures.ts","seed":1,"site":"src/core/wall/mesh.ts#layerCells","op":"difference,intersection"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "subject": [
+      {"outer":[[29750,25800],[29750,23900],[29850,23900],[29850,25800]],"holes":[]}
+    ],
+    "clip": [
+      {"outer":[[29750,25750],[29750,23900],[29850,23900],[29850,25850]],"holes":[]}
+    ]
+  }
+}

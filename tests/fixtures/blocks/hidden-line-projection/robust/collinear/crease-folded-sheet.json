@@ -1,0 +1,19 @@
+{
+  "fixture": 1,
+  "port": "hidden-line-projection@1",
+  "id": "robust/collinear/crease-folded-sheet",
+  "tier": "s",
+  "tags": ["robust","cat:collinear","probe:creaseAngleDeg"],
+  "source": {"kind":"hand","generator":"lab/robust/hidden-line-projection.ts"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "mode": "plan",
+    "meshes": [
+      {"positions":{"$f32":"AAAAAAAAAAAAAAAAAAAAAACAO0UAAAAAAAB6RAAAAAAAAAAAAAB6RACAO0UAAAAAbMHcRAAAAABosiBEbMHcRACAO0VosiBEEIksRQAAAACWkAZEEIksRQCAO0WWkAZEJ1tWRQAAAADtLKBEJ1tWRQCAO0XtLKBEwr6JRQAAAADBL4ZEwr6JRQCAO0XBL4ZE"},"indices":{"$u32":"AAAAAAIAAAADAAAAAAAAAAMAAAABAAAAAgAAAAQAAAAFAAAAAgAAAAUAAAADAAAABAAAAAYAAAAHAAAABAAAAAcAAAAFAAAABgAAAAgAAAAJAAAABgAAAAkAAAAHAAAACAAAAAoAAAALAAAACAAAAAsAAAAJAAAA"}}
+    ]
+  }
+}

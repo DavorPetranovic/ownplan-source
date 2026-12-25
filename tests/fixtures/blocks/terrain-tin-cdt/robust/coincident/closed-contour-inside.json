@@ -1,0 +1,38 @@
+{
+  "fixture": 1,
+  "port": "terrain-tin-cdt@1",
+  "id": "robust/coincident/closed-contour-inside",
+  "tier": "s",
+  "tags": ["robust","cat:coincident","exterior:drop","closed-contour"],
+  "source": {"kind":"hand","model":"robust:terrain-tin-cdt","generator":"lab/robust/terrain-tin-cdt.ts"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":84000000},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "points": [
+      [0,0],
+      [10000,0],
+      [10000,10000],
+      [0,10000],
+      [3000,3000],
+      [7000,3000],
+      [7000,7000],
+      [3000,7000],
+      [5000,5000]
+    ],
+    "edges": [
+      [0,1],
+      [1,2],
+      [2,3],
+      [3,0],
+      [4,5],
+      [5,6],
+      [6,7],
+      [7,4]
+    ],
+    "delaunay": true,
+    "exterior": "drop"
+  }
+}

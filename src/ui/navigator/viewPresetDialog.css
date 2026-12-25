@@ -1,0 +1,26 @@
+/* The view preset dialog (ViewPresetDialog.tsx): compact label / value rows. */
+.vpd-sheet {
+  width: min(360px, calc(100vw - 32px)); background: var(--panel); border: 1px solid var(--border);
+  border-radius: var(--ui-radius-lg); box-shadow: var(--shadow-lg); padding: 10px 12px 10px;
+  font-size: var(--ui-font-sm); color: var(--text); align-self: flex-start; margin-top: 8vh; outline: none;
+}
+.vpd-head { display: flex; align-items: center; gap: 6px; margin-bottom: 8px; }
+.vpd-head b { font-size: 13px; }
+.vpd-grow { flex: 1; }
+.vpd-x {
+  width: 22px; height: 22px; border: 0; border-radius: 4px; background: transparent; color: var(--muted);
+  font-size: 16px; line-height: 1; cursor: pointer;
+}
+.vpd-x:hover { background: var(--panel-2); color: var(--text); }
+.vpd-row { display: flex; align-items: center; gap: 6px; height: var(--ui-row-h); margin-bottom: 4px; }
+.vpd-l { flex: 0 0 92px; color: var(--muted); font-size: 12px; }
+.vpd-row input[type='text'], .vpd-row select {
+  flex: 1; min-width: 0; height: 22px; border: 1px solid var(--border); border-radius: 4px; background: var(--panel);
+  font: inherit; font-size: 12px; color: var(--text); padding: 0 6px;
+}
+.vpd-row input[type='text']:focus, .vpd-row select:focus { outline: none; border-color: var(--accent); }
+.vpd-sw {
+  flex: 0 0 22px; width: 22px; height: 22px; padding: 0; border: 1px solid var(--border); border-radius: 4px;
+  background: none; cursor: pointer;
+}
+.vpd-use { margin-top: 8px; font-size: var(--ui-font-xs); color: var(--muted); }

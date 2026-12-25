@@ -1,0 +1,21 @@
+{
+  "fixture": 1,
+  "port": "polygon-triangulation-2d@1",
+  "id": "robust/coincident/holes-sharing-edge~ring-reverse",
+  "tier": "s",
+  "tags": ["robust","cat:coincident","metamorphic:ring-reverse"],
+  "source": {"kind":"generator","model":"robust:polygon-triangulation-2d","generator":"lab/robust/polygon-triangulation-2d.ts","params":{"base":"robust/coincident/holes-sharing-edge","transform":{"kind":"ring-reverse"}}},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":64},
+  "tolerance": {},
+  "knownDefect": {},
+  "metamorphic": {"base":"robust/coincident/holes-sharing-edge","transform":{"kind":"ring-reverse"}},
+  "input": {
+    "rings": [
+      [[0,10],[10,10],[10,0],[0,0]],
+      [[2,2],[5,2],[5,8],[2,8]],
+      [[5,2],[8,2],[8,8],[5,8]]
+    ]
+  }
+}

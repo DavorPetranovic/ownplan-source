@@ -1,0 +1,21 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "robust/survey/sweep-0",
+  "tier": "s",
+  "tags": ["robust","cat:survey","probe:maxAbsCoordMm","probe:quantumMm","offset:0"],
+  "source": {"kind":"hand","model":"robust:polygon-boolean-2d","generator":"lab/robust/polygon-boolean-2d.ts"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":{"union":1710000,"intersection":250000,"difference":710000,"xor":1460000}},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "subject": [
+      {"outer":[[0,0],[1000,0],[1000,1000],[0,1000]],"holes":[[[200,400],[400,400],[400,200],[200,200]]]}
+    ],
+    "clip": [
+      {"outer":[[500,500],[1500,500],[1500,1500],[500,1500]],"holes":[]}
+    ]
+  }
+}

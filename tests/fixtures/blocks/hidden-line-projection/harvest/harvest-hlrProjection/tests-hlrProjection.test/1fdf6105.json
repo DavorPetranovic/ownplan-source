@@ -1,0 +1,19 @@
+{
+  "fixture": 1,
+  "port": "hidden-line-projection@1",
+  "id": "harvest/harvest-hlrProjection/tests-hlrProjection.test/1fdf6105",
+  "tier": "s",
+  "tags": ["harvest","callsite:tests/hlrProjection.test.ts:38"],
+  "source": {"kind":"harvest","model":"harvest:hlrProjection","file":"tests/hlrProjection.test.ts","site":"tests/hlrProjection.test.ts:38"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "mode": "plan",
+    "meshes": [
+      {"positions":{"$f32":"AAAAAAAAAAAAAAAAAAB6RAAAAAAAAAAAAAB6RAAA+kQAAAAAAAAAAAAA+kQAAAAAAAAAAAAAAAAAgDtFAAB6RAAAAAAAgDtFAAB6RAAA+kQAgDtFAAAAAAAA+kQAgDtFAAAAAAAAAAAAAAAAAAB6RAAAAAAAAAAAAAB6RAAA+kQAAAAAAAAAAAAA+kQAAAAAAAAAAAAAAAAAgDtFAAB6RAAAAAAAgDtFAAB6RAAA+kQAgDtFAAAAAAAA+kQAgDtF"},"indices":{"$u32":"AgAAAAAAAAADAAAABgAAAAcAAAAEAAAAAAAAAAIAAAABAAAABAAAAAUAAAAGAAAACAAAAAkAAAANAAAACAAAAA0AAAAMAAAACQAAAAoAAAAOAAAACQAAAA4AAAANAAAACgAAAAsAAAAPAAAACgAAAA8AAAAOAAAACwAAAAgAAAAMAAAACwAAAAwAAAAPAAAA"}}
+    ]
+  }
+}

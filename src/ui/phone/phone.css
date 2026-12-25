@@ -1,0 +1,97 @@
+/* Ownplan on a phone (PhoneApp.tsx). Every rule stands under .phone or .on-phone: a computer has neither. */
+html.on-phone, .on-phone body { overflow: hidden; overscroll-behavior: none; -webkit-text-size-adjust: 100%; }
+.on-phone body { position: fixed; inset: 0; }
+
+.phone {
+  --ph-l: env(safe-area-inset-left, 0px);
+  --ph-r: env(safe-area-inset-right, 0px);
+  --ph-b: env(safe-area-inset-bottom, 0px);
+  position: fixed; inset: 0 0 auto; height: 100vh; height: 100dvh;
+  display: flex; flex-direction: column; overflow: hidden; background: var(--bg);
+  touch-action: manipulation; -webkit-tap-highlight-color: transparent; -webkit-touch-callout: none; -webkit-user-select: none; user-select: none;
+}
+
+.ph-bar {
+  flex: none; display: flex; align-items: center; min-height: 44px; box-sizing: content-box;
+  padding: env(safe-area-inset-top, 0px) var(--ph-r) 0 var(--ph-l); background: var(--panel); border-bottom: 1px solid var(--border);
+}
+.phone :is(.ph-open, .ph-close, .ph-row, .ph-foot button) { color: var(--text); background: none; border: 0; border-radius: 0; padding: 0; font-size: 15px; }
+.phone :is(.ph-open, .ph-close, .ph-row, .ph-foot button):active { background: var(--panel-2); }
+.phone :is(.ph-open, .ph-close) { flex: none; width: 52px; height: 44px; display: inline-flex; align-items: center; justify-content: center; }
+.phone .ph-open:disabled { opacity: 0.35; }
+.phone .ph-close { font-size: 24px; }
+.ph-title { flex: 1 1 auto; min-width: 0; padding-right: 16px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: 16px; font-weight: 600; }
+.ph-projects .ph-title { padding-left: 16px; }
+
+.ph-work { position: relative; flex: 1 1 auto; min-height: 0; overflow: hidden; }
+.ph-picture, .ph-drawn, .ph-view, .ph-touch { position: absolute; inset: 0; }
+.ph-drawn { isolation: isolate; }
+.ph-drawn, .ph-drawn * { pointer-events: none !important; }
+.ph-touch { z-index: 1; touch-action: none; }
+/* Drawn again at every step of a zoom: too much for a phone. */
+.ph-drawn .sheet-svg { filter: none; }
+.ph-drawn .vt-loading { padding-bottom: calc(28px + var(--ph-b)); }
+.ph-cannot { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; padding: 24px; text-align: center; color: var(--muted); }
+
+.phone .ph-scrim { position: absolute; inset: 0; z-index: 40; width: 100%; border: 0; border-radius: 0; background: rgba(16, 24, 40, 0.35); animation: ph-fade 0.16s ease-out; }
+.ph-drawer {
+  position: absolute; z-index: 41; left: 0; top: 0; bottom: 0; width: min(calc(320px + var(--ph-l)), 86%); display: flex; flex-direction: column;
+  padding: env(safe-area-inset-top, 0px) 0 var(--ph-b) var(--ph-l); background: var(--panel); box-shadow: var(--shadow-lg); animation: ph-in 0.18s ease-out;
+}
+@keyframes ph-in { from { transform: translateX(-100%); } }
+@keyframes ph-fade { from { opacity: 0; } }
+@media (prefers-reduced-motion: reduce) { .ph-drawer, .phone .ph-scrim { animation: none; } }
+.ph-list { flex: 1 1 auto; min-height: 0; overflow-y: auto; overscroll-behavior: contain; touch-action: pan-y; padding-bottom: 12px; }
+.ph-list h2 { margin: 0; padding: 18px 16px 6px; font-size: 18px; font-weight: 600; }
+.ph-list section + section { margin-top: 8px; border-top: 1px solid var(--border); }
+.ph-list h3 { margin: 0; padding: 12px 16px 4px; font-size: 13px; font-weight: 500; color: var(--muted); }
+.ph-list h3 span { margin-right: 6px; }
+.phone .ph-row { display: flex; align-items: center; gap: 12px; width: 100%; min-height: 44px; padding: 6px 16px; text-align: left; line-height: 20px; }
+.ph-row svg { flex: none; width: 18px; height: 18px; color: var(--muted); }
+.ph-no { flex: none; color: var(--muted); font-variant-numeric: tabular-nums; }
+.ph-label { min-width: 0; overflow-wrap: anywhere; }
+.phone .ph-row[aria-current] { background: var(--accent-soft); color: var(--accent); font-weight: 600; }
+.ph-row[aria-current] :is(svg, .ph-no) { color: inherit; }
+.ph-foot { flex: none; display: flex; border-top: 1px solid var(--border); }
+.phone .ph-foot button { flex: 1 1 0; min-width: 0; min-height: 48px; padding: 0 16px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; color: var(--accent); font-weight: 500; }
+
+.ph-projects { position: absolute; inset: 0; z-index: 50; display: flex; flex-direction: column; background: var(--panel); }
+.ph-projects .ph-list { padding: 8px var(--ph-r) calc(12px + var(--ph-b)) var(--ph-l); }
+.ph-error { margin: 0; padding: 12px 16px; color: var(--muted); }
+
+/* The place under the card is kept for the loading display, so the button stays where it is when that goes. */
+.ph-welcome {
+  position: absolute; inset: 0; z-index: 60; display: flex; flex-direction: column; align-items: center; justify-content: safe center; gap: 12px; overflow-y: auto;
+  padding: calc(12px + env(safe-area-inset-top, 0px)) calc(16px + var(--ph-r)) calc(12px + var(--ph-b)) calc(16px + var(--ph-l)); background: rgba(16, 24, 40, 0.35);
+}
+.ph-card { flex: none; width: 100%; max-width: 380px; padding: 20px; background: var(--panel); border-radius: 12px; box-shadow: var(--shadow-lg); font-size: 16px; line-height: 23px; }
+.ph-card h1 { margin: 0 0 8px; font-size: 20px; line-height: 26px; font-weight: 600; }
+.ph-card p { margin: 0 0 8px; }
+.ph-card button { width: 100%; min-height: 46px; margin-top: 8px; border: 0; border-radius: 8px; background: var(--accent); color: #fff; font-size: 16px; font-weight: 600; }
+.ph-card button:active { filter: brightness(0.92); }
+.ph-under { flex: none; width: 100%; max-width: 380px; min-height: 84px; }
+.ph-under > .loading { width: 100%; max-width: none; padding: 14px 16px 16px; font-size: 15px; line-height: 20px; }
+.phone:has(.ph-welcome) .ph-work .loading { opacity: 0; animation: none; }
+
+/* The account window fills the phone: there is nothing to move it over. */
+.phone .float-palette {
+  left: 0 !important; top: 0 !important; width: 100% !important; height: 100% !important; max-width: none; max-height: none; border: 0; border-radius: 0; z-index: 55;
+  padding: env(safe-area-inset-top, 0px) var(--ph-r) var(--ph-b) var(--ph-l); -webkit-user-select: auto; user-select: auto;
+}
+.phone .float-palette-resize { display: none; }
+.phone .float-palette input { font-size: 16px; min-height: 40px; }
+.phone .float-palette .settings-field > span { flex: 0 0 84px; }
+.phone .float-palette .tool-btn { min-height: 44px; justify-content: center; font-size: 16px; border-radius: 8px; }
+.phone .float-palette .settings-field ~ .tool-btn:not(.tool-btn ~ .tool-btn) { background: var(--accent); color: #fff; }
+.phone .float-palette-close { width: 52px; height: 44px; font-size: 24px; }
+
+.ph-mode {
+  position: absolute; bottom: calc(14px + var(--ph-b)); left: 50%; transform: translateX(-50%); z-index: 2;
+  display: flex; padding: 3px; border-radius: 26px; background: var(--panel); box-shadow: 0 2px 14px #0003;
+}
+.ph-mode button {
+  border: none; background: transparent; color: var(--text); border-radius: 22px;
+  height: 44px; padding: 0 17px; font: inherit; font-size: 14px; font-weight: 500; white-space: nowrap;
+}
+.ph-mode button[aria-pressed="true"] { color: var(--panel); background: var(--text); }
+.phone:has(.ph-welcome, .ph-work .loading, .opening-cover) .ph-mode { visibility: hidden; }

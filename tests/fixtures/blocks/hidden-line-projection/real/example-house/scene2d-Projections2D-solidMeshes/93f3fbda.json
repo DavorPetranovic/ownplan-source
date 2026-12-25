@@ -1,0 +1,19 @@
+{
+  "fixture": 1,
+  "port": "hidden-line-projection@1",
+  "id": "real/example-house/scene2d-Projections2D-solidMeshes/93f3fbda",
+  "tier": "s",
+  "tags": ["real","synthetic","callsite:src/render/scene2d/Projections2D.tsx#solidMeshes","mirrored"],
+  "source": {"kind":"model","model":"example-house","file":"scripts/examples/block-fixtures.ts","generator":"scripts/examples/block-fixtures.ts","seed":1,"site":"src/render/scene2d/Projections2D.tsx#solidMeshes"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "mode": "plan",
+    "meshes": [
+      {"positions":{"$f32":"AGCGRqNH90S7fDJG88WERjedGUWRZjRGAOiARqMHJkV2MTVGGhR6RjedGUWRZjRGAOB2RqNH90S7fDJGGhR6RtlUu0TlkjBGAOiARgCAokQAyC9G88WERtlUu0TlkjBGAGCGRiFa9kQA8TJG88WERnYmGUXW2jRGAOiARuKQJUW7pTVGGhR6RnYmGUXW2jRGAOB2RiFa9kQA8TJGGhR6RldnukQqBzFGAOiARn6SoURFPDBG88WERldnukQqBzFGAGCGRqNH90S7fDJG88WERjedGUWRZjRGAOiARqMHJkV2MTVGGhR6RjedGUWRZjRGAOB2RqNH90S7fDJGGhR6RtlUu0TlkjBGAOiARgCAokQAyC9G88WERtlUu0TlkjBGAGCGRiFa9kQA8TJG88WERnYmGUXW2jRGAOiARuKQJUW7pTVGGhR6RnYmGUXW2jRGAOB2RiFa9kQA8TJGGhR6RldnukQqBzFGAOiARn6SoURFPDBG88WERldnukQqBzFG"},"indices":{"$u32":"BgAAAAAAAAAHAAAADgAAAA8AAAAIAAAAAAAAAAIAAAABAAAACAAAAAkAAAAKAAAAAgAAAAQAAAADAAAACgAAAAsAAAAMAAAABAAAAAYAAAAFAAAADAAAAA0AAAAOAAAABgAAAAIAAAAAAAAADgAAAAgAAAAKAAAAAgAAAAYAAAAEAAAACgAAAAwAAAAOAAAAEAAAABEAAAAZAAAAEAAAABkAAAAYAAAAEQAAABIAAAAaAAAAEQAAABoAAAAZAAAAEgAAABMAAAAbAAAAEgAAABsAAAAaAAAAEwAAABQAAAAcAAAAEwAAABwAAAAbAAAAFAAAABUAAAAdAAAAFAAAAB0AAAAcAAAAFQAAABYAAAAeAAAAFQAAAB4AAAAdAAAAFgAAABcAAAAfAAAAFgAAAB8AAAAeAAAAFwAAABAAAAAYAAAAFwAAABgAAAAfAAAA"}}
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "fixture": 1,
+  "port": "hidden-line-projection@1",
+  "id": "robust/collinear/box-on-box-same-footprint~shuffle7",
+  "tier": "s",
+  "tags": ["robust","cat:collinear","metamorphic"],
+  "source": {"kind":"generator","generator":"lab/robust/hidden-line-projection.ts"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "metamorphic": {"base":"robust/collinear/box-on-box-same-footprint","transform":{"kind":"shuffle-pieces","seed":7}},
+  "input": {
+    "mode": "plan",
+    "meshes": [
+      {"positions":{"$f32":"AAAAAAAAAAAAAHpEAAB6RAAAAAAAAHpEAAB6RAAAekQAAHpEAAAAAAAAekQAAHpEAAAAAAAAAAAAAPpEAAB6RAAAAAAAAPpEAAB6RAAAekQAAPpEAAAAAAAAekQAAPpE"},"indices":{"$u32":"AAAAAAIAAAABAAAAAAAAAAMAAAACAAAABAAAAAUAAAAGAAAABAAAAAYAAAAHAAAAAAAAAAEAAAAFAAAAAAAAAAUAAAAEAAAAAQAAAAIAAAAGAAAAAQAAAAYAAAAFAAAAAgAAAAMAAAAHAAAAAgAAAAcAAAAGAAAAAwAAAAAAAAAEAAAAAwAAAAQAAAAHAAAA"}},
+      {"positions":{"$f32":"AAAAAAAAAAAAAAAAAAB6RAAAAAAAAAAAAAB6RAAAekQAAAAAAAAAAAAAekQAAAAAAAAAAAAAAAAAAHpEAAB6RAAAAAAAAHpEAAB6RAAAekQAAHpEAAAAAAAAekQAAHpE"},"indices":{"$u32":"AAAAAAIAAAABAAAAAAAAAAMAAAACAAAABAAAAAUAAAAGAAAABAAAAAYAAAAHAAAAAAAAAAEAAAAFAAAAAAAAAAUAAAAEAAAAAQAAAAIAAAAGAAAAAQAAAAYAAAAFAAAAAgAAAAMAAAAHAAAAAgAAAAcAAAAGAAAAAwAAAAAAAAAEAAAAAwAAAAQAAAAHAAAA"}}
+    ]
+  }
+}

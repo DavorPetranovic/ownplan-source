@@ -1,0 +1,21 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "real/stress-medium/schedule-surfaces-bool/e1a0229c",
+  "tier": "s",
+  "tags": ["real","synthetic","callsite:src/core/schedule/surfaces.ts#bool","op:union"],
+  "source": {"kind":"model","model":"stress-medium","file":"scripts/examples/block-fixtures.ts","generator":"scripts/examples/block-fixtures.ts","seed":1,"site":"src/core/schedule/surfaces.ts#bool","op":"union"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "subject": [
+      {"outer":[[400,300],[4450,300],[4489.018064403226,303.842943919353],[4526.536686473019,315.22409349774114],[4561.114046603921,333.7060775394893],[4591.421356237312,358.5786437626889],[4616.293922460511,388.8859533960783],[4634.775906502258,423.4633135269813],[4646.157056080647,460.9819355967741],[4650,500],[4650,900],[400,900]],"holes":[]}
+    ],
+    "clip": [
+      {"outer":[[1853.5343597168373,1298.1736045034684],[1880.895971182891,1222.9981948405955],[3196.465640283163,1701.8263954965316],[3169.1040288171093,1777.0018051594045]],"holes":[]}
+    ]
+  }
+}

@@ -1,0 +1,1295 @@
+{
+  "format": "cad-d-project",
+  "version": 80,
+  "activeSpaceId": "space_model",
+  "spaceOrder": [
+    "space_model"
+  ],
+  "spaces": {
+    "space_model": {
+      "id": "space_model",
+      "name": "Model",
+      "kind": "2d3d"
+    }
+  },
+  "models": {
+    "space_model": {
+      "version": 80,
+      "edges": {
+        "edge_mwogxdgk_2": {
+          "id": "edge_mwogxdgk_2",
+          "start": [
+            2000,
+            5000
+          ],
+          "end": [
+            13000,
+            5000
+          ],
+          "profileId": "profile_mwogxdgk_1"
+        },
+        "edge_mwogxdgk_3": {
+          "id": "edge_mwogxdgk_3",
+          "start": [
+            13000,
+            5000
+          ],
+          "end": [
+            13000,
+            17000
+          ],
+          "profileId": "profile_mwogxdgk_1"
+        },
+        "edge_mwogxdgk_4": {
+          "id": "edge_mwogxdgk_4",
+          "start": [
+            13000,
+            17000
+          ],
+          "end": [
+            2000,
+            17000
+          ],
+          "profileId": "profile_mwogxdgk_1"
+        },
+        "edge_mwogxdgk_5": {
+          "id": "edge_mwogxdgk_5",
+          "start": [
+            2000,
+            17000
+          ],
+          "end": [
+            2000,
+            5000
+          ],
+          "profileId": "profile_mwogxdgk_1"
+        },
+        "edge_mwogxdgk_c": {
+          "id": "edge_mwogxdgk_c",
+          "start": [
+            2000,
+            17000
+          ],
+          "end": [
+            13000,
+            17000
+          ],
+          "profileId": "profile_mwogxdgk_b"
+        },
+        "edge_mwogxdgk_d": {
+          "id": "edge_mwogxdgk_d",
+          "start": [
+            13000,
+            17000
+          ],
+          "end": [
+            13000,
+            21800
+          ],
+          "profileId": "profile_mwogxdgk_b"
+        },
+        "edge_mwogxdgk_e": {
+          "id": "edge_mwogxdgk_e",
+          "start": [
+            13000,
+            21800
+          ],
+          "end": [
+            2000,
+            21800
+          ],
+          "profileId": "profile_mwogxdgk_b"
+        },
+        "edge_mwogxdgk_f": {
+          "id": "edge_mwogxdgk_f",
+          "start": [
+            2000,
+            21800
+          ],
+          "end": [
+            2000,
+            17000
+          ],
+          "profileId": "profile_mwogxdgk_b"
+        },
+        "edge_mwogxdgk_i": {
+          "id": "edge_mwogxdgk_i",
+          "start": [
+            3300,
+            23800
+          ],
+          "end": [
+            11700,
+            23800
+          ],
+          "profileId": "profile_mwogxdgk_h"
+        },
+        "edge_mwogxdgk_j": {
+          "id": "edge_mwogxdgk_j",
+          "start": [
+            11700,
+            23800
+          ],
+          "end": [
+            11700,
+            28200
+          ],
+          "profileId": "profile_mwogxdgk_h"
+        },
+        "edge_mwogxdgk_k": {
+          "id": "edge_mwogxdgk_k",
+          "start": [
+            11700,
+            28200
+          ],
+          "end": [
+            3300,
+            28200
+          ],
+          "profileId": "profile_mwogxdgk_h"
+        },
+        "edge_mwogxdgk_l": {
+          "id": "edge_mwogxdgk_l",
+          "start": [
+            3300,
+            28200
+          ],
+          "end": [
+            3300,
+            23800
+          ],
+          "profileId": "profile_mwogxdgk_h"
+        },
+        "edge_mwogxdgk_p": {
+          "id": "edge_mwogxdgk_p",
+          "start": [
+            3000,
+            23500
+          ],
+          "end": [
+            12000,
+            23500
+          ],
+          "profileId": "profile_mwogxdgk_o"
+        },
+        "edge_mwogxdgk_q": {
+          "id": "edge_mwogxdgk_q",
+          "start": [
+            12000,
+            23500
+          ],
+          "end": [
+            12000,
+            28500
+          ],
+          "profileId": "profile_mwogxdgk_o"
+        },
+        "edge_mwogxdgk_r": {
+          "id": "edge_mwogxdgk_r",
+          "start": [
+            12000,
+            28500
+          ],
+          "end": [
+            3000,
+            28500
+          ],
+          "profileId": "profile_mwogxdgk_o"
+        },
+        "edge_mwogxdgk_s": {
+          "id": "edge_mwogxdgk_s",
+          "start": [
+            3000,
+            28500
+          ],
+          "end": [
+            3000,
+            23500
+          ],
+          "profileId": "profile_mwogxdgk_o"
+        },
+        "edge_mwogxdgk_v": {
+          "id": "edge_mwogxdgk_v",
+          "start": [
+            3500,
+            24000
+          ],
+          "end": [
+            11500,
+            24000
+          ],
+          "profileId": "profile_mwogxdgk_u"
+        },
+        "edge_mwogxdgk_w": {
+          "id": "edge_mwogxdgk_w",
+          "start": [
+            11500,
+            24000
+          ],
+          "end": [
+            11500,
+            28000
+          ],
+          "profileId": "profile_mwogxdgk_u"
+        },
+        "edge_mwogxdgk_x": {
+          "id": "edge_mwogxdgk_x",
+          "start": [
+            11500,
+            28000
+          ],
+          "end": [
+            3500,
+            28000
+          ],
+          "profileId": "profile_mwogxdgk_u"
+        },
+        "edge_mwogxdgk_y": {
+          "id": "edge_mwogxdgk_y",
+          "start": [
+            3500,
+            28000
+          ],
+          "end": [
+            3500,
+            24000
+          ],
+          "profileId": "profile_mwogxdgk_u"
+        },
+        "edge_mwogxdgk_12": {
+          "id": "edge_mwogxdgk_12",
+          "start": [
+            11000,
+            31000
+          ],
+          "end": [
+            13200,
+            31000
+          ],
+          "profileId": "profile_mwogxdgk_11"
+        },
+        "edge_mwogxdgk_13": {
+          "id": "edge_mwogxdgk_13",
+          "start": [
+            13200,
+            31000
+          ],
+          "end": [
+            13200,
+            32500
+          ],
+          "profileId": "profile_mwogxdgk_11"
+        },
+        "edge_mwogxdgk_14": {
+          "id": "edge_mwogxdgk_14",
+          "start": [
+            13200,
+            32500
+          ],
+          "end": [
+            11000,
+            32500
+          ],
+          "profileId": "profile_mwogxdgk_11"
+        },
+        "edge_mwogxdgk_15": {
+          "id": "edge_mwogxdgk_15",
+          "start": [
+            11000,
+            32500
+          ],
+          "end": [
+            11000,
+            31000
+          ],
+          "profileId": "profile_mwogxdgk_11"
+        }
+      },
+      "profiles": {
+        "profile_mwogxdgk_1": {
+          "id": "profile_mwogxdgk_1",
+          "name": "Existing house outline",
+          "type": "closedProfile",
+          "edgeIds": [
+            "edge_mwogxdgk_2",
+            "edge_mwogxdgk_3",
+            "edge_mwogxdgk_4",
+            "edge_mwogxdgk_5"
+          ]
+        },
+        "profile_mwogxdgk_b": {
+          "id": "profile_mwogxdgk_b",
+          "name": "Timber deck outline",
+          "type": "closedProfile",
+          "edgeIds": [
+            "edge_mwogxdgk_c",
+            "edge_mwogxdgk_d",
+            "edge_mwogxdgk_e",
+            "edge_mwogxdgk_f"
+          ]
+        },
+        "profile_mwogxdgk_h": {
+          "id": "profile_mwogxdgk_h",
+          "name": "Pool floor slab outline",
+          "type": "closedProfile",
+          "edgeIds": [
+            "edge_mwogxdgk_i",
+            "edge_mwogxdgk_j",
+            "edge_mwogxdgk_k",
+            "edge_mwogxdgk_l"
+          ]
+        },
+        "profile_mwogxdgk_o": {
+          "id": "profile_mwogxdgk_o",
+          "name": "Pool coping outline",
+          "type": "closedProfile",
+          "edgeIds": [
+            "edge_mwogxdgk_p",
+            "edge_mwogxdgk_q",
+            "edge_mwogxdgk_r",
+            "edge_mwogxdgk_s"
+          ]
+        },
+        "profile_mwogxdgk_u": {
+          "id": "profile_mwogxdgk_u",
+          "name": "Pool water line",
+          "type": "closedProfile",
+          "edgeIds": [
+            "edge_mwogxdgk_v",
+            "edge_mwogxdgk_w",
+            "edge_mwogxdgk_x",
+            "edge_mwogxdgk_y"
+          ]
+        },
+        "profile_mwogxdgk_11": {
+          "id": "profile_mwogxdgk_11",
+          "name": "Filter enclosure outline",
+          "type": "closedProfile",
+          "edgeIds": [
+            "edge_mwogxdgk_12",
+            "edge_mwogxdgk_13",
+            "edge_mwogxdgk_14",
+            "edge_mwogxdgk_15"
+          ]
+        }
+      },
+      "parameters": {},
+      "links": {},
+      "glues": {},
+      "filletLinks": {},
+      "extrusions": {
+        "extrusion_mwogxdgk_6": {
+          "id": "extrusion_mwogxdgk_6",
+          "name": "Existing house",
+          "type": "extrudeRegion",
+          "outerProfileId": "profile_mwogxdgk_1",
+          "holeProfileIds": [],
+          "height": 200
+        },
+        "extrusion_mwogxdgk_g": {
+          "id": "extrusion_mwogxdgk_g",
+          "name": "Timber deck",
+          "type": "extrudeRegion",
+          "outerProfileId": "profile_mwogxdgk_b",
+          "holeProfileIds": [],
+          "height": 150,
+          "areaClass": "outdoor"
+        },
+        "extrusion_mwogxdgk_m": {
+          "id": "extrusion_mwogxdgk_m",
+          "name": "Pool floor slab",
+          "type": "extrudeRegion",
+          "outerProfileId": "profile_mwogxdgk_h",
+          "holeProfileIds": [],
+          "height": 200,
+          "levelId": "level-pool"
+        },
+        "extrusion_mwogxdgk_t": {
+          "id": "extrusion_mwogxdgk_t",
+          "name": "Pool coping",
+          "type": "extrudeRegion",
+          "outerProfileId": "profile_mwogxdgk_o",
+          "holeProfileIds": [
+            "profile_mwogxdgk_u"
+          ],
+          "height": 40,
+          "areaClass": "outdoor"
+        },
+        "extrusion_mwogxdgk_16": {
+          "id": "extrusion_mwogxdgk_16",
+          "name": "Filter enclosure",
+          "type": "extrudeRegion",
+          "outerProfileId": "profile_mwogxdgk_11",
+          "holeProfileIds": [],
+          "height": 1200,
+          "areaClass": "other"
+        }
+      },
+      "revolves": {},
+      "sweeps": {},
+      "lofts": {},
+      "walls": {
+        "wall_mwogxdgk_7": {
+          "id": "wall_mwogxdgk_7",
+          "name": "Existing house walls",
+          "baseline": [
+            [
+              2000,
+              5000
+            ],
+            [
+              13000,
+              5000
+            ],
+            [
+              13000,
+              17000
+            ],
+            [
+              2000,
+              17000
+            ],
+            [
+              2000,
+              5000
+            ]
+          ],
+          "justification": "center",
+          "thickness": 240,
+          "height": 2700
+        },
+        "wall_mwogxdgk_n": {
+          "id": "wall_mwogxdgk_n",
+          "name": "Pool shell walls",
+          "baseline": [
+            [
+              3400,
+              23900
+            ],
+            [
+              11600,
+              23900
+            ],
+            [
+              11600,
+              28100
+            ],
+            [
+              3400,
+              28100
+            ],
+            [
+              3400,
+              23900
+            ]
+          ],
+          "justification": "center",
+          "thickness": 200,
+          "height": 1700,
+          "levelId": "level-pool"
+        },
+        "wall_mwogxdgk_z": {
+          "id": "wall_mwogxdgk_z",
+          "name": "Pool fence",
+          "baseline": [
+            [
+              1500,
+              22300
+            ],
+            [
+              13500,
+              22300
+            ],
+            [
+              13500,
+              30000
+            ],
+            [
+              1500,
+              30000
+            ],
+            [
+              1500,
+              22300
+            ]
+          ],
+          "justification": "center",
+          "thickness": 50,
+          "height": 1200
+        }
+      },
+      "solidOps": {},
+      "componentDefs": {},
+      "groups": {},
+      "sectionLines": {
+        "section_mwogxdgk_1j": {
+          "id": "section_mwogxdgk_1j",
+          "name": "A",
+          "a": [
+            1000,
+            26000
+          ],
+          "b": [
+            14000,
+            26000
+          ],
+          "side": 1,
+          "viewId": "view_mwogxdgk_1i"
+        }
+      },
+      "layers": {},
+      "levels": {
+        "level-0": {
+          "id": "level-0",
+          "name": "Level 0",
+          "elevation": 0
+        },
+        "level-pool": {
+          "id": "level-pool",
+          "name": "Pool floor",
+          "elevation": -1700
+        }
+      },
+      "pens": {
+        "pen-fine": {
+          "id": "pen-fine",
+          "name": "Fine",
+          "color": "#1e293b",
+          "weight": 0.13
+        },
+        "pen-medium": {
+          "id": "pen-medium",
+          "name": "Medium",
+          "color": "#1e293b",
+          "weight": 0.25
+        },
+        "pen-heavy": {
+          "id": "pen-heavy",
+          "name": "Heavy",
+          "color": "#0f172a",
+          "weight": 0.5
+        },
+        "pen-extra": {
+          "id": "pen-extra",
+          "name": "Extra Heavy",
+          "color": "#000000",
+          "weight": 0.7
+        }
+      },
+      "lineTypes": {
+        "line-solid": {
+          "id": "line-solid",
+          "name": "Solid",
+          "segments": [],
+          "scale": "paper",
+          "round": 0
+        },
+        "line-dashed": {
+          "id": "line-dashed",
+          "name": "Dashed",
+          "segments": [
+            {
+              "dash": 1.5,
+              "gap": 1
+            }
+          ],
+          "scale": "paper",
+          "round": 0
+        },
+        "line-dotted": {
+          "id": "line-dotted",
+          "name": "Dotted",
+          "segments": [
+            {
+              "dash": 0.2,
+              "gap": 0.8
+            }
+          ],
+          "scale": "paper",
+          "round": 1
+        },
+        "line-center": {
+          "id": "line-center",
+          "name": "Center",
+          "segments": [
+            {
+              "dash": 6,
+              "gap": 1.5
+            },
+            {
+              "dash": 1,
+              "gap": 1.5
+            }
+          ],
+          "scale": "paper",
+          "round": 0
+        },
+        "line-hidden": {
+          "id": "line-hidden",
+          "name": "Hidden",
+          "segments": [
+            {
+              "dash": 0.8,
+              "gap": 0.7
+            }
+          ],
+          "scale": "paper",
+          "round": 0
+        }
+      },
+      "materials": {
+        "mat-default": {
+          "id": "mat-default",
+          "name": "Default",
+          "color": "#94a3b8",
+          "roughness": 0.9,
+          "metalness": 0
+        }
+      },
+      "fills": {
+        "fill-solid": {
+          "id": "fill-solid",
+          "name": "Solid",
+          "pattern": "solid",
+          "color": "#cbd5e1"
+        },
+        "fill-blend": {
+          "id": "fill-blend",
+          "name": "Blend 50%",
+          "pattern": "percentBlend",
+          "color": "#475569",
+          "background": "#ffffff",
+          "blendPercent": 50
+        },
+        "fill-hatch": {
+          "id": "fill-hatch",
+          "name": "Hatch 45°",
+          "pattern": "hatch45",
+          "color": "#475569"
+        },
+        "fill-concrete": {
+          "id": "fill-concrete",
+          "name": "Concrete",
+          "pattern": "concrete",
+          "color": "#64748b"
+        },
+        "fill-earth": {
+          "id": "fill-earth",
+          "name": "Earth",
+          "pattern": "earth",
+          "color": "#92765a"
+        }
+      },
+      "hatchPatterns": {
+        "hp-grid": {
+          "id": "hp-grid",
+          "name": "Grid",
+          "families": [
+            {
+              "angle": 0,
+              "spacing": 300
+            },
+            {
+              "angle": 90,
+              "spacing": 300
+            }
+          ]
+        },
+        "hp-diagonal-grid": {
+          "id": "hp-diagonal-grid",
+          "name": "Diagonal grid",
+          "families": [
+            {
+              "angle": 45,
+              "spacing": 250
+            },
+            {
+              "angle": -45,
+              "spacing": 250
+            }
+          ]
+        },
+        "hp-timber": {
+          "id": "hp-timber",
+          "name": "Timber",
+          "families": [
+            {
+              "angle": 45,
+              "spacing": 140
+            },
+            {
+              "angle": 45,
+              "spacing": 140,
+              "offset": 45
+            }
+          ]
+        },
+        "hp-dashed-45": {
+          "id": "hp-dashed-45",
+          "name": "Dashed 45°",
+          "families": [
+            {
+              "angle": 45,
+              "spacing": 220,
+              "dash": [
+                120,
+                80
+              ]
+            }
+          ]
+        }
+      },
+      "views": {
+        "view_mwogxdgk_1f": {
+          "id": "view_mwogxdgk_1f",
+          "name": "Site plan",
+          "kind": "plan",
+          "levelId": "level-0",
+          "scale": 200
+        },
+        "view_mwogxdgk_1g": {
+          "id": "view_mwogxdgk_1g",
+          "name": "Pool and deck plan",
+          "kind": "plan",
+          "levelId": "level-0",
+          "scale": 100
+        },
+        "view_mwogxdgk_1h": {
+          "id": "view_mwogxdgk_1h",
+          "name": "Schedules",
+          "kind": "plan",
+          "levelId": "level-0",
+          "scale": 100
+        },
+        "view_mwogxdgk_1i": {
+          "id": "view_mwogxdgk_1i",
+          "name": "Section A",
+          "kind": "section",
+          "scale": 50,
+          "sectionLineId": "section_mwogxdgk_1j"
+        },
+        "view_mwogxdgk_1k": {
+          "id": "view_mwogxdgk_1k",
+          "name": "Pool fence elevation",
+          "kind": "elevation",
+          "scale": 100,
+          "elevationAxis": "x",
+          "groundAt": 22300
+        }
+      },
+      "sheets": {
+        "sheet_mwogxdgk_1l": {
+          "id": "sheet_mwogxdgk_1l",
+          "name": "A-001 Site plan",
+          "size": "A3",
+          "titleBlock": {
+            "project": "Pool and deck (example project)",
+            "address": "8 Sample Street, Exampleville",
+            "drawingNo": "A-001",
+            "revision": "B",
+            "date": "20 Nov 2026"
+          },
+          "viewports": {
+            "vp_mwogxdgm_1m": {
+              "id": "vp_mwogxdgm_1m",
+              "viewId": "view_mwogxdgk_1f",
+              "sheetRect": {
+                "x": 65,
+                "y": 65,
+                "w": 85,
+                "h": 190
+              },
+              "clip": {
+                "outer": [
+                  [
+                    -1000,
+                    -1000
+                  ],
+                  [
+                    16000,
+                    -1000
+                  ],
+                  [
+                    16000,
+                    37000
+                  ],
+                  [
+                    -1000,
+                    37000
+                  ]
+                ],
+                "holes": []
+              }
+            }
+          }
+        },
+        "sheet_mwogxdgm_1n": {
+          "id": "sheet_mwogxdgm_1n",
+          "name": "A-100 Pool and deck plan",
+          "size": "A3",
+          "titleBlock": {
+            "project": "Pool and deck (example project)",
+            "address": "8 Sample Street, Exampleville",
+            "drawingNo": "A-100",
+            "revision": "B",
+            "date": "20 Nov 2026"
+          },
+          "viewports": {
+            "vp_mwogxdgn_1o": {
+              "id": "vp_mwogxdgn_1o",
+              "viewId": "view_mwogxdgk_1g",
+              "sheetRect": {
+                "x": 65,
+                "y": -90,
+                "w": 160,
+                "h": 175
+              },
+              "clip": {
+                "outer": [
+                  [
+                    -500,
+                    16000
+                  ],
+                  [
+                    15500,
+                    16000
+                  ],
+                  [
+                    15500,
+                    33500
+                  ],
+                  [
+                    -500,
+                    33500
+                  ]
+                ],
+                "holes": []
+              }
+            }
+          }
+        },
+        "sheet_mwogxdgn_1p": {
+          "id": "sheet_mwogxdgn_1p",
+          "name": "A-200 Sections",
+          "size": "A3",
+          "titleBlock": {
+            "project": "Pool and deck (example project)",
+            "address": "8 Sample Street, Exampleville",
+            "drawingNo": "A-200",
+            "revision": "A",
+            "date": "20 Nov 2026"
+          },
+          "viewports": {
+            "vp_mwogxdh0_1q": {
+              "id": "vp_mwogxdh0_1q",
+              "viewId": "view_mwogxdgk_1i",
+              "sheetRect": {
+                "x": 60,
+                "y": 120,
+                "w": 304,
+                "h": 62
+              }
+            }
+          }
+        },
+        "sheet_mwogxdh0_1r": {
+          "id": "sheet_mwogxdh0_1r",
+          "name": "A-300 Pool barrier details",
+          "size": "A3",
+          "titleBlock": {
+            "project": "Pool and deck (example project)",
+            "address": "8 Sample Street, Exampleville",
+            "drawingNo": "A-300",
+            "revision": "A",
+            "date": "20 Nov 2026"
+          },
+          "viewports": {
+            "vp_mwogxdh1_1s": {
+              "id": "vp_mwogxdh1_1s",
+              "viewId": "view_mwogxdgk_1k",
+              "sheetRect": {
+                "x": 60,
+                "y": 120,
+                "w": 154,
+                "h": 48
+              }
+            }
+          }
+        },
+        "sheet_mwogxdh1_1t": {
+          "id": "sheet_mwogxdh1_1t",
+          "name": "A-900 Schedule of areas",
+          "size": "A3",
+          "titleBlock": {
+            "project": "Pool and deck (example project)",
+            "address": "8 Sample Street, Exampleville",
+            "drawingNo": "A-900",
+            "revision": "A",
+            "date": "20 Nov 2026"
+          },
+          "viewports": {
+            "vp_mwogxdh2_1u": {
+              "id": "vp_mwogxdh2_1u",
+              "viewId": "view_mwogxdgk_1h",
+              "sheetRect": {
+                "x": -135,
+                "y": -90,
+                "w": 90,
+                "h": 100
+              },
+              "clip": {
+                "outer": [
+                  [
+                    19500,
+                    21000
+                  ],
+                  [
+                    28500,
+                    21000
+                  ],
+                  [
+                    28500,
+                    31000
+                  ],
+                  [
+                    19500,
+                    31000
+                  ]
+                ],
+                "holes": []
+              }
+            }
+          }
+        }
+      },
+      "annotations": {
+        "anno_mwogxdgk_17": {
+          "id": "anno_mwogxdgk_17",
+          "kind": "text",
+          "position": [
+            7500,
+            11000
+          ],
+          "text": "EXISTING HOUSE",
+          "levelId": "level-0"
+        },
+        "anno_mwogxdgk_18": {
+          "id": "anno_mwogxdgk_18",
+          "kind": "text",
+          "position": [
+            7500,
+            19400
+          ],
+          "text": "DECK",
+          "levelId": "level-0"
+        },
+        "anno_mwogxdgk_19": {
+          "id": "anno_mwogxdgk_19",
+          "kind": "text",
+          "position": [
+            7500,
+            26000
+          ],
+          "text": "POOL 8.0 x 4.0",
+          "levelId": "level-0"
+        },
+        "anno_mwogxdgk_1a": {
+          "id": "anno_mwogxdgk_1a",
+          "kind": "text",
+          "position": [
+            12100,
+            31750
+          ],
+          "text": "FILTER",
+          "levelId": "level-0"
+        },
+        "anno_mwogxdgk_1b": {
+          "id": "anno_mwogxdgk_1b",
+          "kind": "dimension",
+          "dimType": "aligned",
+          "a": {
+            "point": [
+              3500,
+              28000
+            ]
+          },
+          "b": {
+            "point": [
+              11500,
+              28000
+            ]
+          },
+          "offset": 1400
+        },
+        "anno_mwogxdgk_1c": {
+          "id": "anno_mwogxdgk_1c",
+          "kind": "dimension",
+          "dimType": "aligned",
+          "a": {
+            "point": [
+              11500,
+              24000
+            ]
+          },
+          "b": {
+            "point": [
+              11500,
+              28000
+            ]
+          },
+          "offset": -1400
+        },
+        "anno_mwogxdgk_1d": {
+          "id": "anno_mwogxdgk_1d",
+          "kind": "dimension",
+          "dimType": "aligned",
+          "a": {
+            "point": [
+              11500,
+              28000
+            ]
+          },
+          "b": {
+            "point": [
+              15000,
+              28000
+            ]
+          },
+          "offset": 2600
+        },
+        "sched_mwogxdgk_1e": {
+          "id": "sched_mwogxdgk_1e",
+          "kind": "schedule",
+          "position": [
+            20000,
+            30000
+          ],
+          "title": "Area schedule"
+        }
+      },
+      "references": {},
+      "terrains": {
+        "terrain_mwogxdgk_0": {
+          "id": "terrain_mwogxdgk_0",
+          "name": "Lot 8 (example)",
+          "boundary": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              15000,
+              0,
+              0
+            ],
+            [
+              15000,
+              36000,
+              0
+            ],
+            [
+              0,
+              36000,
+              0
+            ]
+          ],
+          "points": {},
+          "contours": {},
+          "regions": {}
+        }
+      },
+      "importedModels": {},
+      "importedModelDefs": {},
+      "filledRegions": {},
+      "projectInfo": {
+        "pi-name": {
+          "id": "pi-name",
+          "name": "Project Name",
+          "value": ""
+        },
+        "pi-client": {
+          "id": "pi-client",
+          "name": "Client",
+          "value": ""
+        },
+        "pi-address": {
+          "id": "pi-address",
+          "name": "Project Address",
+          "value": ""
+        },
+        "pi-architect": {
+          "id": "pi-architect",
+          "name": "Architect",
+          "value": ""
+        }
+      },
+      "textStyles": {
+        "text-default": {
+          "id": "text-default",
+          "name": "Default",
+          "height": 250,
+          "color": "#1e293b"
+        }
+      },
+      "dimStyles": {
+        "dim-default": {
+          "id": "dim-default",
+          "name": "Default",
+          "lineWidth": 1.2,
+          "witnessWidth": 0.8,
+          "tickWidth": 1.4,
+          "tickAngle": 45,
+          "tickLength": 7
+        }
+      },
+      "stairStyles": {
+        "stair-default": {
+          "id": "stair-default",
+          "name": "Default",
+          "home": {
+            "breakLine": true,
+            "whole": {
+              "penId": "pen-medium"
+            },
+            "lower": {
+              "visible": true,
+              "penId": "pen-medium"
+            },
+            "upper": {
+              "visible": true,
+              "penId": "pen-fine",
+              "lineTypeId": "line-dashed"
+            }
+          },
+          "showAbove": false,
+          "above": {
+            "breakLine": true,
+            "whole": {
+              "penId": "pen-medium"
+            },
+            "lower": {
+              "visible": false,
+              "penId": "pen-fine",
+              "lineTypeId": "line-dashed"
+            },
+            "upper": {
+              "visible": true,
+              "penId": "pen-medium"
+            }
+          },
+          "breakStroke": {
+            "penId": "pen-medium"
+          },
+          "arrow": {
+            "visible": true,
+            "penId": "pen-fine",
+            "head": "open",
+            "headSize": 3,
+            "start": "none"
+          }
+        }
+      },
+      "renovationFilters": {
+        "reno-existing": {
+          "id": "reno-existing",
+          "name": "Existing Plan",
+          "perStatus": {
+            "existing": "show",
+            "demolition": "show",
+            "proposed": "hide"
+          }
+        },
+        "reno-demolition": {
+          "id": "reno-demolition",
+          "name": "Demolition Plan",
+          "perStatus": {
+            "existing": "show",
+            "demolition": "override",
+            "proposed": "hide"
+          }
+        },
+        "reno-after-demo": {
+          "id": "reno-after-demo",
+          "name": "After Demolition",
+          "perStatus": {
+            "existing": "show",
+            "demolition": "hide",
+            "proposed": "hide"
+          }
+        },
+        "reno-proposed": {
+          "id": "reno-proposed",
+          "name": "Proposed Construction",
+          "perStatus": {
+            "existing": "show",
+            "demolition": "hide",
+            "proposed": "override"
+          }
+        }
+      },
+      "renovationStyles": {
+        "existing": {},
+        "demolition": {
+          "color": "#dc2626",
+          "fillColor": "#fca5a5",
+          "materialColor": "#ef4444"
+        },
+        "proposed": {
+          "color": "#16a34a",
+          "fillColor": "#86efac",
+          "materialColor": "#22c55e"
+        }
+      },
+      "styles3d": {},
+      "openings": {
+        "opening_mwogxdgk_8": {
+          "id": "opening_mwogxdgk_8",
+          "wallId": "wall_mwogxdgk_7",
+          "segIndex": 0,
+          "distance": 5000,
+          "width": 1000,
+          "kind": "door"
+        },
+        "opening_mwogxdgk_9": {
+          "id": "opening_mwogxdgk_9",
+          "wallId": "wall_mwogxdgk_7",
+          "segIndex": 2,
+          "distance": 3000,
+          "width": 2700,
+          "kind": "door"
+        },
+        "opening_mwogxdgk_a": {
+          "id": "opening_mwogxdgk_a",
+          "wallId": "wall_mwogxdgk_7",
+          "segIndex": 2,
+          "distance": 8000,
+          "width": 1800,
+          "kind": "window",
+          "sillHeight": 900,
+          "headHeight": 2100
+        },
+        "opening_mwogxdgk_10": {
+          "id": "opening_mwogxdgk_10",
+          "wallId": "wall_mwogxdgk_z",
+          "segIndex": 0,
+          "distance": 6000,
+          "width": 1000,
+          "kind": "door",
+          "headHeight": 1200
+        }
+      },
+      "stairs": {},
+      "planRegions": {},
+      "viewFolders": {},
+      "viewPresets": {},
+      "layerPresets": {},
+      "sheetGroups": {},
+      "sheetOrder": [],
+      "issueSets": {},
+      "docSettings": {
+        "revisionScheme": "letter"
+      }
+    }
+  }
+}

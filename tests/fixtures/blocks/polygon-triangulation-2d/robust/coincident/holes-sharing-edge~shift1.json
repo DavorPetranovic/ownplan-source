@@ -1,0 +1,21 @@
+{
+  "fixture": 1,
+  "port": "polygon-triangulation-2d@1",
+  "id": "robust/coincident/holes-sharing-edge~shift1",
+  "tier": "s",
+  "tags": ["robust","cat:coincident","metamorphic:ring-shift"],
+  "source": {"kind":"generator","model":"robust:polygon-triangulation-2d","generator":"lab/robust/polygon-triangulation-2d.ts","params":{"base":"robust/coincident/holes-sharing-edge","transform":{"kind":"ring-shift","by":1}}},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":64},
+  "tolerance": {},
+  "knownDefect": {},
+  "metamorphic": {"base":"robust/coincident/holes-sharing-edge","transform":{"kind":"ring-shift","by":1}},
+  "input": {
+    "rings": [
+      [[10,0],[10,10],[0,10],[0,0]],
+      [[5,8],[5,2],[2,2],[2,8]],
+      [[8,8],[8,2],[5,2],[5,8]]
+    ]
+  }
+}

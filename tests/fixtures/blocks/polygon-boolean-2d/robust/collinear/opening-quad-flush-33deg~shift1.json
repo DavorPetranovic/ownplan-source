@@ -1,0 +1,22 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "robust/collinear/opening-quad-flush-33deg~shift1",
+  "tier": "s",
+  "tags": ["robust","cat:collinear","app-shape","callsite:src/core/wall/mesh.ts#intersectRings","metamorphic:ring-shift"],
+  "source": {"kind":"generator","model":"robust:polygon-boolean-2d","generator":"lab/robust/polygon-boolean-2d.ts","params":{"base":"robust/collinear/opening-quad-flush-33deg","transform":{"kind":"ring-shift","by":1}}},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":{"union":1000000,"intersection":180000,"difference":820000,"xor":820000}},
+  "tolerance": {},
+  "knownDefect": {"polygon-clipping@0.15.7":"BUILD-LOG W5 S1: zero-width spur in an output ring (a fold-back within tolerance, 200 to 900 mm long and below 1e-12 mm wide)"},
+  "metamorphic": {"base":"robust/collinear/opening-quad-flush-33deg","transform":{"kind":"ring-shift","by":1}},
+  "input": {
+    "subject": [
+      {"outer":[[4193.35283972712,2723.1951750751355],[4084.4250327241148,2890.92928866422],[-108.92780700300541,167.7341135890848],[0,0]],"holes":[]}
+    ],
+    "clip": [
+      {"outer":[[1761.2081926853905,1143.7419735315568],[1652.280385682385,1311.4760871206418],[897.4768745315034,821.3009556071173],[1006.4046815345089,653.5668420180325]],"holes":[]}
+    ]
+  }
+}

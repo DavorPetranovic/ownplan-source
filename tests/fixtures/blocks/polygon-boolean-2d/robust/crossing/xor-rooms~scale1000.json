@@ -1,0 +1,22 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "robust/crossing/xor-rooms~scale1000",
+  "tier": "s",
+  "tags": ["robust","cat:crossing","app-shape","metamorphic:scale"],
+  "source": {"kind":"generator","model":"robust:polygon-boolean-2d","generator":"lab/robust/polygon-boolean-2d.ts","params":{"base":"robust/crossing/xor-rooms","transform":{"kind":"scale","s":1000}}},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":{"union":21000000000000,"intersection":3000000000000,"difference":9000000000000,"xor":18000000000000}},
+  "tolerance": {},
+  "knownDefect": {},
+  "metamorphic": {"base":"robust/crossing/xor-rooms","transform":{"kind":"scale","s":1000}},
+  "input": {
+    "subject": [
+      {"outer":[[0,0],[4000000,0],[4000000,3000000],[0,3000000]],"holes":[]}
+    ],
+    "clip": [
+      {"outer":[[2000000,1500000],[6000000,1500000],[6000000,4500000],[2000000,4500000]],"holes":[]}
+    ]
+  }
+}

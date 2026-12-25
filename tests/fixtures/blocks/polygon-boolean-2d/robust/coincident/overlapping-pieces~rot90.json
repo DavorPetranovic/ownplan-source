@@ -1,0 +1,23 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "robust/coincident/overlapping-pieces~rot90",
+  "tier": "s",
+  "tags": ["robust","cat:coincident","probe:acceptsOverlappingPieces","app-shape","metamorphic:rotate90"],
+  "source": {"kind":"generator","model":"robust:polygon-boolean-2d","generator":"lab/robust/polygon-boolean-2d.ts","params":{"base":"robust/coincident/overlapping-pieces","transform":{"kind":"rotate90","k":1}}},
+  "expect": "ok",
+  "requires": ["acceptsOverlappingPieces"],
+  "truths": {"area":{"union":1625000,"intersection":625000,"difference":875000,"xor":1000000}},
+  "tolerance": {},
+  "knownDefect": {},
+  "metamorphic": {"base":"robust/coincident/overlapping-pieces","transform":{"kind":"rotate90","k":1}},
+  "input": {
+    "subject": [
+      {"outer":[[0,0],[0,1000],[-1000,1000],[-1000,0]],"holes":[]},
+      {"outer":[[0,500],[0,1500],[-1000,1500],[-1000,500]],"holes":[]}
+    ],
+    "clip": [
+      {"outer":[[-250,250],[-250,1750],[-750,1750],[-750,250]],"holes":[]}
+    ]
+  }
+}

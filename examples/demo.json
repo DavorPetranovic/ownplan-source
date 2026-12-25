@@ -1,0 +1,3127 @@
+{
+  "format": "cad-d-project",
+  "version": 23,
+  "activeSpaceId": "space_model",
+  "spaceOrder": [
+    "space_model",
+    "space_reference"
+  ],
+  "spaces": {
+    "space_model": {
+      "id": "space_model",
+      "name": "Model",
+      "kind": "2d3d",
+      "traceRef": {
+        "spaceId": "space_reference",
+        "color": "#e08a3c",
+        "enabled": false
+      }
+    },
+    "space_reference": {
+      "id": "space_reference",
+      "name": "Reference",
+      "kind": "2d"
+    }
+  },
+  "models": {
+    "space_model": {
+      "version": 5,
+      "edges": {
+        "edge_ex_1": {
+          "id": "edge_ex_1",
+          "start": [
+            0,
+            0
+          ],
+          "end": [
+            18000,
+            0
+          ],
+          "profileId": "profile_ex_1",
+          "penId": "pen-heavy",
+          "lineTypeId": "line-center"
+        },
+        "edge_ex_2": {
+          "id": "edge_ex_2",
+          "start": [
+            18000,
+            0
+          ],
+          "end": [
+            18000,
+            36000
+          ],
+          "profileId": "profile_ex_2",
+          "penId": "pen-heavy",
+          "lineTypeId": "line-center"
+        },
+        "edge_ex_3": {
+          "id": "edge_ex_3",
+          "start": [
+            18000,
+            36000
+          ],
+          "end": [
+            0,
+            36000
+          ],
+          "profileId": "profile_ex_3",
+          "penId": "pen-heavy",
+          "lineTypeId": "line-center"
+        },
+        "edge_ex_4": {
+          "id": "edge_ex_4",
+          "start": [
+            0,
+            36000
+          ],
+          "end": [
+            0,
+            0
+          ],
+          "profileId": "profile_ex_4",
+          "penId": "pen-heavy",
+          "lineTypeId": "line-center"
+        },
+        "edge_ex_5": {
+          "id": "edge_ex_5",
+          "start": [
+            900,
+            30000
+          ],
+          "end": [
+            900,
+            6000
+          ],
+          "profileId": "profile_ex_5",
+          "penId": "pen-fine",
+          "lineTypeId": "line-dashed"
+        },
+        "edge_ex_6": {
+          "id": "edge_ex_6",
+          "start": [
+            900,
+            6000
+          ],
+          "end": [
+            17100,
+            6000
+          ],
+          "profileId": "profile_ex_5",
+          "penId": "pen-fine",
+          "lineTypeId": "line-dashed"
+        },
+        "edge_ex_7": {
+          "id": "edge_ex_7",
+          "start": [
+            17100,
+            6000
+          ],
+          "end": [
+            17100,
+            30000
+          ],
+          "profileId": "profile_ex_5",
+          "penId": "pen-fine",
+          "lineTypeId": "line-dashed"
+        },
+        "edge_ex_8": {
+          "id": "edge_ex_8",
+          "start": [
+            3500,
+            8000
+          ],
+          "end": [
+            14500,
+            8000
+          ],
+          "profileId": "profile_ex_6"
+        },
+        "edge_ex_9": {
+          "id": "edge_ex_9",
+          "start": [
+            14500,
+            8000
+          ],
+          "end": [
+            14500,
+            20000
+          ],
+          "profileId": "profile_ex_6"
+        },
+        "edge_ex_10": {
+          "id": "edge_ex_10",
+          "start": [
+            14500,
+            20000
+          ],
+          "end": [
+            3500,
+            20000
+          ],
+          "profileId": "profile_ex_6"
+        },
+        "edge_ex_11": {
+          "id": "edge_ex_11",
+          "start": [
+            3500,
+            20000
+          ],
+          "end": [
+            3500,
+            8000
+          ],
+          "profileId": "profile_ex_6"
+        },
+        "edge_ex_12": {
+          "id": "edge_ex_12",
+          "start": [
+            3500,
+            8000
+          ],
+          "end": [
+            14500,
+            8000
+          ],
+          "profileId": "profile_ex_7"
+        },
+        "edge_ex_13": {
+          "id": "edge_ex_13",
+          "start": [
+            14500,
+            8000
+          ],
+          "end": [
+            14500,
+            20000
+          ],
+          "profileId": "profile_ex_7"
+        },
+        "edge_ex_14": {
+          "id": "edge_ex_14",
+          "start": [
+            14500,
+            20000
+          ],
+          "end": [
+            3500,
+            20000
+          ],
+          "profileId": "profile_ex_7"
+        },
+        "edge_ex_15": {
+          "id": "edge_ex_15",
+          "start": [
+            3500,
+            20000
+          ],
+          "end": [
+            3500,
+            8000
+          ],
+          "profileId": "profile_ex_7"
+        },
+        "edge_ex_16": {
+          "id": "edge_ex_16",
+          "start": [
+            3750,
+            8250
+          ],
+          "end": [
+            14250,
+            8250
+          ],
+          "profileId": "profile_ex_8"
+        },
+        "edge_ex_17": {
+          "id": "edge_ex_17",
+          "start": [
+            14250,
+            8250
+          ],
+          "end": [
+            14250,
+            19750
+          ],
+          "profileId": "profile_ex_8"
+        },
+        "edge_ex_18": {
+          "id": "edge_ex_18",
+          "start": [
+            14250,
+            19750
+          ],
+          "end": [
+            3750,
+            19750
+          ],
+          "profileId": "profile_ex_8"
+        },
+        "edge_ex_19": {
+          "id": "edge_ex_19",
+          "start": [
+            3750,
+            19750
+          ],
+          "end": [
+            3750,
+            8250
+          ],
+          "profileId": "profile_ex_8"
+        },
+        "edge_ex_20": {
+          "id": "edge_ex_20",
+          "start": [
+            3500,
+            8000
+          ],
+          "end": [
+            14500,
+            8000
+          ],
+          "profileId": "profile_ex_9"
+        },
+        "edge_ex_21": {
+          "id": "edge_ex_21",
+          "start": [
+            14500,
+            8000
+          ],
+          "end": [
+            14500,
+            20000
+          ],
+          "profileId": "profile_ex_9"
+        },
+        "edge_ex_22": {
+          "id": "edge_ex_22",
+          "start": [
+            14500,
+            20000
+          ],
+          "end": [
+            3500,
+            20000
+          ],
+          "profileId": "profile_ex_9"
+        },
+        "edge_ex_23": {
+          "id": "edge_ex_23",
+          "start": [
+            3500,
+            20000
+          ],
+          "end": [
+            3500,
+            8000
+          ],
+          "profileId": "profile_ex_9"
+        },
+        "edge_ex_24": {
+          "id": "edge_ex_24",
+          "start": [
+            3500,
+            13000
+          ],
+          "end": [
+            14500,
+            13000
+          ],
+          "profileId": "profile_ex_10"
+        },
+        "edge_ex_25": {
+          "id": "edge_ex_25",
+          "start": [
+            14500,
+            13000
+          ],
+          "end": [
+            14500,
+            20000
+          ],
+          "profileId": "profile_ex_10"
+        },
+        "edge_ex_26": {
+          "id": "edge_ex_26",
+          "start": [
+            14500,
+            20000
+          ],
+          "end": [
+            3500,
+            20000
+          ],
+          "profileId": "profile_ex_10"
+        },
+        "edge_ex_27": {
+          "id": "edge_ex_27",
+          "start": [
+            3500,
+            20000
+          ],
+          "end": [
+            3500,
+            13000
+          ],
+          "profileId": "profile_ex_10"
+        },
+        "edge_ex_28": {
+          "id": "edge_ex_28",
+          "start": [
+            3750,
+            13250
+          ],
+          "end": [
+            14250,
+            13250
+          ],
+          "profileId": "profile_ex_11"
+        },
+        "edge_ex_29": {
+          "id": "edge_ex_29",
+          "start": [
+            14250,
+            13250
+          ],
+          "end": [
+            14250,
+            19750
+          ],
+          "profileId": "profile_ex_11"
+        },
+        "edge_ex_30": {
+          "id": "edge_ex_30",
+          "start": [
+            14250,
+            19750
+          ],
+          "end": [
+            3750,
+            19750
+          ],
+          "profileId": "profile_ex_11"
+        },
+        "edge_ex_31": {
+          "id": "edge_ex_31",
+          "start": [
+            3750,
+            19750
+          ],
+          "end": [
+            3750,
+            13250
+          ],
+          "profileId": "profile_ex_11"
+        },
+        "edge_ex_32": {
+          "id": "edge_ex_32",
+          "start": [
+            3050,
+            12550
+          ],
+          "end": [
+            14950,
+            12550
+          ],
+          "profileId": "profile_ex_12"
+        },
+        "edge_ex_33": {
+          "id": "edge_ex_33",
+          "start": [
+            14950,
+            12550
+          ],
+          "end": [
+            14950,
+            20450
+          ],
+          "profileId": "profile_ex_12"
+        },
+        "edge_ex_34": {
+          "id": "edge_ex_34",
+          "start": [
+            14950,
+            20450
+          ],
+          "end": [
+            3050,
+            20450
+          ],
+          "profileId": "profile_ex_12"
+        },
+        "edge_ex_35": {
+          "id": "edge_ex_35",
+          "start": [
+            3050,
+            20450
+          ],
+          "end": [
+            3050,
+            12550
+          ],
+          "profileId": "profile_ex_12"
+        },
+        "edge_ex_36": {
+          "id": "edge_ex_36",
+          "start": [
+            7000,
+            7900
+          ],
+          "end": [
+            7900,
+            7900
+          ],
+          "profileId": "profile_ex_13"
+        },
+        "edge_ex_37": {
+          "id": "edge_ex_37",
+          "start": [
+            7900,
+            7900
+          ],
+          "end": [
+            7900,
+            8350
+          ],
+          "profileId": "profile_ex_13"
+        },
+        "edge_ex_38": {
+          "id": "edge_ex_38",
+          "start": [
+            7900,
+            8350
+          ],
+          "end": [
+            7000,
+            8350
+          ],
+          "profileId": "profile_ex_13"
+        },
+        "edge_ex_39": {
+          "id": "edge_ex_39",
+          "start": [
+            7000,
+            8350
+          ],
+          "end": [
+            7000,
+            7900
+          ],
+          "profileId": "profile_ex_13"
+        },
+        "edge_ex_40": {
+          "id": "edge_ex_40",
+          "start": [
+            9500,
+            7900
+          ],
+          "end": [
+            13000,
+            7900
+          ],
+          "profileId": "profile_ex_14"
+        },
+        "edge_ex_41": {
+          "id": "edge_ex_41",
+          "start": [
+            13000,
+            7900
+          ],
+          "end": [
+            13000,
+            8350
+          ],
+          "profileId": "profile_ex_14"
+        },
+        "edge_ex_42": {
+          "id": "edge_ex_42",
+          "start": [
+            13000,
+            8350
+          ],
+          "end": [
+            9500,
+            8350
+          ],
+          "profileId": "profile_ex_14"
+        },
+        "edge_ex_43": {
+          "id": "edge_ex_43",
+          "start": [
+            9500,
+            8350
+          ],
+          "end": [
+            9500,
+            7900
+          ],
+          "profileId": "profile_ex_14"
+        },
+        "edge_ex_44": {
+          "id": "edge_ex_44",
+          "start": [
+            6000,
+            19650
+          ],
+          "end": [
+            9600,
+            19650
+          ],
+          "profileId": "profile_ex_15"
+        },
+        "edge_ex_45": {
+          "id": "edge_ex_45",
+          "start": [
+            9600,
+            19650
+          ],
+          "end": [
+            9600,
+            20100
+          ],
+          "profileId": "profile_ex_15"
+        },
+        "edge_ex_46": {
+          "id": "edge_ex_46",
+          "start": [
+            9600,
+            20100
+          ],
+          "end": [
+            6000,
+            20100
+          ],
+          "profileId": "profile_ex_15"
+        },
+        "edge_ex_47": {
+          "id": "edge_ex_47",
+          "start": [
+            6000,
+            20100
+          ],
+          "end": [
+            6000,
+            19650
+          ],
+          "profileId": "profile_ex_15"
+        },
+        "edge_ex_48": {
+          "id": "edge_ex_48",
+          "start": [
+            14150,
+            15000
+          ],
+          "end": [
+            14600,
+            15000
+          ],
+          "profileId": "profile_ex_16"
+        },
+        "edge_ex_49": {
+          "id": "edge_ex_49",
+          "start": [
+            14600,
+            15000
+          ],
+          "end": [
+            14600,
+            17400
+          ],
+          "profileId": "profile_ex_16"
+        },
+        "edge_ex_50": {
+          "id": "edge_ex_50",
+          "start": [
+            14600,
+            17400
+          ],
+          "end": [
+            14150,
+            17400
+          ],
+          "profileId": "profile_ex_16"
+        },
+        "edge_ex_51": {
+          "id": "edge_ex_51",
+          "start": [
+            14150,
+            17400
+          ],
+          "end": [
+            14150,
+            15000
+          ],
+          "profileId": "profile_ex_16"
+        },
+        "edge_ex_52": {
+          "id": "edge_ex_52",
+          "start": [
+            3400,
+            10000
+          ],
+          "end": [
+            3850,
+            10000
+          ],
+          "profileId": "profile_ex_17"
+        },
+        "edge_ex_53": {
+          "id": "edge_ex_53",
+          "start": [
+            3850,
+            10000
+          ],
+          "end": [
+            3850,
+            11800
+          ],
+          "profileId": "profile_ex_17"
+        },
+        "edge_ex_54": {
+          "id": "edge_ex_54",
+          "start": [
+            3850,
+            11800
+          ],
+          "end": [
+            3400,
+            11800
+          ],
+          "profileId": "profile_ex_17"
+        },
+        "edge_ex_55": {
+          "id": "edge_ex_55",
+          "start": [
+            3400,
+            11800
+          ],
+          "end": [
+            3400,
+            10000
+          ],
+          "profileId": "profile_ex_17"
+        },
+        "edge_ex_56": {
+          "id": "edge_ex_56",
+          "start": [
+            5000,
+            12900
+          ],
+          "end": [
+            7400,
+            12900
+          ],
+          "profileId": "profile_ex_18"
+        },
+        "edge_ex_57": {
+          "id": "edge_ex_57",
+          "start": [
+            7400,
+            12900
+          ],
+          "end": [
+            7400,
+            13350
+          ],
+          "profileId": "profile_ex_18"
+        },
+        "edge_ex_58": {
+          "id": "edge_ex_58",
+          "start": [
+            7400,
+            13350
+          ],
+          "end": [
+            5000,
+            13350
+          ],
+          "profileId": "profile_ex_18"
+        },
+        "edge_ex_59": {
+          "id": "edge_ex_59",
+          "start": [
+            5000,
+            13350
+          ],
+          "end": [
+            5000,
+            12900
+          ],
+          "profileId": "profile_ex_18"
+        },
+        "edge_ex_60": {
+          "id": "edge_ex_60",
+          "start": [
+            10000,
+            19650
+          ],
+          "end": [
+            12400,
+            19650
+          ],
+          "profileId": "profile_ex_19"
+        },
+        "edge_ex_61": {
+          "id": "edge_ex_61",
+          "start": [
+            12400,
+            19650
+          ],
+          "end": [
+            12400,
+            20100
+          ],
+          "profileId": "profile_ex_19"
+        },
+        "edge_ex_62": {
+          "id": "edge_ex_62",
+          "start": [
+            12400,
+            20100
+          ],
+          "end": [
+            10000,
+            20100
+          ],
+          "profileId": "profile_ex_19"
+        },
+        "edge_ex_63": {
+          "id": "edge_ex_63",
+          "start": [
+            10000,
+            20100
+          ],
+          "end": [
+            10000,
+            19650
+          ],
+          "profileId": "profile_ex_19"
+        }
+      },
+      "profiles": {
+        "profile_ex_1": {
+          "id": "profile_ex_1",
+          "name": "Boundary 1",
+          "type": "openPath",
+          "edgeIds": [
+            "edge_ex_1"
+          ],
+          "levelId": "level-0",
+          "levelScope": "all"
+        },
+        "profile_ex_2": {
+          "id": "profile_ex_2",
+          "name": "Boundary 2",
+          "type": "openPath",
+          "edgeIds": [
+            "edge_ex_2"
+          ],
+          "levelId": "level-0",
+          "levelScope": "all"
+        },
+        "profile_ex_3": {
+          "id": "profile_ex_3",
+          "name": "Boundary 3",
+          "type": "openPath",
+          "edgeIds": [
+            "edge_ex_3"
+          ],
+          "levelId": "level-0",
+          "levelScope": "all"
+        },
+        "profile_ex_4": {
+          "id": "profile_ex_4",
+          "name": "Boundary 4",
+          "type": "openPath",
+          "edgeIds": [
+            "edge_ex_4"
+          ],
+          "levelId": "level-0",
+          "levelScope": "all"
+        },
+        "profile_ex_5": {
+          "id": "profile_ex_5",
+          "name": "Building setback",
+          "type": "openPath",
+          "edgeIds": [
+            "edge_ex_5",
+            "edge_ex_6",
+            "edge_ex_7"
+          ],
+          "levelId": "level-0",
+          "levelScope": "all"
+        },
+        "profile_ex_6": {
+          "id": "profile_ex_6",
+          "name": "Ground floor slab outline",
+          "type": "closedProfile",
+          "edgeIds": [
+            "edge_ex_8",
+            "edge_ex_9",
+            "edge_ex_10",
+            "edge_ex_11"
+          ]
+        },
+        "profile_ex_7": {
+          "id": "profile_ex_7",
+          "name": "Ground floor walls outline",
+          "type": "closedProfile",
+          "edgeIds": [
+            "edge_ex_12",
+            "edge_ex_13",
+            "edge_ex_14",
+            "edge_ex_15"
+          ]
+        },
+        "profile_ex_8": {
+          "id": "profile_ex_8",
+          "name": "Ground floor walls hole 1",
+          "type": "closedProfile",
+          "edgeIds": [
+            "edge_ex_16",
+            "edge_ex_17",
+            "edge_ex_18",
+            "edge_ex_19"
+          ]
+        },
+        "profile_ex_9": {
+          "id": "profile_ex_9",
+          "name": "First floor slab outline",
+          "type": "closedProfile",
+          "edgeIds": [
+            "edge_ex_20",
+            "edge_ex_21",
+            "edge_ex_22",
+            "edge_ex_23"
+          ]
+        },
+        "profile_ex_10": {
+          "id": "profile_ex_10",
+          "name": "First floor walls outline",
+          "type": "closedProfile",
+          "edgeIds": [
+            "edge_ex_24",
+            "edge_ex_25",
+            "edge_ex_26",
+            "edge_ex_27"
+          ]
+        },
+        "profile_ex_11": {
+          "id": "profile_ex_11",
+          "name": "First floor walls hole 1",
+          "type": "closedProfile",
+          "edgeIds": [
+            "edge_ex_28",
+            "edge_ex_29",
+            "edge_ex_30",
+            "edge_ex_31"
+          ]
+        },
+        "profile_ex_12": {
+          "id": "profile_ex_12",
+          "name": "Roof outline",
+          "type": "closedProfile",
+          "edgeIds": [
+            "edge_ex_32",
+            "edge_ex_33",
+            "edge_ex_34",
+            "edge_ex_35"
+          ]
+        },
+        "profile_ex_13": {
+          "id": "profile_ex_13",
+          "name": "Front door outline",
+          "type": "closedProfile",
+          "edgeIds": [
+            "edge_ex_36",
+            "edge_ex_37",
+            "edge_ex_38",
+            "edge_ex_39"
+          ]
+        },
+        "profile_ex_14": {
+          "id": "profile_ex_14",
+          "name": "Living window outline",
+          "type": "closedProfile",
+          "edgeIds": [
+            "edge_ex_40",
+            "edge_ex_41",
+            "edge_ex_42",
+            "edge_ex_43"
+          ]
+        },
+        "profile_ex_15": {
+          "id": "profile_ex_15",
+          "name": "Rear sliding door outline",
+          "type": "closedProfile",
+          "edgeIds": [
+            "edge_ex_44",
+            "edge_ex_45",
+            "edge_ex_46",
+            "edge_ex_47"
+          ]
+        },
+        "profile_ex_16": {
+          "id": "profile_ex_16",
+          "name": "Kitchen window outline",
+          "type": "closedProfile",
+          "edgeIds": [
+            "edge_ex_48",
+            "edge_ex_49",
+            "edge_ex_50",
+            "edge_ex_51"
+          ]
+        },
+        "profile_ex_17": {
+          "id": "profile_ex_17",
+          "name": "Study window outline",
+          "type": "closedProfile",
+          "edgeIds": [
+            "edge_ex_52",
+            "edge_ex_53",
+            "edge_ex_54",
+            "edge_ex_55"
+          ]
+        },
+        "profile_ex_18": {
+          "id": "profile_ex_18",
+          "name": "Bedroom 1 window outline",
+          "type": "closedProfile",
+          "edgeIds": [
+            "edge_ex_56",
+            "edge_ex_57",
+            "edge_ex_58",
+            "edge_ex_59"
+          ]
+        },
+        "profile_ex_19": {
+          "id": "profile_ex_19",
+          "name": "Bedroom 2 window outline",
+          "type": "closedProfile",
+          "edgeIds": [
+            "edge_ex_60",
+            "edge_ex_61",
+            "edge_ex_62",
+            "edge_ex_63"
+          ]
+        }
+      },
+      "parameters": {
+        "param_ex_wall": {
+          "id": "param_ex_wall",
+          "name": "External wall",
+          "value": 250,
+          "unit": "mm"
+        },
+        "param_ex_slab": {
+          "id": "param_ex_slab",
+          "name": "Floor slab",
+          "value": 200,
+          "unit": "mm"
+        }
+      },
+      "links": {},
+      "glues": {},
+      "extrusions": {
+        "extrusion_ex_1": {
+          "id": "extrusion_ex_1",
+          "name": "Ground floor slab",
+          "type": "extrudeRegion",
+          "outerProfileId": "profile_ex_6",
+          "holeProfileIds": [],
+          "height": 500,
+          "baseOffset": 10500
+        },
+        "extrusion_ex_2": {
+          "id": "extrusion_ex_2",
+          "name": "Ground floor walls",
+          "type": "extrudeRegion",
+          "outerProfileId": "profile_ex_7",
+          "holeProfileIds": [
+            "profile_ex_8"
+          ],
+          "height": 2800,
+          "baseOffset": 11000
+        },
+        "extrusion_ex_3": {
+          "id": "extrusion_ex_3",
+          "name": "First floor slab",
+          "type": "extrudeRegion",
+          "outerProfileId": "profile_ex_9",
+          "holeProfileIds": [],
+          "height": 200,
+          "baseOffset": 13800
+        },
+        "extrusion_ex_4": {
+          "id": "extrusion_ex_4",
+          "name": "First floor walls",
+          "type": "extrudeRegion",
+          "outerProfileId": "profile_ex_10",
+          "holeProfileIds": [
+            "profile_ex_11"
+          ],
+          "height": 2800,
+          "baseOffset": 14000
+        },
+        "extrusion_ex_5": {
+          "id": "extrusion_ex_5",
+          "name": "Roof",
+          "type": "extrudeRegion",
+          "outerProfileId": "profile_ex_12",
+          "holeProfileIds": [],
+          "height": 300,
+          "baseOffset": 16800
+        },
+        "extrusion_ex_6": {
+          "id": "extrusion_ex_6",
+          "name": "Front door",
+          "type": "extrudeRegion",
+          "outerProfileId": "profile_ex_13",
+          "holeProfileIds": [],
+          "height": 2100,
+          "baseOffset": 11000
+        },
+        "extrusion_ex_7": {
+          "id": "extrusion_ex_7",
+          "name": "Living window",
+          "type": "extrudeRegion",
+          "outerProfileId": "profile_ex_14",
+          "holeProfileIds": [],
+          "height": 1200,
+          "baseOffset": 11900
+        },
+        "extrusion_ex_8": {
+          "id": "extrusion_ex_8",
+          "name": "Rear sliding door",
+          "type": "extrudeRegion",
+          "outerProfileId": "profile_ex_15",
+          "holeProfileIds": [],
+          "height": 2100,
+          "baseOffset": 11000
+        },
+        "extrusion_ex_9": {
+          "id": "extrusion_ex_9",
+          "name": "Kitchen window",
+          "type": "extrudeRegion",
+          "outerProfileId": "profile_ex_16",
+          "holeProfileIds": [],
+          "height": 1200,
+          "baseOffset": 11900
+        },
+        "extrusion_ex_10": {
+          "id": "extrusion_ex_10",
+          "name": "Study window",
+          "type": "extrudeRegion",
+          "outerProfileId": "profile_ex_17",
+          "holeProfileIds": [],
+          "height": 1200,
+          "baseOffset": 11900
+        },
+        "extrusion_ex_11": {
+          "id": "extrusion_ex_11",
+          "name": "Bedroom 1 window",
+          "type": "extrudeRegion",
+          "outerProfileId": "profile_ex_18",
+          "holeProfileIds": [],
+          "height": 1200,
+          "baseOffset": 14900
+        },
+        "extrusion_ex_12": {
+          "id": "extrusion_ex_12",
+          "name": "Bedroom 2 window",
+          "type": "extrudeRegion",
+          "outerProfileId": "profile_ex_19",
+          "holeProfileIds": [],
+          "height": 1200,
+          "baseOffset": 14900
+        }
+      },
+      "walls": {},
+      "solidOps": {
+        "solidop_ex_1": {
+          "id": "solidop_ex_1",
+          "operation": "subtract",
+          "targetId": "extrusion_ex_2",
+          "operatorIds": [
+            "extrusion_ex_6"
+          ]
+        },
+        "solidop_ex_2": {
+          "id": "solidop_ex_2",
+          "operation": "subtract",
+          "targetId": "extrusion_ex_2",
+          "operatorIds": [
+            "extrusion_ex_7"
+          ]
+        },
+        "solidop_ex_3": {
+          "id": "solidop_ex_3",
+          "operation": "subtract",
+          "targetId": "extrusion_ex_2",
+          "operatorIds": [
+            "extrusion_ex_8"
+          ]
+        },
+        "solidop_ex_4": {
+          "id": "solidop_ex_4",
+          "operation": "subtract",
+          "targetId": "extrusion_ex_2",
+          "operatorIds": [
+            "extrusion_ex_9"
+          ]
+        },
+        "solidop_ex_5": {
+          "id": "solidop_ex_5",
+          "operation": "subtract",
+          "targetId": "extrusion_ex_2",
+          "operatorIds": [
+            "extrusion_ex_10"
+          ]
+        },
+        "solidop_ex_6": {
+          "id": "solidop_ex_6",
+          "operation": "subtract",
+          "targetId": "extrusion_ex_4",
+          "operatorIds": [
+            "extrusion_ex_11"
+          ]
+        },
+        "solidop_ex_7": {
+          "id": "solidop_ex_7",
+          "operation": "subtract",
+          "targetId": "extrusion_ex_4",
+          "operatorIds": [
+            "extrusion_ex_12"
+          ]
+        }
+      },
+      "groups": {
+        "group_ex_lot": {
+          "id": "group_ex_lot",
+          "name": "Lot boundary",
+          "transform": {
+            "position": [
+              0,
+              0
+            ],
+            "rotation": 0
+          },
+          "memberIds": [
+            "profile_ex_1",
+            "profile_ex_2",
+            "profile_ex_3",
+            "profile_ex_4"
+          ],
+          "layerId": "layer_ex_boundaries"
+        },
+        "group_ex_setback": {
+          "id": "group_ex_setback",
+          "name": "Setbacks",
+          "transform": {
+            "position": [
+              0,
+              0
+            ],
+            "rotation": 0
+          },
+          "memberIds": [
+            "profile_ex_5"
+          ],
+          "layerId": "layer_ex_boundaries"
+        }
+      },
+      "layers": {
+        "layer_ex_boundaries": {
+          "id": "layer_ex_boundaries",
+          "name": "Boundaries"
+        },
+        "layer_ex_site": {
+          "id": "layer_ex_site",
+          "name": "Site"
+        },
+        "layer_ex_neighbour": {
+          "id": "layer_ex_neighbour",
+          "name": "Neighbour"
+        }
+      },
+      "levels": {
+        "level-0": {
+          "id": "level-0",
+          "name": "DATUM",
+          "elevation": 0
+        },
+        "level_ex_gf": {
+          "id": "level_ex_gf",
+          "name": "GROUND FLOOR",
+          "elevation": 11000
+        },
+        "level_ex_ff": {
+          "id": "level_ex_ff",
+          "name": "FIRST FLOOR",
+          "elevation": 14000
+        },
+        "level_ex_roof": {
+          "id": "level_ex_roof",
+          "name": "ROOF",
+          "elevation": 16800
+        }
+      },
+      "pens": {
+        "pen-fine": {
+          "id": "pen-fine",
+          "name": "Fine",
+          "color": "#000000",
+          "weight": 0.13
+        },
+        "pen-medium": {
+          "id": "pen-medium",
+          "name": "Medium",
+          "color": "#000000",
+          "weight": 0.25
+        },
+        "pen-heavy": {
+          "id": "pen-heavy",
+          "name": "Heavy",
+          "color": "#000000",
+          "weight": 0.5
+        },
+        "pen-extra": {
+          "id": "pen-extra",
+          "name": "Extra Heavy",
+          "color": "#000000",
+          "weight": 0.7
+        }
+      },
+      "lineTypes": {
+        "line-solid": {
+          "id": "line-solid",
+          "name": "Solid",
+          "segments": [],
+          "scale": "paper",
+          "round": 0
+        },
+        "line-dashed": {
+          "id": "line-dashed",
+          "name": "Dashed",
+          "segments": [
+            {
+              "dash": 1.5,
+              "gap": 1
+            }
+          ],
+          "scale": "paper",
+          "round": 0
+        },
+        "line-dotted": {
+          "id": "line-dotted",
+          "name": "Dotted",
+          "segments": [
+            {
+              "dash": 0.2,
+              "gap": 0.8
+            }
+          ],
+          "scale": "paper",
+          "round": 1
+        },
+        "line-center": {
+          "id": "line-center",
+          "name": "Center",
+          "segments": [
+            {
+              "dash": 6,
+              "gap": 1.5
+            },
+            {
+              "dash": 1,
+              "gap": 1.5
+            }
+          ],
+          "scale": "paper",
+          "round": 0
+        },
+        "line-hidden": {
+          "id": "line-hidden",
+          "name": "Hidden",
+          "segments": [
+            {
+              "dash": 0.8,
+              "gap": 0.7
+            }
+          ],
+          "scale": "paper",
+          "round": 0
+        }
+      },
+      "materials": {
+        "mat-default": {
+          "id": "mat-default",
+          "name": "Default",
+          "color": "#94a3b8",
+          "roughness": 0.9,
+          "metalness": 0
+        }
+      },
+      "fills": {
+        "fill-solid": {
+          "id": "fill-solid",
+          "name": "Solid",
+          "pattern": "solid",
+          "color": "#cbd5e1"
+        },
+        "fill-hatch": {
+          "id": "fill-hatch",
+          "name": "Hatch 45°",
+          "pattern": "hatch45",
+          "color": "#475569"
+        },
+        "fill-concrete": {
+          "id": "fill-concrete",
+          "name": "Concrete",
+          "pattern": "concrete",
+          "color": "#64748b"
+        },
+        "fill-earth": {
+          "id": "fill-earth",
+          "name": "Earth",
+          "pattern": "earth",
+          "color": "#92765a"
+        }
+      },
+      "hatchPatterns": {
+        "hp-grid": {
+          "id": "hp-grid",
+          "name": "Grid",
+          "families": [
+            {
+              "angle": 0,
+              "spacing": 300
+            },
+            {
+              "angle": 90,
+              "spacing": 300
+            }
+          ]
+        },
+        "hp-diagonal-grid": {
+          "id": "hp-diagonal-grid",
+          "name": "Diagonal grid",
+          "families": [
+            {
+              "angle": 45,
+              "spacing": 250
+            },
+            {
+              "angle": -45,
+              "spacing": 250
+            }
+          ]
+        },
+        "hp-timber": {
+          "id": "hp-timber",
+          "name": "Timber",
+          "families": [
+            {
+              "angle": 45,
+              "spacing": 140
+            },
+            {
+              "angle": 45,
+              "spacing": 140,
+              "offset": 45
+            }
+          ]
+        },
+        "hp-dashed-45": {
+          "id": "hp-dashed-45",
+          "name": "Dashed 45°",
+          "families": [
+            {
+              "angle": 45,
+              "spacing": 220,
+              "dash": [
+                120,
+                80
+              ]
+            }
+          ]
+        }
+      },
+      "views": {},
+      "sheets": {},
+      "annotations": {
+        "text_ex_address": {
+          "id": "text_ex_address",
+          "kind": "text",
+          "position": [
+            9000,
+            -9000
+          ],
+          "text": "{{Project Address}}",
+          "styleId": "text-default",
+          "space": "model"
+        }
+      },
+      "references": {},
+      "terrains": {
+        "terrain_ex_site": {
+          "id": "terrain_ex_site",
+          "name": "Site",
+          "boundary": [
+            [
+              0,
+              0,
+              10000
+            ],
+            [
+              18000,
+              0,
+              9730
+            ],
+            [
+              18000,
+              36000,
+              11851
+            ],
+            [
+              0,
+              36000,
+              12160
+            ]
+          ],
+          "points": {},
+          "contours": {
+            "contour_ex_1": {
+              "id": "contour_ex_1",
+              "points": [
+                [
+                  17800,
+                  4067,
+                  10000
+                ],
+                [
+                  17225,
+                  3800,
+                  10000
+                ],
+                [
+                  16600,
+                  3532,
+                  10000
+                ],
+                [
+                  16200,
+                  3373,
+                  10000
+                ],
+                [
+                  15400,
+                  3081,
+                  10000
+                ],
+                [
+                  15000,
+                  2946,
+                  10000
+                ],
+                [
+                  14200,
+                  2699,
+                  10000
+                ],
+                [
+                  13800,
+                  2585,
+                  10000
+                ],
+                [
+                  13000,
+                  2374,
+                  10000
+                ],
+                [
+                  12273,
+                  2200,
+                  10000
+                ],
+                [
+                  11800,
+                  2095,
+                  10000
+                ],
+                [
+                  11000,
+                  1929,
+                  10000
+                ],
+                [
+                  10331,
+                  1800,
+                  10000
+                ],
+                [
+                  9800,
+                  1703,
+                  10000
+                ],
+                [
+                  9000,
+                  1566,
+                  10000
+                ],
+                [
+                  8200,
+                  1435,
+                  10000
+                ],
+                [
+                  7800,
+                  1372,
+                  10000
+                ],
+                [
+                  7000,
+                  1249,
+                  10000
+                ],
+                [
+                  6200,
+                  1128,
+                  10000
+                ],
+                [
+                  5400,
+                  1007,
+                  10000
+                ],
+                [
+                  5000,
+                  945,
+                  10000
+                ],
+                [
+                  4200,
+                  820,
+                  10000
+                ],
+                [
+                  3400,
+                  689,
+                  10000
+                ],
+                [
+                  2882,
+                  600,
+                  10000
+                ],
+                [
+                  2200,
+                  476,
+                  10000
+                ],
+                [
+                  1400,
+                  318,
+                  10000
+                ],
+                [
+                  849,
+                  200,
+                  10000
+                ],
+                [
+                  200,
+                  49,
+                  10000
+                ]
+              ],
+              "closed": false
+            },
+            "contour_ex_2": {
+              "id": "contour_ex_2",
+              "points": [
+                [
+                  17800,
+                  7952,
+                  10250
+                ],
+                [
+                  17400,
+                  7682,
+                  10250
+                ],
+                [
+                  16962,
+                  7400,
+                  10250
+                ],
+                [
+                  16295,
+                  7000,
+                  10250
+                ],
+                [
+                  15800,
+                  6725,
+                  10250
+                ],
+                [
+                  15400,
+                  6517,
+                  10250
+                ],
+                [
+                  14740,
+                  6200,
+                  10250
+                ],
+                [
+                  14200,
+                  5963,
+                  10250
+                ],
+                [
+                  13800,
+                  5800,
+                  10250
+                ],
+                [
+                  13000,
+                  5505,
+                  10250
+                ],
+                [
+                  12600,
+                  5371,
+                  10250
+                ],
+                [
+                  11800,
+                  5131,
+                  10250
+                ],
+                [
+                  11310,
+                  5000,
+                  10250
+                ],
+                [
+                  10600,
+                  4830,
+                  10250
+                ],
+                [
+                  9800,
+                  4664,
+                  10250
+                ],
+                [
+                  9400,
+                  4591,
+                  10250
+                ],
+                [
+                  8600,
+                  4463,
+                  10250
+                ],
+                [
+                  7800,
+                  4357,
+                  10250
+                ],
+                [
+                  7000,
+                  4271,
+                  10250
+                ],
+                [
+                  6200,
+                  4204,
+                  10250
+                ],
+                [
+                  5800,
+                  4177,
+                  10250
+                ],
+                [
+                  5000,
+                  4136,
+                  10250
+                ],
+                [
+                  4200,
+                  4110,
+                  10250
+                ],
+                [
+                  3400,
+                  4098,
+                  10250
+                ],
+                [
+                  2600,
+                  4098,
+                  10250
+                ],
+                [
+                  1800,
+                  4110,
+                  10250
+                ],
+                [
+                  1000,
+                  4131,
+                  10250
+                ],
+                [
+                  200,
+                  4159,
+                  10250
+                ]
+              ],
+              "closed": false
+            },
+            "contour_ex_3": {
+              "id": "contour_ex_3",
+              "points": [
+                [
+                  17800,
+                  11977,
+                  10500
+                ],
+                [
+                  17400,
+                  11653,
+                  10500
+                ],
+                [
+                  17000,
+                  11337,
+                  10500
+                ],
+                [
+                  16559,
+                  11000,
+                  10500
+                ],
+                [
+                  16007,
+                  10600,
+                  10500
+                ],
+                [
+                  15421,
+                  10200,
+                  10500
+                ],
+                [
+                  15000,
+                  9931,
+                  10500
+                ],
+                [
+                  14600,
+                  9690,
+                  10500
+                ],
+                [
+                  14085,
+                  9400,
+                  10500
+                ],
+                [
+                  13400,
+                  9049,
+                  10500
+                ],
+                [
+                  13000,
+                  8863,
+                  10500
+                ],
+                [
+                  12378,
+                  8600,
+                  10500
+                ],
+                [
+                  11800,
+                  8382,
+                  10500
+                ],
+                [
+                  11251,
+                  8200,
+                  10500
+                ],
+                [
+                  10600,
+                  8011,
+                  10500
+                ],
+                [
+                  9800,
+                  7820,
+                  10500
+                ],
+                [
+                  9400,
+                  7740,
+                  10500
+                ],
+                [
+                  8600,
+                  7611,
+                  10500
+                ],
+                [
+                  7800,
+                  7520,
+                  10500
+                ],
+                [
+                  7000,
+                  7466,
+                  10500
+                ],
+                [
+                  6200,
+                  7447,
+                  10500
+                ],
+                [
+                  5400,
+                  7462,
+                  10500
+                ],
+                [
+                  4600,
+                  7510,
+                  10500
+                ],
+                [
+                  3800,
+                  7589,
+                  10500
+                ],
+                [
+                  3000,
+                  7698,
+                  10500
+                ],
+                [
+                  2395,
+                  7800,
+                  10500
+                ],
+                [
+                  1800,
+                  7914,
+                  10500
+                ],
+                [
+                  1000,
+                  8088,
+                  10500
+                ],
+                [
+                  531,
+                  8200,
+                  10500
+                ]
+              ],
+              "closed": false
+            },
+            "contour_ex_4": {
+              "id": "contour_ex_4",
+              "points": [
+                [
+                  17800,
+                  16195,
+                  10750
+                ],
+                [
+                  17322,
+                  15800,
+                  10750
+                ],
+                [
+                  16837,
+                  15400,
+                  10750
+                ],
+                [
+                  16348,
+                  15000,
+                  10750
+                ],
+                [
+                  15849,
+                  14600,
+                  10750
+                ],
+                [
+                  15400,
+                  14251,
+                  10750
+                ],
+                [
+                  15000,
+                  13952,
+                  10750
+                ],
+                [
+                  14600,
+                  13663,
+                  10750
+                ],
+                [
+                  14200,
+                  13387,
+                  10750
+                ],
+                [
+                  13597,
+                  13000,
+                  10750
+                ],
+                [
+                  13000,
+                  12648,
+                  10750
+                ],
+                [
+                  12600,
+                  12433,
+                  10750
+                ],
+                [
+                  12132,
+                  12200,
+                  10750
+                ],
+                [
+                  11400,
+                  11880,
+                  10750
+                ],
+                [
+                  11000,
+                  11727,
+                  10750
+                ],
+                [
+                  10200,
+                  11468,
+                  10750
+                ],
+                [
+                  9800,
+                  11361,
+                  10750
+                ],
+                [
+                  9000,
+                  11191,
+                  10750
+                ],
+                [
+                  8200,
+                  11077,
+                  10750
+                ],
+                [
+                  7400,
+                  11017,
+                  10750
+                ],
+                [
+                  6600,
+                  11009,
+                  10750
+                ],
+                [
+                  5800,
+                  11051,
+                  10750
+                ],
+                [
+                  5000,
+                  11140,
+                  10750
+                ],
+                [
+                  4200,
+                  11273,
+                  10750
+                ],
+                [
+                  3601,
+                  11400,
+                  10750
+                ],
+                [
+                  3000,
+                  11547,
+                  10750
+                ],
+                [
+                  2200,
+                  11771,
+                  10750
+                ],
+                [
+                  1800,
+                  11894,
+                  10750
+                ],
+                [
+                  1000,
+                  12155,
+                  10750
+                ],
+                [
+                  600,
+                  12291,
+                  10750
+                ]
+              ],
+              "closed": false
+            },
+            "contour_ex_5": {
+              "id": "contour_ex_5",
+              "points": [
+                [
+                  17770,
+                  20600,
+                  11000
+                ],
+                [
+                  17179,
+                  20200,
+                  11000
+                ],
+                [
+                  16615,
+                  19800,
+                  11000
+                ],
+                [
+                  16200,
+                  19498,
+                  11000
+                ],
+                [
+                  15800,
+                  19202,
+                  11000
+                ],
+                [
+                  15400,
+                  18904,
+                  11000
+                ],
+                [
+                  14993,
+                  18600,
+                  11000
+                ],
+                [
+                  14450,
+                  18200,
+                  11000
+                ],
+                [
+                  13895,
+                  17800,
+                  11000
+                ],
+                [
+                  13400,
+                  17457,
+                  11000
+                ],
+                [
+                  13000,
+                  17193,
+                  11000
+                ],
+                [
+                  12600,
+                  16940,
+                  11000
+                ],
+                [
+                  12016,
+                  16600,
+                  11000
+                ],
+                [
+                  11400,
+                  16276,
+                  11000
+                ],
+                [
+                  11000,
+                  16088,
+                  11000
+                ],
+                [
+                  10295,
+                  15800,
+                  11000
+                ],
+                [
+                  9800,
+                  15631,
+                  11000
+                ],
+                [
+                  9000,
+                  15416,
+                  11000
+                ],
+                [
+                  8600,
+                  15336,
+                  11000
+                ],
+                [
+                  7800,
+                  15228,
+                  11000
+                ],
+                [
+                  7000,
+                  15186,
+                  11000
+                ],
+                [
+                  6200,
+                  15206,
+                  11000
+                ],
+                [
+                  5400,
+                  15282,
+                  11000
+                ],
+                [
+                  4647,
+                  15400,
+                  11000
+                ],
+                [
+                  4200,
+                  15488,
+                  11000
+                ],
+                [
+                  3400,
+                  15675,
+                  11000
+                ],
+                [
+                  2924,
+                  15800,
+                  11000
+                ],
+                [
+                  2200,
+                  16005,
+                  11000
+                ],
+                [
+                  1547,
+                  16200,
+                  11000
+                ],
+                [
+                  1000,
+                  16366,
+                  11000
+                ],
+                [
+                  225,
+                  16600,
+                  11000
+                ]
+              ],
+              "closed": false
+            },
+            "contour_ex_6": {
+              "id": "contour_ex_6",
+              "points": [
+                [
+                  17400,
+                  25055,
+                  11250
+                ],
+                [
+                  17000,
+                  24904,
+                  11250
+                ],
+                [
+                  16256,
+                  24600,
+                  11250
+                ],
+                [
+                  15800,
+                  24398,
+                  11250
+                ],
+                [
+                  15377,
+                  24200,
+                  11250
+                ],
+                [
+                  14600,
+                  23811,
+                  11250
+                ],
+                [
+                  14200,
+                  23601,
+                  11250
+                ],
+                [
+                  13800,
+                  23383,
+                  11250
+                ],
+                [
+                  13111,
+                  23000,
+                  11250
+                ],
+                [
+                  12600,
+                  22711,
+                  11250
+                ],
+                [
+                  12200,
+                  22487,
+                  11250
+                ],
+                [
+                  11679,
+                  22200,
+                  11250
+                ],
+                [
+                  11000,
+                  21841,
+                  11250
+                ],
+                [
+                  10600,
+                  21644,
+                  11250
+                ],
+                [
+                  10069,
+                  21400,
+                  11250
+                ],
+                [
+                  9400,
+                  21125,
+                  11250
+                ],
+                [
+                  9000,
+                  20981,
+                  11250
+                ],
+                [
+                  8200,
+                  20743,
+                  11250
+                ],
+                [
+                  7563,
+                  20600,
+                  11250
+                ],
+                [
+                  7000,
+                  20505,
+                  11250
+                ],
+                [
+                  6200,
+                  20421,
+                  11250
+                ],
+                [
+                  5400,
+                  20388,
+                  11250
+                ],
+                [
+                  4600,
+                  20397,
+                  11250
+                ],
+                [
+                  3800,
+                  20440,
+                  11250
+                ],
+                [
+                  3000,
+                  20507,
+                  11250
+                ],
+                [
+                  2200,
+                  20589,
+                  11250
+                ],
+                [
+                  1800,
+                  20633,
+                  11250
+                ],
+                [
+                  1000,
+                  20724,
+                  11250
+                ],
+                [
+                  200,
+                  20812,
+                  11250
+                ]
+              ],
+              "closed": false
+            },
+            "contour_ex_7": {
+              "id": "contour_ex_7",
+              "points": [
+                [
+                  17400,
+                  29804,
+                  11500
+                ],
+                [
+                  16707,
+                  29800,
+                  11500
+                ],
+                [
+                  16200,
+                  29791,
+                  11500
+                ],
+                [
+                  15400,
+                  29761,
+                  11500
+                ],
+                [
+                  14600,
+                  29707,
+                  11500
+                ],
+                [
+                  13800,
+                  29619,
+                  11500
+                ],
+                [
+                  13000,
+                  29493,
+                  11500
+                ],
+                [
+                  12543,
+                  29400,
+                  11500
+                ],
+                [
+                  11800,
+                  29215,
+                  11500
+                ],
+                [
+                  11095,
+                  29000,
+                  11500
+                ],
+                [
+                  10600,
+                  28826,
+                  11500
+                ],
+                [
+                  10021,
+                  28600,
+                  11500
+                ],
+                [
+                  9400,
+                  28336,
+                  11500
+                ],
+                [
+                  9000,
+                  28155,
+                  11500
+                ],
+                [
+                  8247,
+                  27800,
+                  11500
+                ],
+                [
+                  7800,
+                  27585,
+                  11500
+                ],
+                [
+                  7400,
+                  27393,
+                  11500
+                ],
+                [
+                  6600,
+                  27016,
+                  11500
+                ],
+                [
+                  6200,
+                  26835,
+                  11500
+                ],
+                [
+                  5659,
+                  26600,
+                  11500
+                ],
+                [
+                  5000,
+                  26333,
+                  11500
+                ],
+                [
+                  4600,
+                  26182,
+                  11500
+                ],
+                [
+                  3800,
+                  25907,
+                  11500
+                ],
+                [
+                  3400,
+                  25781,
+                  11500
+                ],
+                [
+                  2600,
+                  25555,
+                  11500
+                ],
+                [
+                  1980,
+                  25400,
+                  11500
+                ],
+                [
+                  1400,
+                  25269,
+                  11500
+                ],
+                [
+                  600,
+                  25108,
+                  11500
+                ],
+                [
+                  0,
+                  25000,
+                  11500
+                ]
+              ],
+              "closed": false
+            },
+            "contour_ex_8": {
+              "id": "contour_ex_8",
+              "points": [
+                [
+                  17800,
+                  34296,
+                  11750
+                ],
+                [
+                  17000,
+                  34498,
+                  11750
+                ],
+                [
+                  16586,
+                  34600,
+                  11750
+                ],
+                [
+                  15800,
+                  34781,
+                  11750
+                ],
+                [
+                  15000,
+                  34944,
+                  11750
+                ],
+                [
+                  14600,
+                  35013,
+                  11750
+                ],
+                [
+                  13800,
+                  35120,
+                  11750
+                ],
+                [
+                  13000,
+                  35180,
+                  11750
+                ],
+                [
+                  12200,
+                  35183,
+                  11750
+                ],
+                [
+                  11400,
+                  35124,
+                  11750
+                ],
+                [
+                  10617,
+                  35000,
+                  11750
+                ],
+                [
+                  10200,
+                  34905,
+                  11750
+                ],
+                [
+                  9400,
+                  34668,
+                  11750
+                ],
+                [
+                  9000,
+                  34522,
+                  11750
+                ],
+                [
+                  8253,
+                  34200,
+                  11750
+                ],
+                [
+                  7800,
+                  33976,
+                  11750
+                ],
+                [
+                  7400,
+                  33762,
+                  11750
+                ],
+                [
+                  6783,
+                  33400,
+                  11750
+                ],
+                [
+                  6200,
+                  33035,
+                  11750
+                ],
+                [
+                  5800,
+                  32771,
+                  11750
+                ],
+                [
+                  5400,
+                  32500,
+                  11750
+                ],
+                [
+                  4963,
+                  32200,
+                  11750
+                ],
+                [
+                  4388,
+                  31800,
+                  11750
+                ],
+                [
+                  3806,
+                  31400,
+                  11750
+                ],
+                [
+                  3400,
+                  31125,
+                  11750
+                ],
+                [
+                  3000,
+                  30860,
+                  11750
+                ],
+                [
+                  2595,
+                  30600,
+                  11750
+                ],
+                [
+                  1944,
+                  30200,
+                  11750
+                ],
+                [
+                  1400,
+                  29886,
+                  11750
+                ],
+                [
+                  1000,
+                  29668,
+                  11750
+                ],
+                [
+                  482,
+                  29400,
+                  11750
+                ]
+              ],
+              "closed": false
+            },
+            "contour_ex_9": {
+              "id": "contour_ex_9",
+              "points": [
+                [
+                  3166,
+                  35800,
+                  12000
+                ],
+                [
+                  2668,
+                  35400,
+                  12000
+                ],
+                [
+                  2200,
+                  35023,
+                  12000
+                ],
+                [
+                  1800,
+                  34702,
+                  12000
+                ],
+                [
+                  1400,
+                  34386,
+                  12000
+                ],
+                [
+                  1000,
+                  34075,
+                  12000
+                ],
+                [
+                  600,
+                  33771,
+                  12000
+                ],
+                [
+                  93,
+                  33400,
+                  12000
+                ]
+              ],
+              "closed": false
+            }
+          },
+          "layerId": "layer_ex_site",
+          "regions": {}
+        },
+        "terrain_ex_east": {
+          "id": "terrain_ex_east",
+          "name": "Neighbour roof east",
+          "boundary": [
+            [
+              21000,
+              7000,
+              12800
+            ],
+            [
+              29000,
+              7000,
+              12500
+            ],
+            [
+              29000,
+              19000,
+              13200
+            ],
+            [
+              21000,
+              19000,
+              13500
+            ]
+          ],
+          "points": {},
+          "contours": {},
+          "regions": {},
+          "layerId": "layer_ex_neighbour"
+        },
+        "terrain_ex_east_lot": {
+          "id": "terrain_ex_east_lot",
+          "name": "Neighbour ground east",
+          "boundary": [
+            [
+              18000,
+              0,
+              9730
+            ],
+            [
+              30000,
+              0,
+              9550
+            ],
+            [
+              30000,
+              36000,
+              11910
+            ],
+            [
+              18000,
+              36000,
+              11851
+            ]
+          ],
+          "points": {},
+          "contours": {},
+          "regions": {},
+          "layerId": "layer_ex_neighbour"
+        }
+      },
+      "projectInfo": {
+        "pi-name": {
+          "id": "pi-name",
+          "name": "Project Name",
+          "value": "Example House"
+        },
+        "pi-client": {
+          "id": "pi-client",
+          "name": "Client",
+          "value": "Sam Example"
+        },
+        "pi-address": {
+          "id": "pi-address",
+          "name": "Project Address",
+          "value": "1 Example Street, Example Town"
+        },
+        "pi-architect": {
+          "id": "pi-architect",
+          "name": "Architect",
+          "value": "Alex Example"
+        }
+      },
+      "textStyles": {
+        "text-default": {
+          "id": "text-default",
+          "name": "Default",
+          "height": 250,
+          "color": "#1e293b"
+        }
+      }
+    },
+    "space_reference": {
+      "version": 5,
+      "edges": {},
+      "profiles": {},
+      "parameters": {},
+      "links": {},
+      "glues": {},
+      "extrusions": {},
+      "walls": {},
+      "solidOps": {},
+      "groups": {},
+      "layers": {},
+      "levels": {
+        "level-0": {
+          "id": "level-0",
+          "name": "Level 0",
+          "elevation": 0
+        }
+      },
+      "pens": {
+        "pen-fine": {
+          "id": "pen-fine",
+          "name": "Fine",
+          "color": "#1e293b",
+          "weight": 0.13
+        },
+        "pen-medium": {
+          "id": "pen-medium",
+          "name": "Medium",
+          "color": "#1e293b",
+          "weight": 0.25
+        },
+        "pen-heavy": {
+          "id": "pen-heavy",
+          "name": "Heavy",
+          "color": "#0f172a",
+          "weight": 0.5
+        },
+        "pen-extra": {
+          "id": "pen-extra",
+          "name": "Extra Heavy",
+          "color": "#000000",
+          "weight": 0.7
+        }
+      },
+      "lineTypes": {
+        "line-solid": {
+          "id": "line-solid",
+          "name": "Solid",
+          "segments": [],
+          "scale": "paper",
+          "round": 0
+        },
+        "line-dashed": {
+          "id": "line-dashed",
+          "name": "Dashed",
+          "segments": [
+            {
+              "dash": 1.5,
+              "gap": 1
+            }
+          ],
+          "scale": "paper",
+          "round": 0
+        },
+        "line-dotted": {
+          "id": "line-dotted",
+          "name": "Dotted",
+          "segments": [
+            {
+              "dash": 0.2,
+              "gap": 0.8
+            }
+          ],
+          "scale": "paper",
+          "round": 1
+        },
+        "line-center": {
+          "id": "line-center",
+          "name": "Center",
+          "segments": [
+            {
+              "dash": 6,
+              "gap": 1.5
+            },
+            {
+              "dash": 1,
+              "gap": 1.5
+            }
+          ],
+          "scale": "paper",
+          "round": 0
+        },
+        "line-hidden": {
+          "id": "line-hidden",
+          "name": "Hidden",
+          "segments": [
+            {
+              "dash": 0.8,
+              "gap": 0.7
+            }
+          ],
+          "scale": "paper",
+          "round": 0
+        }
+      },
+      "materials": {
+        "mat-default": {
+          "id": "mat-default",
+          "name": "Default",
+          "color": "#94a3b8",
+          "roughness": 0.9,
+          "metalness": 0
+        }
+      },
+      "fills": {
+        "fill-solid": {
+          "id": "fill-solid",
+          "name": "Solid",
+          "pattern": "solid",
+          "color": "#cbd5e1"
+        },
+        "fill-hatch": {
+          "id": "fill-hatch",
+          "name": "Hatch 45°",
+          "pattern": "hatch45",
+          "color": "#475569"
+        },
+        "fill-concrete": {
+          "id": "fill-concrete",
+          "name": "Concrete",
+          "pattern": "concrete",
+          "color": "#64748b"
+        },
+        "fill-earth": {
+          "id": "fill-earth",
+          "name": "Earth",
+          "pattern": "earth",
+          "color": "#92765a"
+        }
+      },
+      "hatchPatterns": {
+        "hp-grid": {
+          "id": "hp-grid",
+          "name": "Grid",
+          "families": [
+            {
+              "angle": 0,
+              "spacing": 300
+            },
+            {
+              "angle": 90,
+              "spacing": 300
+            }
+          ]
+        },
+        "hp-diagonal-grid": {
+          "id": "hp-diagonal-grid",
+          "name": "Diagonal grid",
+          "families": [
+            {
+              "angle": 45,
+              "spacing": 250
+            },
+            {
+              "angle": -45,
+              "spacing": 250
+            }
+          ]
+        },
+        "hp-timber": {
+          "id": "hp-timber",
+          "name": "Timber",
+          "families": [
+            {
+              "angle": 45,
+              "spacing": 140
+            },
+            {
+              "angle": 45,
+              "spacing": 140,
+              "offset": 45
+            }
+          ]
+        },
+        "hp-dashed-45": {
+          "id": "hp-dashed-45",
+          "name": "Dashed 45°",
+          "families": [
+            {
+              "angle": 45,
+              "spacing": 220,
+              "dash": [
+                120,
+                80
+              ]
+            }
+          ]
+        }
+      },
+      "views": {
+        "view_ex_boundaries": {
+          "id": "view_ex_boundaries",
+          "name": "Boundaries",
+          "kind": "plan",
+          "levelId": "level-0",
+          "scale": 100,
+          "hiddenDxfLayers": {}
+        },
+        "view_ex_boundaries_plus": {
+          "id": "view_ex_boundaries_plus",
+          "name": "B+",
+          "kind": "plan",
+          "levelId": "level-0",
+          "scale": 100
+        }
+      },
+      "sheets": {},
+      "annotations": {},
+      "references": {
+        "ref_example_plan": {
+          "id": "ref_example_plan",
+          "name": "Survey",
+          "kind": "dxf",
+          "fileName": "SURVEY.dxf",
+          "size": 55186,
+          "addedAt": 0,
+          "placement": {
+            "x": 0,
+            "y": 0,
+            "scale": 1,
+            "rotation": 0
+          }
+        }
+      },
+      "terrains": {},
+      "projectInfo": {
+        "pi-name": {
+          "id": "pi-name",
+          "name": "Project Name",
+          "value": ""
+        },
+        "pi-client": {
+          "id": "pi-client",
+          "name": "Client",
+          "value": ""
+        },
+        "pi-address": {
+          "id": "pi-address",
+          "name": "Project Address",
+          "value": ""
+        },
+        "pi-architect": {
+          "id": "pi-architect",
+          "name": "Architect",
+          "value": ""
+        }
+      },
+      "textStyles": {
+        "text-default": {
+          "id": "text-default",
+          "name": "Default",
+          "height": 250,
+          "color": "#1e293b"
+        }
+      }
+    }
+  }
+}

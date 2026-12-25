@@ -1,0 +1,33 @@
+{
+  "fixture": 1,
+  "port": "terrain-tin-cdt@1",
+  "id": "robust/coincident/hole-shares-boundary-edge~shuffle7",
+  "tier": "s",
+  "tags": ["robust","cat:coincident","exterior:drop","probe:dropsHoleInteriors=true","metamorphic:shuffle-pieces"],
+  "source": {"kind":"generator","model":"robust:terrain-tin-cdt","generator":"lab/robust/terrain-tin-cdt.ts","params":{"base":"robust/coincident/hole-shares-boundary-edge","transform":{"kind":"shuffle-pieces","seed":7}}},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":100000000,"holes":[[0,1,4]]},
+  "tolerance": {},
+  "knownDefect": {},
+  "metamorphic": {"base":"robust/coincident/hole-shares-boundary-edge","transform":{"kind":"shuffle-pieces","seed":7}},
+  "input": {
+    "points": [
+      [0,0],
+      [10000,0],
+      [10000,10000],
+      [0,10000],
+      [5000,2500]
+    ],
+    "edges": [
+      [1,4],
+      [1,2],
+      [2,3],
+      [3,0],
+      [4,0],
+      [0,1]
+    ],
+    "delaunay": true,
+    "exterior": "drop"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "fixture": 1,
+  "port": "roof-skeleton-2d@1",
+  "id": "robust/collinear/splayed-bay",
+  "tier": "s",
+  "tags": ["robust","cat:collinear","splayed"],
+  "source": {"kind":"hand","model":"robust:roof-skeleton-2d"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":99968615.6124},
+  "tolerance": {"lengthMm":0.01},
+  "knownDefect": {},
+  "input": {
+    "ring": [
+      [0,0],
+      [6000,0],
+      [6692.820323,-1200],
+      [9307.179677,-1200],
+      [10000,0],
+      [16000,0],
+      [16000,6000],
+      [0,6000]
+    ],
+    "speeds": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  }
+}

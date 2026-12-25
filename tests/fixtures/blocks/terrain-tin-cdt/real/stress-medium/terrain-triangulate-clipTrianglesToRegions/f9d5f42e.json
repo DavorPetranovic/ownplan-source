@@ -1,0 +1,36 @@
+{
+  "fixture": 1,
+  "port": "terrain-tin-cdt@1",
+  "id": "real/stress-medium/terrain-triangulate-clipTrianglesToRegions/f9d5f42e",
+  "tier": "s",
+  "tags": ["real","synthetic","callsite:src/core/terrain/triangulate.ts#clipTrianglesToRegions","exterior:keep"],
+  "source": {"kind":"model","model":"stress-medium","file":"scripts/examples/block-fixtures.ts","generator":"scripts/examples/block-fixtures.ts","seed":1,"site":"src/core/terrain/triangulate.ts#clipTrianglesToRegions","op":"keep"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "points": [
+      [30000,-14000],
+      [30000,-8000],
+      [-10000,-8000],
+      [18500,-12275],
+      [18500,-8000],
+      [15000,-8000],
+      [15000,-11750],
+      [2000,-9800],
+      [2000,-8000],
+      [500,-8000],
+      [500,-9575]
+    ],
+    "edges": [
+      [3,4],
+      [5,6],
+      [7,8],
+      [9,10]
+    ],
+    "delaunay": true,
+    "exterior": "keep"
+  }
+}

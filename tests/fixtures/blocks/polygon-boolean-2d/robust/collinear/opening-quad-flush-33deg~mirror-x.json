@@ -1,0 +1,22 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "robust/collinear/opening-quad-flush-33deg~mirror-x",
+  "tier": "s",
+  "tags": ["robust","cat:collinear","app-shape","callsite:src/core/wall/mesh.ts#intersectRings","metamorphic:mirror-x"],
+  "source": {"kind":"generator","model":"robust:polygon-boolean-2d","generator":"lab/robust/polygon-boolean-2d.ts","params":{"base":"robust/collinear/opening-quad-flush-33deg","transform":{"kind":"mirror-x"}}},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":{"union":1000000,"intersection":180000,"difference":820000,"xor":820000}},
+  "tolerance": {},
+  "knownDefect": {"polygon-clipping@0.15.7":"BUILD-LOG M1-app F1: throws (SweepLine segment not found, output ring not closed, or stack overflow); BUILD-LOG M1-app F2: non-simple output ring (a vertex on a non-adjacent edge of its own ring)"},
+  "metamorphic": {"base":"robust/collinear/opening-quad-flush-33deg","transform":{"kind":"mirror-x"}},
+  "input": {
+    "subject": [
+      {"outer":[[0,0],[-4193.35283972712,2723.1951750751355],[-4084.4250327241148,2890.92928866422],[108.92780700300541,167.7341135890848]],"holes":[]}
+    ],
+    "clip": [
+      {"outer":[[-1006.4046815345089,653.5668420180325],[-1761.2081926853905,1143.7419735315568],[-1652.280385682385,1311.4760871206418],[-897.4768745315034,821.3009556071173]],"holes":[]}
+    ]
+  }
+}

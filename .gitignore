@@ -1,0 +1,66 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+dist-ssr/
+*.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Editor / OS
+.DS_Store
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Vite / TS build info
+*.tsbuildinfo
+.vite/
+
+# Test coverage
+coverage/
+
+# Local saves written by the dev server middleware (vite.config.ts)
+dev-saves/
+
+# Local test images for the image-reference import (anything in src/ would
+# otherwise end up in the production bundle)
+src/state/image/
+
+# Wrangler local dev state (local Durable Object storage, caches)
+.wrangler/
+
+# Local-only secrets for `wrangler dev` (AUTH_SECRET etc.); a deployment's
+# secrets are set with `wrangler secret put`.
+.dev.vars
+.dev.vars.*
+.env
+.env.*
+!.env.example
+!.dev.vars.example
+
+# Local tools, notes and private assets
+.agent-knowledge/
+.claude/
+.codex/
+CLAUDE.md
+__pycache__/
+*.pyc
+veg-packs/
+
+# Stress test projects: generated saves and run results
+stress/out/
+stress/results/
+
+# Held-out block fixtures: kept local, never committed (tests/blocks/kit/load.ts HELDOUT_DIR)
+tests/fixtures/blocks/*/heldout/

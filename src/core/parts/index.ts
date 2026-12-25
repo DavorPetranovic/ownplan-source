@@ -1,0 +1,63 @@
+/** Building parts (v99, gap G11): ceilings, ramps and footings. */
+export { storeyAbove, partsOf, deleteExtrusionWithProfiles } from './common';
+export {
+  CEILING_ZONE,
+  DEFAULT_CEILING_HEIGHT,
+  DEFAULT_CEILING_THICKNESS,
+  MIN_CEILING_HEIGHT,
+  ceilingClearance,
+  ceilingHeight,
+  ceilingLabel,
+  createCeiling,
+  createCeilingFromRoom,
+  defaultCeilingHeight,
+  makeCeiling,
+  type CeilingSpec,
+} from './ceiling';
+export {
+  DEFAULT_RAMP_THICKNESS,
+  RAMP_LIMIT,
+  WALKWAY_LIMIT,
+  applyRampGeometry,
+  createRamp,
+  gradientLabel,
+  longestEdgeDir,
+  makeRamp,
+  patchRamp,
+  rampGrade,
+  rampGradeOf,
+  runExtent,
+  type RampGrade,
+  type RampStatus,
+  type RampSpec as RampCreateSpec,
+} from './ramp';
+export {
+  DEFAULT_PAD_DEPTH,
+  DEFAULT_PAD_WIDTH,
+  DEFAULT_STRIP_DEPTH,
+  DEFAULT_STRIP_WIDTH,
+  MIN_FOOTING_SIZE,
+  followFootingsW,
+  footingLabel,
+  footingOfHost,
+  padFootingRing,
+  patchFooting,
+  stripFootingRing,
+  syncFootings,
+  updateFooting,
+  type FootingDefaults,
+  type FootingSyncResult,
+} from './footing';
+export {
+  PART_PRINT_WEIGHTS,
+  PART_TEXT_PAPER,
+  partsPlanOf,
+  partsPlanPrint,
+  partsPlanSymbols,
+  rampArrow,
+  type PartOutline,
+  type PartsPlanFilter,
+  type PartsPlanSymbols,
+  type RampArrow,
+} from './plan2d';
+export { normalizeParts } from './normalize';

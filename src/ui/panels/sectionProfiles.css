@@ -1,0 +1,83 @@
+/* Profiles window and profile picker (v82). The window reuses the Lines editor's master/detail layout. */
+.section-profiles .lines-list { flex-basis: 210px; }
+.sp-search { width: 100%; margin-bottom: 4px; }
+.sp-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  width: 100%;
+  background: transparent;
+  border: 1px solid transparent;
+  border-radius: 4px;
+  padding: 3px 4px;
+  cursor: pointer;
+  color: var(--text);
+  text-align: left;
+}
+.sp-row:hover { background: var(--panel-2); }
+.sp-row.active { background: var(--accent-soft); color: var(--accent); }
+.sp-row-name { flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-size: var(--ui-font-sm); }
+.sp-row-size { flex: 0 0 auto; color: var(--muted); font-size: var(--ui-font-xs); font-weight: normal; }
+.sp-thumb { flex: 0 0 auto; display: inline-block; }
+.sp-thumb path { fill: currentColor; fill-opacity: 0.35; stroke: currentColor; stroke-width: 1px; vector-effect: non-scaling-stroke; }
+.sp-list-foot { display: flex; flex-direction: column; gap: 3px; margin-top: 6px; }
+
+.sp-preview { width: 100%; max-width: 280px; height: 200px; }
+.sp-preview-empty { display: flex; align-items: center; justify-content: center; color: var(--muted); font-size: var(--ui-font-sm); }
+.sp-outline { fill: var(--accent); fill-opacity: 0.12; stroke: var(--text); stroke-width: 1.2px; }
+.sp-dim path { fill: none; stroke: var(--muted); stroke-width: 0.6px; }
+.sp-dim-text { fill: var(--muted); font-family: inherit; }
+.sp-refused { color: var(--danger); font-size: var(--ui-font-sm); margin: 2px 0; }
+
+.sp-catalogue { display: flex; flex-direction: column; gap: 6px; min-height: 0; flex: 1 1 auto; }
+.sp-catalogue-head { display: flex; gap: 6px; }
+.sp-catalogue-head input { flex: 1 1 auto; }
+.sp-catalogue-list { overflow-y: auto; min-height: 0; flex: 1 1 auto; }
+.sp-catalogue-family {
+  color: var(--muted);
+  font-size: var(--ui-font-xs);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  margin: 8px 0 2px;
+}
+
+.sp-picker { position: relative; }
+.sp-picker-btn {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  flex: 1 1 auto;
+  min-width: 0;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  padding: 2px 5px;
+  color: var(--text);
+  cursor: pointer;
+  text-align: left;
+}
+.sp-picker-name { flex: 1 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.sp-picker-menu {
+  position: absolute;
+  z-index: 50;
+  top: 100%;
+  right: 0;
+  width: 240px;
+  max-height: 280px;
+  overflow-y: auto;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  padding: 4px;
+}
+.sp-picker-edit { width: 100%; margin-top: 4px; }
+
+/* Reference point: a 3 x 3 grid of the profile's box, the centroid beside it. */
+.sp-cardinal { display: inline-flex; align-items: center; gap: 6px; }
+.sp-cardinal-grid { display: grid; grid-template-columns: repeat(3, 14px); grid-template-rows: repeat(3, 14px); gap: 1px; border: 1px solid var(--border); padding: 1px; border-radius: 3px; }
+.sp-cardinal-grid button { width: 14px; height: 14px; padding: 0; border: none; border-radius: 2px; background: transparent; cursor: pointer; display: flex; align-items: center; justify-content: center; }
+.sp-cardinal-grid button::after { content: ''; width: 4px; height: 4px; border-radius: 50%; background: var(--muted); }
+.sp-cardinal-grid button[aria-pressed='true'] { background: var(--accent-soft); }
+.sp-cardinal-grid button[aria-pressed='true']::after { background: var(--accent); width: 6px; height: 6px; }
+.sp-unavailable { padding: 8px 10px; margin: 0; }

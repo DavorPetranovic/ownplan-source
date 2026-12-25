@@ -1,0 +1,19 @@
+{
+  "fixture": 1,
+  "port": "polygon-triangulation-2d@1",
+  "id": "harvest/harvest-taper/mesh-extrude-addCap/03df6eb8",
+  "tier": "s",
+  "tags": ["harvest","callsite:src/core/mesh/extrude.ts#addCap"],
+  "source": {"kind":"harvest","model":"harvest:taper","file":"tests/taper.test.ts","site":"src/core/mesh/extrude.ts#addCap"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "rings": [
+      [[50,50],[950,50],[950,950],[50,950]],
+      [[350,650],[650,650],[650,350],[350,350]]
+    ]
+  }
+}

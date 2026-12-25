@@ -1,0 +1,19 @@
+{
+  "fixture": 1,
+  "port": "hidden-line-projection@1",
+  "id": "robust/crossing/non-manifold-fin",
+  "tier": "s",
+  "tags": ["robust","cat:crossing"],
+  "source": {"kind":"hand","generator":"lab/robust/hidden-line-projection.ts"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "mode": "plan",
+    "meshes": [
+      {"positions":{"$f32":"AAAAAAAAAAAAAAAAAAB6RAAAAAAAAAAAAAD6QwAASEQAAAAAAAD6QwAASMQAAAAAAAD6QwAAAAAAAGFE"},"indices":{"$u32":"AAAAAAEAAAACAAAAAQAAAAAAAAADAAAAAAAAAAEAAAAEAAAA"}}
+    ]
+  }
+}

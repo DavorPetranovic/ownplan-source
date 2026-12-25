@@ -1,0 +1,21 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "robust/collinear/opening-strip-flush-start-7.5deg",
+  "tier": "s",
+  "tags": ["robust","cat:collinear","app-shape","callsite:src/core/wall/mesh.ts#intersectRings"],
+  "source": {"kind":"generator","model":"robust:polygon-boolean-2d","generator":"lab/robust/polygon-boolean-2d.ts","params":{"wallMm":[5000,200],"rotationDeg":7.5,"stripT":[-10000000,0],"stripHalfWidthMm":10000000}},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":{"union":200000001000000,"intersection":0,"difference":1000000,"xor":200000001000000}},
+  "tolerance": {},
+  "knownDefect": {"polygon-clipping@0.15.7":"BUILD-LOG M1-app F1: throws (SweepLine segment not found, output ring not closed, or stack overflow)"},
+  "input": {
+    "subject": [
+      {"outer":[[13.052619222005157,-99.14448613738104],[4970.276926091057,553.4864749628769],[4944.171687647047,751.7754472376389],[-13.052619222005157,99.14448613738104]],"holes":[]}
+    ],
+    "clip": [
+      {"outer":[[-11219710.53593862,8609186.691537589],[-1305261.9222005156,9914448.613738105],[1305261.9222005156,-9914448.613738105],[-8609186.691537589,-11219710.53593862]],"holes":[]}
+    ]
+  }
+}

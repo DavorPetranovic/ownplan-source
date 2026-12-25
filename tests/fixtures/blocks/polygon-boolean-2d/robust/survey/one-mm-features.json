@@ -1,0 +1,21 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "robust/survey/one-mm-features",
+  "tier": "s",
+  "tags": ["robust","cat:survey"],
+  "source": {"kind":"hand","model":"robust:polygon-boolean-2d","generator":"lab/robust/polygon-boolean-2d.ts"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":{"union":1.75,"intersection":0.25,"difference":0.75,"xor":1.5}},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "subject": [
+      {"outer":[[300000000,6250000000],[300000001,6250000000],[300000001,6250000001],[300000000,6250000001]],"holes":[]}
+    ],
+    "clip": [
+      {"outer":[[300000000.5,6250000000.5],[300000001.5,6250000000.5],[300000001.5,6250000001.5],[300000000.5,6250000001.5]],"holes":[]}
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "fixture": 1,
+  "port": "mesh-boolean-3d@1",
+  "id": "robust/survey/flush-side-notch~mga",
+  "tier": "s",
+  "tags": ["robust","cat:survey","op:subtract","metamorphic:translate","float32-limit"],
+  "source": {"kind":"generator","model":"robust:mesh-boolean-3d","generator":"lab/robust/mesh-boolean-3d.ts","params":{"base":"robust/collinear/flush-side-notch","copy":"mga"}},
+  "expect": "may-fail",
+  "requires": ["welds"],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "target": {"positions":{"$f32":"GA2PTbdDuk8AAAAAGA2PTbtDuk8AAAAAVg2PTbtDuk8AAAAAVg2PTbdDuk8AAAAAGA2PTbdDuk8AAPpEVg2PTbdDuk8AAPpEVg2PTbtDuk8AAPpEGA2PTbtDuk8AAPpEGA2PTbdDuk8AAAAAVg2PTbdDuk8AAAAAVg2PTbdDuk8AAPpEGA2PTbdDuk8AAPpEGA2PTbtDuk8AAAAAGA2PTbtDuk8AAPpEVg2PTbtDuk8AAPpEVg2PTbtDuk8AAAAAGA2PTbdDuk8AAAAAGA2PTbdDuk8AAPpEGA2PTbtDuk8AAPpEGA2PTbtDuk8AAAAAVg2PTbdDuk8AAAAAVg2PTbtDuk8AAAAAVg2PTbtDuk8AAPpEVg2PTbdDuk8AAPpE"},"indices":{"$u32":"AAAAAAEAAAACAAAAAAAAAAIAAAADAAAABAAAAAUAAAAGAAAABAAAAAYAAAAHAAAACAAAAAkAAAAKAAAACAAAAAoAAAALAAAADAAAAA0AAAAOAAAADAAAAA4AAAAPAAAAEAAAABEAAAASAAAAEAAAABIAAAATAAAAFAAAABUAAAAWAAAAFAAAABYAAAAXAAAA"}},
+    "ops": [
+      {"op":"subtract","mesh":{"positions":{"$f32":"GA2PTbhDuk8AAPpDGA2PTbpDuk8AAPpDNw2PTbpDuk8AAPpDNw2PTbhDuk8AAPpDGA2PTbhDuk8AgLtENw2PTbhDuk8AgLtENw2PTbpDuk8AgLtEGA2PTbpDuk8AgLtEGA2PTbhDuk8AAPpDNw2PTbhDuk8AAPpDNw2PTbhDuk8AgLtEGA2PTbhDuk8AgLtEGA2PTbpDuk8AAPpDGA2PTbpDuk8AgLtENw2PTbpDuk8AgLtENw2PTbpDuk8AAPpDGA2PTbhDuk8AAPpDGA2PTbhDuk8AgLtEGA2PTbpDuk8AgLtEGA2PTbpDuk8AAPpDNw2PTbhDuk8AAPpDNw2PTbpDuk8AAPpDNw2PTbpDuk8AgLtENw2PTbhDuk8AgLtE"},"indices":{"$u32":"AAAAAAEAAAACAAAAAAAAAAIAAAADAAAABAAAAAUAAAAGAAAABAAAAAYAAAAHAAAACAAAAAkAAAAKAAAACAAAAAoAAAALAAAADAAAAA0AAAAOAAAADAAAAA4AAAAPAAAAEAAAABEAAAASAAAAEAAAABIAAAATAAAAFAAAABUAAAAWAAAAFAAAABYAAAAXAAAA"}}}
+    ]
+  }
+}

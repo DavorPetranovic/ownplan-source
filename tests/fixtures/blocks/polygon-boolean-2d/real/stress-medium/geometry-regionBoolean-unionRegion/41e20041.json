@@ -1,0 +1,21 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "real/stress-medium/geometry-regionBoolean-unionRegion/41e20041",
+  "tier": "s",
+  "tags": ["real","synthetic","callsite:src/core/geometry/regionBoolean.ts#unionRegion","op:difference","op:union"],
+  "source": {"kind":"model","model":"stress-medium","file":"scripts/examples/block-fixtures.ts","generator":"scripts/examples/block-fixtures.ts","seed":1,"site":"src/core/geometry/regionBoolean.ts#unionRegion","op":"difference,union"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "subject": [
+      {"outer":[[-150,-150],[20150,-150],[20150,12150],[-150,12150]],"holes":[]}
+    ],
+    "clip": [
+      {"outer":[[10850,6550],[13250,6550],[13250,6570],[10850,6570]],"holes":[]}
+    ]
+  }
+}

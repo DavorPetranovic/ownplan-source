@@ -1,0 +1,19 @@
+{
+  "fixture": 1,
+  "port": "hidden-line-projection@1",
+  "id": "robust/survey/georef-3e8-6.25e9",
+  "tier": "s",
+  "tags": ["robust","cat:survey","float32-limit"],
+  "source": {"kind":"hand","generator":"lab/robust/hidden-line-projection.ts"},
+  "expect": "may-fail",
+  "requires": [],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "mode": "plan",
+    "meshes": [
+      {"positions":{"$f32":"GA2PTbdDuk8AAAAAGA6PTbdDuk8AAAAAGA6PTb9Duk8AAAAAGA2PTb9Duk8AAAAAGA2PTbdDuk8AgDtFGA6PTbdDuk8AgDtFGA6PTb9Duk8AgDtFGA2PTb9Duk8AgDtF"},"indices":{"$u32":"AAAAAAIAAAABAAAAAAAAAAMAAAACAAAABAAAAAUAAAAGAAAABAAAAAYAAAAHAAAAAAAAAAEAAAAFAAAAAAAAAAUAAAAEAAAAAQAAAAIAAAAGAAAAAQAAAAYAAAAFAAAAAgAAAAMAAAAHAAAAAgAAAAcAAAAGAAAAAwAAAAAAAAAEAAAAAwAAAAQAAAAHAAAA"}}
+    ]
+  }
+}

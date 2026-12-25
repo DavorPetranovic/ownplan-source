@@ -1,0 +1,35 @@
+{
+  // Cloudflare Workers config: serves the app as static assets plus a small
+  // Worker (worker/index.ts) that persists per-project scenes online
+  // (/api/save + /api/load-latest, mirroring the dev middleware in
+  // vite.config.ts). `npm run build` emits ./dist; `npx wrangler dev` runs it
+  // locally and `npx wrangler deploy` bundles the worker and uploads both.
+  // Secrets (AUTH_SECRET, AGENT_TOKEN) go in .dev.vars locally and through
+  // `wrangler secret put` for a deployment. Set the PROJECT_DOMAIN variable to
+  // your own domain to serve project pages at <slug>.<PROJECT_DOMAIN>.
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "ownplan-local",
+  "compatibility_date": "2025-06-01",
+  "main": "worker/index.ts",
+  // For deployment choose a unique name and configure your own domain.
+  "assets": {
+    "directory": "./dist",
+    // The worker forwards non-API requests here; unknown paths fall back to
+    // index.html so client-side routing / deep links work.
+    "binding": "ASSETS",
+    // Paths the Worker handles before the asset layer. /api/* MUST be listed:
+    // once this is a list, any path outside it goes to the assets first, and the
+    // single-page fallback would answer every API call with index.html. "/" is listed so a project subdomain can show its
+    // workspace page at the root; on the main domain the Worker passes "/" on.
+    "run_worker_first": ["/api/*", "/"],
+    "not_found_handling": "single-page-application"
+  },
+  // One SQLite-backed Durable Object instance per project (keyed by the
+  // client-sent X-Project-Id, see worker/logic.ts:projectDoName) holds saves;
+  // notes stay on one shared instance. The migration below creates the
+  // DemoStore class on deploy.
+  "durable_objects": {
+    "bindings": [{ "name": "DEMO_STORE", "class_name": "DemoStore" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["DemoStore"] }]
+}

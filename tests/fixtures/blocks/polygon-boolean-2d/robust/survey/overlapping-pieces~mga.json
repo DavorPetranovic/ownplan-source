@@ -1,0 +1,23 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "robust/survey/overlapping-pieces~mga",
+  "tier": "s",
+  "tags": ["robust","cat:survey","probe:acceptsOverlappingPieces","app-shape","metamorphic:translate"],
+  "source": {"kind":"generator","model":"robust:polygon-boolean-2d","generator":"lab/robust/polygon-boolean-2d.ts","params":{"base":"robust/coincident/overlapping-pieces","transform":{"kind":"translate","dx":300000000,"dy":6250000000}}},
+  "expect": "ok",
+  "requires": ["acceptsOverlappingPieces"],
+  "truths": {"area":{"union":1625000,"intersection":625000,"difference":875000,"xor":1000000}},
+  "tolerance": {},
+  "knownDefect": {},
+  "metamorphic": {"base":"robust/coincident/overlapping-pieces","transform":{"kind":"translate","dx":300000000,"dy":6250000000}},
+  "input": {
+    "subject": [
+      {"outer":[[300000000,6250000000],[300001000,6250000000],[300001000,6250001000],[300000000,6250001000]],"holes":[]},
+      {"outer":[[300000500,6250000000],[300001500,6250000000],[300001500,6250001000],[300000500,6250001000]],"holes":[]}
+    ],
+    "clip": [
+      {"outer":[[300000250,6250000250],[300001750,6250000250],[300001750,6250000750],[300000250,6250000750]],"holes":[]}
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "robust/survey/identical~mga",
+  "tier": "s",
+  "tags": ["robust","cat:survey","metamorphic:translate"],
+  "source": {"kind":"generator","model":"robust:polygon-boolean-2d","generator":"lab/robust/polygon-boolean-2d.ts","params":{"base":"robust/coincident/identical","transform":{"kind":"translate","dx":300000000,"dy":6250000000}}},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":{"union":960000,"intersection":960000,"difference":0,"xor":0},"pieces":{"difference":0,"xor":0}},
+  "tolerance": {},
+  "knownDefect": {},
+  "metamorphic": {"base":"robust/coincident/identical","transform":{"kind":"translate","dx":300000000,"dy":6250000000}},
+  "input": {
+    "subject": [
+      {"outer":[[300000000,6250000000],[300001000,6250000000],[300001000,6250001000],[300000000,6250001000]],"holes":[[[300000300,6250000500],[300000500,6250000500],[300000500,6250000300],[300000300,6250000300]]]}
+    ],
+    "clip": [
+      {"outer":[[300000000,6250000000],[300001000,6250000000],[300001000,6250001000],[300000000,6250001000]],"holes":[[[300000300,6250000500],[300000500,6250000500],[300000500,6250000300],[300000300,6250000300]]]}
+    ]
+  }
+}

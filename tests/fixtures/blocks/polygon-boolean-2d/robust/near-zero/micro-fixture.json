@@ -1,0 +1,21 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "robust/near-zero/micro-fixture",
+  "tier": "s",
+  "tags": ["robust","cat:near-zero"],
+  "source": {"kind":"hand","model":"robust:polygon-boolean-2d","generator":"lab/robust/polygon-boolean-2d.ts"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":{"union":1.75e-8,"intersection":2.5e-9,"difference":7.5e-9,"xor":1.5e-8}},
+  "tolerance": {"lengthMm":1e-9},
+  "knownDefect": {},
+  "input": {
+    "subject": [
+      {"outer":[[0,0],[0.0001,0],[0.0001,0.0001],[0,0.0001]],"holes":[]}
+    ],
+    "clip": [
+      {"outer":[[0.00005,0.00005],[0.00015000000000000001,0.00005],[0.00015000000000000001,0.00015000000000000001],[0.00005,0.00015000000000000001]],"holes":[]}
+    ]
+  }
+}

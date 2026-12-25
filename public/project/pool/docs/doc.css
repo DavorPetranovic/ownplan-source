@@ -1,0 +1,21 @@
+/* Mock documents for the pool example project. Same tokens as the Ownplan app. */
+:root{--bg:#f6f7f9;--panel:#ffffff;--border:#e4e7ec;--text:#1b1f27;--muted:#6a7181;--accent:#2563eb;--warn:#b45309;--warn-soft:#fdf1dc}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:14px/1.55 'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.top{max-width:820px;margin:0 auto;padding:14px 16px 0;display:flex;justify-content:space-between;gap:12px;align-items:center;flex-wrap:wrap}
+.mock{font-size:11px;padding:2px 8px;border-radius:999px;background:var(--warn-soft);color:var(--warn)}
+.page{max-width:820px;margin:12px auto 48px;background:var(--panel);border:1px solid var(--border);border-radius:10px;box-shadow:0 1px 2px rgba(16,24,40,.06);padding:44px 52px}
+.from{color:var(--muted);font-size:12px;text-transform:uppercase;letter-spacing:.06em;font-weight:600}
+h1{font-size:22px;line-height:1.25;margin:6px 0 4px;font-weight:600}
+.meta{color:var(--muted);font-size:12.5px;margin-bottom:22px}
+h2{font-size:14px;margin:22px 0 6px;font-weight:600}
+p{margin:0 0 10px;max-width:68ch}
+ul,ol{margin:0 0 10px;padding-left:20px;max-width:68ch}
+li{margin-bottom:4px}
+table{border-collapse:collapse;width:100%;margin:6px 0 12px;font-size:13px}
+th{text-align:left;font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);padding:6px 10px;background:var(--bg)}
+td{padding:6px 10px;border-top:1px solid var(--border)}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+tr.total td{font-weight:600;border-top:2px solid var(--text)}
+@media (max-width:640px){.page{padding:26px 20px}}

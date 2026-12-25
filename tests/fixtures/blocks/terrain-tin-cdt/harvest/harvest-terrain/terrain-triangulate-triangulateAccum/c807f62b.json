@@ -1,0 +1,30 @@
+{
+  "fixture": 1,
+  "port": "terrain-tin-cdt@1",
+  "id": "harvest/harvest-terrain/terrain-triangulate-triangulateAccum/c807f62b",
+  "tier": "s",
+  "tags": ["harvest","callsite:src/core/terrain/triangulate.ts#triangulateAccum","exterior:drop"],
+  "source": {"kind":"harvest","model":"harvest:terrain","file":"tests/terrain.test.ts","site":"src/core/terrain/triangulate.ts#triangulateAccum","op":"drop"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "points": [
+      [0,0],
+      [10000,0],
+      [10000,10000],
+      [0,10000],
+      [5000,5000]
+    ],
+    "edges": [
+      [0,1],
+      [1,2],
+      [2,3],
+      [3,0]
+    ],
+    "delaunay": true,
+    "exterior": "drop"
+  }
+}

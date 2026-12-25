@@ -1,0 +1,19 @@
+{
+  "fixture": 1,
+  "port": "mesh-boolean-3d@1",
+  "id": "real/example-house/boolean-evaluate-evaluateTarget/2afeb79a",
+  "tier": "s",
+  "tags": ["real","synthetic","callsite:src/core/boolean/evaluate.ts#evaluateTarget","op:subtract","operands:1"],
+  "source": {"kind":"model","model":"example-house","file":"scripts/examples/block-fixtures.ts","generator":"scripts/examples/block-fixtures.ts","seed":1,"site":"src/core/boolean/evaluate.ts#evaluateTarget"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "target": {"positions":{"$f32":"AAB6RQCgDEYAkElGAAB6RgCgDEYAkElGAAB6RgBwlEYAkElGAAB6RQBwlEYAkElGAAB6RQCgDEYAeE1GAAB6RgCgDEYAeE1GAAB6RgBwlEYAeE1GAAB6RQBwlEYAeE1GAAB6RQCgDEYAkElGAAB6RgCgDEYAkElGAAB6RgBwlEYAkElGAAB6RQBwlEYAkElGAAB6RQCgDEYAeE1GAAB6RgCgDEYAeE1GAAB6RgBwlEYAeE1GAAB6RQBwlEYAeE1G"},"indices":{"$u32":"AgAAAAAAAAADAAAABgAAAAcAAAAEAAAAAAAAAAIAAAABAAAABAAAAAUAAAAGAAAACAAAAAkAAAANAAAACAAAAA0AAAAMAAAACQAAAAoAAAAOAAAACQAAAA4AAAANAAAACgAAAAsAAAAPAAAACgAAAA8AAAAOAAAACwAAAAgAAAAMAAAACwAAAAwAAAAPAAAA"}},
+    "ops": [
+      {"op":"subtract","mesh":{"positions":{"$f32":"AECcRQBgakYAyEhGAMDBRQBgakYAyEhGAMDBRQAwjkYAyEhGAECcRQAwjkYAyEhGAECcRQBgakYACE9GAMDBRQBgakYACE9GAMDBRQAwjkYACE9GAECcRQAwjkYACE9GAECcRQBgakYAyEhGAMDBRQBgakYAyEhGAMDBRQAwjkYAyEhGAECcRQAwjkYAyEhGAECcRQBgakYACE9GAMDBRQBgakYACE9GAMDBRQAwjkYACE9GAECcRQAwjkYACE9G"},"indices":{"$u32":"AgAAAAAAAAADAAAABgAAAAcAAAAEAAAAAAAAAAIAAAABAAAABAAAAAUAAAAGAAAACAAAAAkAAAANAAAACAAAAA0AAAAMAAAACQAAAAoAAAAOAAAACQAAAA4AAAANAAAACgAAAAsAAAAPAAAACgAAAA8AAAAOAAAACwAAAAgAAAAMAAAACwAAAAwAAAAPAAAA"}}}
+    ]
+  }
+}

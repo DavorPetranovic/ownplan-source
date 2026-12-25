@@ -1,0 +1,21 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "harvest/harvest-openings/wall-mesh-intersectRings/6683154d",
+  "tier": "s",
+  "tags": ["harvest","callsite:src/core/wall/mesh.ts#intersectRings","op:intersection"],
+  "source": {"kind":"harvest","model":"harvest:openings","file":"tests/openings.test.ts","site":"src/core/wall/mesh.ts#intersectRings","op":"intersection"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "subject": [
+      {"outer":[[0,115],[9885,115],[9885,6000],[10115,6000],[10115,-115],[0,-115]],"holes":[]}
+    ],
+    "clip": [
+      {"outer":[[1500,10000000],[2420,10000000],[2420,-10000000],[1500,-10000000]],"holes":[]}
+    ]
+  }
+}

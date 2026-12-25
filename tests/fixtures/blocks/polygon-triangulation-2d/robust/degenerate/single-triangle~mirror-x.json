@@ -1,0 +1,19 @@
+{
+  "fixture": 1,
+  "port": "polygon-triangulation-2d@1",
+  "id": "robust/degenerate/single-triangle~mirror-x",
+  "tier": "s",
+  "tags": ["robust","cat:degenerate","metamorphic:mirror-x"],
+  "source": {"kind":"generator","model":"robust:polygon-triangulation-2d","generator":"lab/robust/polygon-triangulation-2d.ts","params":{"base":"robust/degenerate/single-triangle","transform":{"kind":"mirror-x"}}},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":50},
+  "tolerance": {},
+  "knownDefect": {},
+  "metamorphic": {"base":"robust/degenerate/single-triangle","transform":{"kind":"mirror-x"}},
+  "input": {
+    "rings": [
+      [[0,0],[-10,0],[0,10]]
+    ]
+  }
+}

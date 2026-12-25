@@ -1,0 +1,31 @@
+{
+  "fixture": 1,
+  "port": "roof-skeleton-2d@1",
+  "id": "robust/coincident/l-shape",
+  "tier": "s",
+  "tags": ["robust","cat:coincident","split"],
+  "source": {"kind":"hand","model":"robust:roof-skeleton-2d"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":96000000,"height":3000},
+  "tolerance": {"lengthMm":0.01},
+  "knownDefect": {},
+  "input": {
+    "ring": [
+      [0,0],
+      [12000,0],
+      [12000,6000],
+      [6000,6000],
+      [6000,10000],
+      [0,10000]
+    ],
+    "speeds": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  }
+}

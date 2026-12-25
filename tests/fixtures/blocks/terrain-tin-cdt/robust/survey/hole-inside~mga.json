@@ -1,0 +1,39 @@
+{
+  "fixture": 1,
+  "port": "terrain-tin-cdt@1",
+  "id": "robust/survey/hole-inside~mga",
+  "tier": "s",
+  "tags": ["robust","cat:survey","exterior:drop","probe:dropsHoleInteriors=true","metamorphic:translate"],
+  "source": {"kind":"generator","model":"robust:terrain-tin-cdt","generator":"lab/robust/terrain-tin-cdt.ts","params":{"base":"robust/coincident/hole-inside","transform":{"kind":"translate","dx":300000000,"dy":6250000000}}},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":96000000,"holes":[[4,5,6,7]]},
+  "tolerance": {},
+  "knownDefect": {},
+  "metamorphic": {"base":"robust/coincident/hole-inside","transform":{"kind":"translate","dx":300000000,"dy":6250000000}},
+  "input": {
+    "points": [
+      [300000000,6250000000],
+      [300010000,6250000000],
+      [300010000,6250010000],
+      [300000000,6250010000],
+      [300004000,6250004000],
+      [300006000,6250004000],
+      [300006000,6250006000],
+      [300004000,6250006000],
+      [300002500,6250002500]
+    ],
+    "edges": [
+      [0,1],
+      [1,2],
+      [2,3],
+      [3,0],
+      [4,5],
+      [5,6],
+      [6,7],
+      [7,4]
+    ],
+    "delaunay": true,
+    "exterior": "drop"
+  }
+}

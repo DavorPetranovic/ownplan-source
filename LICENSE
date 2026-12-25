@@ -1,0 +1,104 @@
+Ownplan Source Available Licence 1.0
+
+Copyright (c) 2026 Ownplan contributors
+
+1. Scope
+
+This licence covers the original Ownplan code, documentation and examples
+distributed with it (the Software). Each copyright holder grants the rights
+below only for material they control. Third-party components remain under
+their own licences. See THIRD-PARTY-NOTICES.md and the licence files that
+accompany vendored material.
+
+2. Who qualifies for free use
+
+You may use the Software for your own personal purposes free of charge.
+A sole trader, business or other organisation qualifies for free use only
+while its whole group meets BOTH of these conditions.
+
+  (a) Total gross revenue is less than USD 10,000,000.
+  (b) Staff headcount is fewer than 100 people.
+
+At USD 10,000,000 or more in revenue OR 100 or more staff, the group must
+obtain a separate paid commercial licence before starting or continuing
+use. Either threshold alone is enough. This licence sets no price or
+royalty rate and grants no right to use the Software above the limits
+simply by offering payment.
+
+For work done as an employee or contractor for an organisation, apply the
+limits to that organisation's group. A personal account, a small office
+or a separate installation does not bypass the group limits. An independent
+practice using the Software in its own business to produce drawings for a
+client counts its own group. Receiving the drawings alone is not use of
+the Software.
+
+A group includes the organisation and all entities that directly or
+indirectly control it, are controlled by it or are under common control
+with it. Control means the power to direct management, by ownership,
+agreement or otherwise.
+
+Measure gross revenue worldwide over the preceding twelve months, or since
+formation if shorter. Exclude transactions within the group. Convert other
+currencies to US dollars using a consistently applied, publicly available
+average exchange rate for that period. Staff means the current number of
+distinct people working for the group as full-time or part-time employees
+or regular individual contractors. Count each person once across the group.
+
+3. Permissions
+
+While you qualify under section 2 and comply with this licence, each
+copyright holder gives you worldwide, non-exclusive, royalty-free permission
+to use, run, copy, study and modify the Software, and to share original or
+modified copies under section 4. Commercial work is permitted within these
+limits. These conditions apply whether you run the Software locally or
+access it as a hosted application. A hosting provider and organisations
+using the hosted application must each qualify or have a separate licence.
+
+4. Sharing the Software
+
+If you distribute any part of the Software, including a modified version
+or browser bundle, you must do all of the following.
+
+  (a) Include this complete licence, retain copyright and attribution
+      notices, and identify your changes and their dates.
+  (b) Provide recipients with the corresponding source of the distributed
+      Software, including your modifications and the scripts and instructions
+      needed to build it. Supply the preferred form for editing, either
+      alongside the copy or through a clearly identified download at no
+      additional charge. Keep that download available while distributing
+      the copy. Do not include passwords, keys or private project data.
+  (c) Offer the Software and modifications under this same licence, including
+      both eligibility limits. Do not impose additional restrictions on
+      these rights or remove the requirement for a paid commercial licence.
+      Each recipient must independently qualify or obtain separate permission.
+
+You may keep modifications that you do not distribute private. The source
+requirement covers the Software you distribute and does not change the
+licences of separate third-party components.
+
+5. Your work and other rights
+
+This licence claims no rights in your own drawings, models, project data or
+exports. You may share and sell them. If you include Software or third-party
+material in an output, its existing terms still apply to that material.
+
+No trademark rights or right to imply endorsement are granted. All rights
+not expressly granted are reserved. A separate written agreement with the
+relevant rights holders may grant additional rights.
+
+6. End of permission
+
+Permission ends if you cease to qualify or fail to comply. Stop using and
+distributing the Software unless you have a separate licence covering that
+use. Recipients who independently meet these terms retain their permissions.
+Nothing in this licence limits rights that applicable law does not allow
+the parties to restrict.
+
+7. Disclaimer
+
+To the extent permitted by law, the Software is supplied as is, without
+warranties of any kind, including accuracy, fitness for a particular purpose,
+merchantability or non-infringement. Independently check designs, dimensions,
+calculations and exported documents before relying on them. To the extent
+permitted by law, the copyright holders and contributors are not liable for
+losses or damages arising from the Software or its use.

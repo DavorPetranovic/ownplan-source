@@ -1,0 +1,330 @@
+{
+  "asOf": "2026-11-25",
+  "items": [
+    {
+      "id": "GAP-G31",
+      "lane": "drawings",
+      "level": 3,
+      "title": "Embedded font in PDF",
+      "body": "Characters outside Windows-1252 print through an embedded font subset.",
+      "start": "2026-11-25",
+      "end": "2026-11-27",
+      "status": "planned",
+      "gaps": ["G31"]
+    },
+    {
+      "id": "GAP-G19",
+      "lane": "drawings",
+      "level": 2,
+      "title": "Detail callouts",
+      "body": "A detail view with its callout on the plan or section, printed with its sheet reference. The reference and head print path is ready for it.",
+      "start": "2026-11-25",
+      "end": "2026-11-28",
+      "status": "planned",
+      "gaps": ["G19"]
+    },
+    {
+      "id": "GAP-G13",
+      "lane": "drawings",
+      "level": 2,
+      "title": "Plans print below and above the cut",
+      "body": "True hidden-line projection below and above the cut plane in print, and the plan cut as a setting of each view.",
+      "start": "2026-11-30",
+      "end": "2026-12-05",
+      "status": "planned",
+      "gaps": ["G13"]
+    },
+    {
+      "id": "GAP-G30",
+      "lane": "drawings",
+      "level": 2,
+      "title": "PDF and DWG references",
+      "body": "PDF pages placed as references, drawn and printed through a PDF rasteriser (pdf.js). DWG references need a DWG parser with a licence that fits the project.",
+      "start": "2026-12-01",
+      "end": "2026-12-10",
+      "status": "planned",
+      "gaps": ["G30"]
+    },
+    {
+      "id": "GAP-G21",
+      "lane": "drawings",
+      "level": 3,
+      "title": "Shadows on terrain",
+      "body": "Shadow diagrams fall on the terrain surface. Today they fall on the ground storey plane.",
+      "start": "2026-12-03",
+      "end": "2026-12-06",
+      "status": "planned",
+      "gaps": ["G21"]
+    },
+    {
+      "id": "GAP-G22",
+      "lane": "drawings",
+      "level": 3,
+      "title": "Printed 3D views: crops and line weights",
+      "body": "Crop polygons and line weights for 3D views printed as hidden-line drawings.",
+      "start": "2026-12-08",
+      "end": "2026-12-11",
+      "status": "planned",
+      "gaps": ["G22"]
+    },
+    {
+      "id": "GAP-ROOF-EDIT",
+      "lane": "model",
+      "level": 2,
+      "title": "Roof footprint editing",
+      "body": "Drag a roof's footprint corners, and rotate, mirror and copy roofs like any other element.",
+      "start": "2026-11-25",
+      "end": "2026-12-02",
+      "status": "planned",
+      "gaps": ["G01"]
+    },
+    {
+      "id": "GAP-G29",
+      "lane": "model",
+      "level": 3,
+      "title": "IFC export: railings, levels, validation",
+      "body": "Railings and level annotations join the IFC export, and every export is checked against an external IFC validator.",
+      "start": "2026-12-03",
+      "end": "2026-12-11",
+      "status": "planned",
+      "gaps": ["G29"]
+    },
+    {
+      "id": "PLAT-SHARING",
+      "lane": "platform",
+      "level": 1,
+      "title": "Project sharing",
+      "body": "Members and roles per project: office staff, consultant, client, certifier.",
+      "start": "2026-11-25",
+      "end": "2026-12-12",
+      "status": "planned"
+    },
+    {
+      "id": "PROJ-FIRST-DA",
+      "lane": "platform",
+      "level": 1,
+      "title": "First real project, end to end",
+      "body": "A residential development application set carried end to end: modelled, drawn and printed in Ownplan, then compared sheet by sheet with the same set drawn in another BIM tool. What it cannot draw becomes the next gaps.",
+      "start": "2026-12-01",
+      "end": "2026-12-19",
+      "status": "planned"
+    },
+    {
+      "id": "OS-1",
+      "lane": "open",
+      "level": 2,
+      "title": "Leak and secrets audit",
+      "body": "Review source and history for client material and credentials. Run npm run leaks:check on staged files before publishing.",
+      "start": "2026-12-01",
+      "end": "2026-12-05",
+      "status": "done",
+      "doneOn": "2026-12-25"
+    },
+    {
+      "id": "OS-2",
+      "lane": "open",
+      "level": 2,
+      "title": "Choose a licence",
+      "body": "Ownplan is source-available. A group needs a paid licence at USD 10 million in revenue or 100 staff. Shared versions must include corresponding source under the same terms.",
+      "start": "2026-12-01",
+      "end": "2026-12-05",
+      "status": "done",
+      "doneOn": "2026-12-25"
+    },
+    {
+      "id": "OS-3",
+      "lane": "open",
+      "level": 3,
+      "title": "Choose the history to publish",
+      "body": "Start the public repository with a single source snapshot. Keep earlier history and internal working notes private.",
+      "start": "2026-12-05",
+      "end": "2026-12-05",
+      "status": "done",
+      "dependsOn": ["OS-1"],
+      "doneOn": "2026-12-25"
+    },
+    {
+      "id": "OS-4",
+      "lane": "open",
+      "level": 2,
+      "title": "Public docs",
+      "body": "Publish the quick start, contributor guide, code of conduct, architecture and security notes. Check third-party notices against the production bundle.",
+      "start": "2026-12-06",
+      "end": "2026-12-11",
+      "status": "done",
+      "dependsOn": ["OS-2", "OS-3"],
+      "doneOn": "2026-12-25"
+    },
+    {
+      "id": "OS-5",
+      "lane": "open",
+      "level": 3,
+      "title": "Public CI",
+      "body": "Run read-only checks on GitHub-hosted runners. Verify the first run in the public repository.",
+      "start": "2026-12-12",
+      "end": "2026-12-12",
+      "status": "active",
+      "dependsOn": ["OS-1"]
+    },
+    {
+      "id": "OS-6",
+      "lane": "open",
+      "level": 1,
+      "title": "Publish the source",
+      "body": "Publish the source repository under the Ownplan Source Available Licence after reviewing the terms and verifying the release build.",
+      "start": "2026-12-15",
+      "end": "2026-12-15",
+      "status": "planned",
+      "dependsOn": ["OS-3", "OS-4", "OS-5"]
+    },
+    {
+      "id": "TTS-REVIEW-1",
+      "lane": "platform",
+      "level": 1,
+      "title": "First timed review",
+      "body": "The first real set reviewed and timed from issue to signature, with every correction recorded. Phase B of the time-to-sign goal.",
+      "start": "2027-01-04",
+      "end": "2027-01-29",
+      "status": "planned",
+      "dependsOn": ["PROJ-FIRST-DA"]
+    },
+    {
+      "id": "PLAT-SUBDOMAIN",
+      "lane": "platform",
+      "level": 1,
+      "title": "A subdomain per project",
+      "body": "Each project on its own address under the office's domain, with sign-in handled once at the office.",
+      "start": "2027-01-04",
+      "end": "2027-01-29",
+      "status": "planned",
+      "dependsOn": ["PLAT-SHARING"]
+    },
+    {
+      "id": "PLAT-REPO",
+      "lane": "platform",
+      "level": 2,
+      "title": "A repository per project",
+      "body": "Saves, issued sets and corrections, with the engine version each issue was drawn with.",
+      "start": "2027-01-11",
+      "end": "2027-02-26",
+      "status": "planned",
+      "dependsOn": ["PLAT-SHARING"]
+    },
+    {
+      "id": "PLAT-TRACKER",
+      "lane": "platform",
+      "level": 1,
+      "title": "Project tracker",
+      "body": "Consultants, programme, payments and documents beside the model, linked to sheets and issued sets.",
+      "start": "2027-02-01",
+      "end": "2027-03-31",
+      "status": "planned",
+      "dependsOn": ["PLAT-SUBDOMAIN"]
+    },
+    {
+      "id": "PLAT-CARVE",
+      "lane": "platform",
+      "level": 2,
+      "title": "AI carves the software per project",
+      "body": "Each project shapes its own tools, and a carve can be pulled from another project.",
+      "start": "2027-03-01",
+      "end": "2027-06-30",
+      "status": "planned",
+      "dependsOn": ["PLAT-REPO", "OS-6"]
+    },
+    {
+      "id": "MODEL-OBJ-SWEEP",
+      "lane": "model",
+      "level": 3,
+      "title": "Sweeps and lofts inside objects",
+      "body": "Sweeps and lofts become members of an object, like extrusions and revolves.",
+      "start": "2027-01-04",
+      "end": "2027-01-15",
+      "status": "planned"
+    },
+    {
+      "id": "MODEL-OBJ-ARRAY",
+      "lane": "model",
+      "level": 3,
+      "title": "Arrays by count in objects",
+      "body": "A member repeated by a count or a spacing that follows the object's variables.",
+      "start": "2027-01-18",
+      "end": "2027-01-22",
+      "status": "planned",
+      "dependsOn": ["MODEL-OBJ-SWEEP"]
+    },
+    {
+      "id": "MODEL-IFC-IMPORT",
+      "lane": "model",
+      "level": 2,
+      "title": "IFC import",
+      "body": "Consultant models open in the project as references. Export came first because consultants and certifiers need it.",
+      "start": "2027-01-11",
+      "end": "2027-03-26",
+      "status": "planned",
+      "gaps": ["G29"]
+    },
+    {
+      "id": "MODEL-PHOTO-OBJECTS",
+      "lane": "model",
+      "level": 2,
+      "title": "AI-composed objects",
+      "body": "Every object, door and window picker ends with Compose with AI: add photos or a product link, and an agent builds the parametric type through the same kit that authored the doors and windows. The app tells you when the type is ready to place, or when the agent needs an answer from you. The designer has the last word through its dimensions.",
+      "start": "2027-01-04",
+      "end": "2027-02-12",
+      "status": "planned"
+    },
+    {
+      "id": "DRAW-SCALE-DETAIL",
+      "lane": "drawings",
+      "level": 3,
+      "title": "Detail by drawing scale",
+      "body": "A view drawn at 1:100 shows less than the same view at 1:20, set once per element type.",
+      "start": "2027-01-11",
+      "end": "2027-01-29",
+      "status": "planned"
+    },
+    {
+      "id": "VIS-TEXTURES",
+      "lane": "model",
+      "level": 2,
+      "title": "Material textures",
+      "body": "Materials carry image maps (colour, bump, roughness) at a real size in millimetres, and every element maps them by box or planar projection that follows the element when it moves. Today materials are flat colours; only imported models carry their own textures.",
+      "start": "2027-01-04",
+      "end": "2027-01-22",
+      "status": "planned"
+    },
+    {
+      "id": "VIS-REALISTIC",
+      "lane": "model",
+      "level": 3,
+      "title": "Realistic 3D view",
+      "body": "A 3D view style with physically based materials, sky and environment light, soft sun shadows and tone mapping, live while modelling.",
+      "start": "2027-01-25",
+      "end": "2027-02-12",
+      "status": "planned",
+      "dependsOn": ["VIS-TEXTURES"]
+    },
+    {
+      "id": "VIS-RENDER",
+      "lane": "model",
+      "level": 2,
+      "title": "Rendered images",
+      "body": "A saved 3D view renders to a still image in the browser with a path tracer, ready to place on a presentation sheet. Rendering runs in the background and keeps refining until stopped.",
+      "start": "2027-02-15",
+      "end": "2027-03-19",
+      "status": "planned",
+      "dependsOn": ["VIS-REALISTIC"]
+    },
+    {
+      "id": "PLAT-STRESS",
+      "lane": "platform",
+      "level": 2,
+      "title": "Stress test projects",
+      "body": "Three generated projects, medium, large and very large, load in a real browser on every change to main and measure responsiveness: time to first frame, frame times while orbiting and panning, the delay from an edit to the redrawn view, save and print times, and memory. The very large project adds hundreds of textured library models. Each size has a budget, and a run that breaks one flags the change.",
+      "start": "2026-11-30",
+      "end": "2026-12-11",
+      "status": "planned"
+    }
+  ]
+}

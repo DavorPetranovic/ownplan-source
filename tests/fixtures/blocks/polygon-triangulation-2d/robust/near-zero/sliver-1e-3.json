@@ -1,0 +1,18 @@
+{
+  "fixture": 1,
+  "port": "polygon-triangulation-2d@1",
+  "id": "robust/near-zero/sliver-1e-3",
+  "tier": "s",
+  "tags": ["robust","cat:near-zero"],
+  "source": {"kind":"hand","model":"robust:polygon-triangulation-2d","generator":"lab/robust/polygon-triangulation-2d.ts"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":1},
+  "tolerance": {"lengthMm":1e-9},
+  "knownDefect": {},
+  "input": {
+    "rings": [
+      [[0,0],[1000,0],[1000,0.001],[0,0.001]]
+    ]
+  }
+}

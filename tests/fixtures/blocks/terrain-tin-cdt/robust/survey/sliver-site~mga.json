@@ -1,0 +1,39 @@
+{
+  "fixture": 1,
+  "port": "terrain-tin-cdt@1",
+  "id": "robust/survey/sliver-site~mga",
+  "tier": "s",
+  "tags": ["robust","cat:survey","exterior:drop","long-thin","metamorphic:translate"],
+  "source": {"kind":"generator","model":"robust:terrain-tin-cdt","generator":"lab/robust/terrain-tin-cdt.ts","params":{"base":"robust/near-zero/sliver-site","transform":{"kind":"translate","dx":300000000,"dy":6250000000}}},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":100000},
+  "tolerance": {},
+  "knownDefect": {},
+  "metamorphic": {"base":"robust/near-zero/sliver-site","transform":{"kind":"translate","dx":300000000,"dy":6250000000}},
+  "input": {
+    "points": [
+      [300000000,6250000000],
+      [300100000,6250000000],
+      [300100000,6250000001],
+      [300000000,6250000001],
+      [300010000,6250000000.5],
+      [300020000,6250000000.5],
+      [300030000,6250000000.5],
+      [300040000,6250000000.5],
+      [300050000,6250000000.5],
+      [300060000,6250000000.5],
+      [300070000,6250000000.5],
+      [300080000,6250000000.5],
+      [300090000,6250000000.5]
+    ],
+    "edges": [
+      [0,1],
+      [1,2],
+      [2,3],
+      [3,0]
+    ],
+    "delaunay": true,
+    "exterior": "drop"
+  }
+}

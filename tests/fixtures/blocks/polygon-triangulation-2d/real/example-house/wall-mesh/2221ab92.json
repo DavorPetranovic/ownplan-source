@@ -1,0 +1,18 @@
+{
+  "fixture": 1,
+  "port": "polygon-triangulation-2d@1",
+  "id": "real/example-house/wall-mesh/2221ab92",
+  "tier": "s",
+  "tags": ["real","synthetic","callsite:src/core/wall/mesh.ts:151"],
+  "source": {"kind":"model","model":"example-house","file":"scripts/examples/block-fixtures.ts","generator":"scripts/examples/block-fixtures.ts","seed":1,"site":"src/core/wall/mesh.ts:151"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "rings": [
+      [[15865,12200],[16135,12200],[16135,14100],[15865,14100]]
+    ]
+  }
+}

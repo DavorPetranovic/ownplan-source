@@ -1,0 +1,17 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "robust/degenerate/both-empty",
+  "tier": "s",
+  "tags": ["robust","cat:degenerate"],
+  "source": {"kind":"hand","model":"robust:polygon-boolean-2d","generator":"lab/robust/polygon-boolean-2d.ts"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":{"union":0,"intersection":0,"difference":0,"xor":0},"pieces":{"union":0,"intersection":0,"difference":0,"xor":0}},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "subject": [],
+    "clip": []
+  }
+}

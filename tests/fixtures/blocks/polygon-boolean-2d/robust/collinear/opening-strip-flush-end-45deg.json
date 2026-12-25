@@ -1,0 +1,21 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "robust/collinear/opening-strip-flush-end-45deg",
+  "tier": "s",
+  "tags": ["robust","cat:collinear","app-shape","callsite:src/core/wall/mesh.ts#intersectRings"],
+  "source": {"kind":"generator","model":"robust:polygon-boolean-2d","generator":"lab/robust/polygon-boolean-2d.ts","params":{"wallMm":[5000,200],"rotationDeg":45,"stripT":[5000,10000000],"stripHalfWidthMm":10000000}},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":{"union":199900001000000,"intersection":0,"difference":1000000,"xor":199900001000000}},
+  "tolerance": {},
+  "knownDefect": {"polygon-clipping@0.15.7":"BUILD-LOG M1-app F1: throws (SweepLine segment not found, output ring not closed, or stack overflow)"},
+  "input": {
+    "subject": [
+      {"outer":[[70.71067811865474,-70.71067811865476],[3606.244584051393,3464.8232278140827],[3464.823227814083,3606.2445840513924],[-70.71067811865474,70.71067811865476]],"holes":[]}
+    ],
+    "clip": [
+      {"outer":[[-7067532.277959542,7074603.345771409],[9.313225746154785e-10,14142135.62373095],[14142135.62373095,-9.313225746154785e-10],[7074603.345771408,-7067532.277959543]],"holes":[]}
+    ]
+  }
+}

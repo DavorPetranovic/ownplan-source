@@ -1,0 +1,38 @@
+{
+  "fixture": 1,
+  "port": "terrain-tin-cdt@1",
+  "id": "robust/near-zero/sliver-site",
+  "tier": "s",
+  "tags": ["robust","cat:near-zero","exterior:drop","long-thin"],
+  "source": {"kind":"hand","model":"robust:terrain-tin-cdt","generator":"lab/robust/terrain-tin-cdt.ts"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":100000},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "points": [
+      [0,0],
+      [100000,0],
+      [100000,1],
+      [0,1],
+      [10000,0.5],
+      [20000,0.5],
+      [30000,0.5],
+      [40000,0.5],
+      [50000,0.5],
+      [60000,0.5],
+      [70000,0.5],
+      [80000,0.5],
+      [90000,0.5]
+    ],
+    "edges": [
+      [0,1],
+      [1,2],
+      [2,3],
+      [3,0]
+    ],
+    "delaunay": true,
+    "exterior": "drop"
+  }
+}

@@ -1,0 +1,239 @@
+/* A schedule's spreadsheet view (v111): ScheduleView.tsx. */
+/* Under the tile's floating title (38px, as the issue set editor). */
+.sv {
+  position: absolute;
+  inset: 38px 0 0 0;
+  overflow: auto;
+  border-top: 1px solid var(--border);
+  background: var(--panel);
+  font-size: var(--ui-font-sm);
+  color: var(--text);
+}
+.sv-grid {
+  display: grid;
+  width: max-content;
+  min-width: 100%;
+  border-left: 1px solid var(--border);
+}
+.sv-c {
+  height: var(--ui-row-h);
+  line-height: var(--ui-row-h);
+  padding: 0 8px;
+  border-right: 1px solid var(--border);
+  border-bottom: 1px solid var(--border);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  background: var(--panel);
+}
+.sv-c.end {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+/* The frame: column letters on top, row numbers down the left, both frozen. */
+.sv-letter,
+.sv-corner {
+  position: sticky;
+  top: 0;
+  z-index: 2;
+  background: var(--panel-2);
+  color: var(--muted);
+  font-size: var(--ui-font-xs);
+  text-align: center;
+}
+.sv-corner {
+  left: 0;
+  z-index: 3;
+}
+.sv-num {
+  position: sticky;
+  left: 0;
+  z-index: 1;
+  background: var(--panel-2);
+  color: var(--muted);
+  font-size: var(--ui-font-xs);
+  text-align: center;
+  padding: 0 4px;
+}
+.sv-head {
+  position: sticky;
+  top: var(--ui-row-h);
+  z-index: 1;
+  font-weight: 600;
+  background: var(--panel);
+  border-bottom-color: var(--muted);
+}
+.sv-head-link {
+  cursor: pointer;
+}
+.sv-head-link:hover {
+  color: var(--accent);
+}
+.sv-head-link.on {
+  box-shadow: inset 0 -2px 0 var(--accent);
+  color: var(--accent);
+}
+.sb-col.on {
+  outline: 1px solid var(--accent);
+  outline-offset: 1px;
+  border-radius: 2px;
+}
+.sv-total {
+  font-weight: 600;
+  border-top: 1px solid var(--muted);
+}
+.sv-empty {
+  color: var(--muted);
+  font-style: italic;
+}
+.sv-gone {
+  padding: 16px;
+  color: var(--muted);
+}
+.sv-group {
+  font-weight: 600;
+  background: var(--panel-2);
+}
+.sv-subtotal {
+  font-style: italic;
+  border-top: 1px solid var(--border);
+}
+
+/* The schedule builder in Properties (v114): ScheduleRail.tsx. */
+/* What it lists: several kinds, one per line with its count. */
+.sp-grp-b.sb-kinds {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 1px 8px;
+  font-size: 12px;
+}
+.sb-kinds > label {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  line-height: 1.2;
+  white-space: nowrap;
+}
+.sb-kind-n {
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+.sb-kinds .zero {
+  color: var(--muted);
+}
+/* A condition: the field on its own line, operator and value under it. */
+.sb-cond {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr) auto;
+  align-items: center;
+  gap: 2px 3px;
+}
+.sb-cond.sb-cond-full > select:first-child {
+  grid-column: 1 / 3;
+}
+.sb-cond.sb-cond-full > .param-del {
+  grid-column: 3;
+  grid-row: 1;
+}
+.sb-cond + .sb-cond.sb-cond-full,
+.sb-group + .sb-cond.sb-cond-full {
+  border-top: 1px solid var(--border);
+  padding-top: 3px;
+}
+.sb-cond select,
+.sb-cond input,
+.sb-match {
+  height: 22px;
+  min-width: 0;
+  font-size: 12px;
+  padding: 0 3px;
+}
+.sb-match-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
+}
+.sb-match {
+  flex: none;
+  width: auto;
+}
+.sb-group {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 4px 0 4px 6px;
+  border-left: 2px solid var(--border);
+}
+.sb-group > .settings-subaction {
+  align-self: flex-start;
+}
+.sb-actions {
+  display: flex;
+  gap: 6px;
+}
+.sb-col {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 12px;
+}
+.sb-col-name {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.sb-cond .param-del,
+.sb-col .param-del {
+  padding: 0 6px;
+  height: 22px;
+}
+.sb-sort {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: 3px;
+}
+.sb-sort select {
+  height: 22px;
+  min-width: 0;
+  font-size: 12px;
+  padding: 0 3px;
+}
+.sb-sort .param-del {
+  padding: 0 6px;
+  height: 22px;
+}
+.sb-actions {
+  align-items: center;
+  flex-wrap: wrap;
+  row-gap: 3px;
+}
+.sb-cond-unset {
+  opacity: 0.55;
+}
+.sb-bad {
+  outline: 1px solid var(--danger);
+}
+.sb-col:focus-visible {
+  outline: 1px solid var(--accent);
+}
+.sb-col-letter {
+  color: var(--muted);
+  width: 14px;
+  flex: none;
+  font-size: 11px;
+}
+.sb-col-name input {
+  width: 100%;
+  height: 20px;
+  box-sizing: border-box;
+}
+.sb-empty-line {
+  color: var(--muted);
+  font-size: 12px;
+  flex: 1 1 100%;
+}

@@ -1,0 +1,36 @@
+{
+  "fixture": 1,
+  "port": "terrain-tin-cdt@1",
+  "id": "robust/collinear/overlapping-contours",
+  "tier": "s",
+  "tags": ["robust","cat:collinear","exterior:drop"],
+  "source": {"kind":"hand","model":"robust:terrain-tin-cdt","generator":"lab/robust/terrain-tin-cdt.ts"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":100000000},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "points": [
+      [0,0],
+      [10000,0],
+      [10000,10000],
+      [0,10000],
+      [1000,5000],
+      [6000,5000],
+      [4000,5000],
+      [9000,5000]
+    ],
+    "edges": [
+      [0,1],
+      [1,2],
+      [2,3],
+      [3,0],
+      [4,6],
+      [6,5],
+      [5,7]
+    ],
+    "delaunay": true,
+    "exterior": "drop"
+  }
+}

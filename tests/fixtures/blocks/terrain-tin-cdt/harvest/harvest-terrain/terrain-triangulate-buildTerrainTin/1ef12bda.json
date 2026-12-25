@@ -1,0 +1,29 @@
+{
+  "fixture": 1,
+  "port": "terrain-tin-cdt@1",
+  "id": "harvest/harvest-terrain/terrain-triangulate-buildTerrainTin/1ef12bda",
+  "tier": "s",
+  "tags": ["harvest","callsite:src/core/terrain/triangulate.ts#buildTerrainTin","exterior:keep"],
+  "source": {"kind":"harvest","model":"harvest:terrain","file":"tests/terrain.test.ts","site":"src/core/terrain/triangulate.ts#buildTerrainTin","op":"keep"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "points": [
+      [10000,0],
+      [10000,10000],
+      [0,10000],
+      [8000,2000],
+      [8000,8000],
+      [2000,8000]
+    ],
+    "edges": [
+      [3,4],
+      [4,5]
+    ],
+    "delaunay": true,
+    "exterior": "keep"
+  }
+}

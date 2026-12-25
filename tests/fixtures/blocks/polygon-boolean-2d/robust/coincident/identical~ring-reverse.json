@@ -1,0 +1,22 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "robust/coincident/identical~ring-reverse",
+  "tier": "s",
+  "tags": ["robust","cat:coincident","metamorphic:ring-reverse"],
+  "source": {"kind":"generator","model":"robust:polygon-boolean-2d","generator":"lab/robust/polygon-boolean-2d.ts","params":{"base":"robust/coincident/identical","transform":{"kind":"ring-reverse"}}},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":{"union":960000,"intersection":960000,"difference":0,"xor":0},"pieces":{"difference":0,"xor":0}},
+  "tolerance": {},
+  "knownDefect": {},
+  "metamorphic": {"base":"robust/coincident/identical","transform":{"kind":"ring-reverse"}},
+  "input": {
+    "subject": [
+      {"outer":[[0,1000],[1000,1000],[1000,0],[0,0]],"holes":[[[300,300],[500,300],[500,500],[300,500]]]}
+    ],
+    "clip": [
+      {"outer":[[0,1000],[1000,1000],[1000,0],[0,0]],"holes":[[[300,300],[500,300],[500,500],[300,500]]]}
+    ]
+  }
+}

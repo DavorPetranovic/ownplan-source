@@ -1,0 +1,33 @@
+{
+  "fixture": 1,
+  "port": "roof-skeleton-2d@1",
+  "id": "robust/near-zero/shallow-notch",
+  "tier": "s",
+  "tags": ["robust","cat:near-zero"],
+  "source": {"kind":"hand","model":"robust:roof-skeleton-2d"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":59999999.75},
+  "tolerance": {"lengthMm":0.01},
+  "knownDefect": {},
+  "input": {
+    "ring": [
+      [0,0],
+      [5000,0],
+      [5000.5,0.5],
+      [5001,0],
+      [10000,0],
+      [10000,6000],
+      [0,6000]
+    ],
+    "speeds": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  }
+}

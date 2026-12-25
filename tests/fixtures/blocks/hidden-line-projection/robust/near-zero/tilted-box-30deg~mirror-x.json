@@ -1,0 +1,20 @@
+{
+  "fixture": 1,
+  "port": "hidden-line-projection@1",
+  "id": "robust/near-zero/tilted-box-30deg~mirror-x",
+  "tier": "s",
+  "tags": ["robust","cat:near-zero","metamorphic"],
+  "source": {"kind":"generator","generator":"lab/robust/hidden-line-projection.ts"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "metamorphic": {"base":"robust/near-zero/tilted-box-30deg","transform":{"kind":"mirror-x"}},
+  "input": {
+    "mode": "plan",
+    "meshes": [
+      {"positions":{"$f32":"AAAAgB97YUPQwKrDAAB6xB97YUPQwKrDAAB6xJyQvkQwP8xDAAAAgJyQvkQwP8xDAAAAgAUnxMFAA7dCAAB6xAUnxMFAA7dCAAB6xJxQn0RoYFJEAAAAgJxQn0RoYFJE"},"indices":{"$u32":"AAAAAAIAAAABAAAAAAAAAAMAAAACAAAABAAAAAUAAAAGAAAABAAAAAYAAAAHAAAAAAAAAAEAAAAFAAAAAAAAAAUAAAAEAAAAAQAAAAIAAAAGAAAAAQAAAAYAAAAFAAAAAgAAAAMAAAAHAAAAAgAAAAcAAAAGAAAAAwAAAAAAAAAEAAAAAwAAAAQAAAAHAAAA"}}
+    ]
+  }
+}

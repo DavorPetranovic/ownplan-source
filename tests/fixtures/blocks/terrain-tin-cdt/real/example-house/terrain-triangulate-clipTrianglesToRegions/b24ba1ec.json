@@ -1,0 +1,29 @@
+{
+  "fixture": 1,
+  "port": "terrain-tin-cdt@1",
+  "id": "real/example-house/terrain-triangulate-clipTrianglesToRegions/b24ba1ec",
+  "tier": "s",
+  "tags": ["real","synthetic","callsite:src/core/terrain/triangulate.ts#clipTrianglesToRegions","exterior:keep"],
+  "source": {"kind":"model","model":"example-house","file":"scripts/examples/block-fixtures.ts","generator":"scripts/examples/block-fixtures.ts","seed":1,"site":"src/core/terrain/triangulate.ts#clipTrianglesToRegions","op":"keep"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "points": [
+      [12000,5900],
+      [10500,4500],
+      [13500,4500],
+      [12000,4500],
+      [12000,5000],
+      [11602.941176470587,5529.411764705882]
+    ],
+    "edges": [
+      [3,4],
+      [4,5]
+    ],
+    "delaunay": true,
+    "exterior": "keep"
+  }
+}

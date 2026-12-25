@@ -1,0 +1,43 @@
+{
+  "fixture": 1,
+  "port": "roof-skeleton-2d@1",
+  "id": "robust/coincident/plus",
+  "tier": "s",
+  "tags": ["robust","cat:coincident","simultaneous","split"],
+  "source": {"kind":"hand","model":"robust:roof-skeleton-2d"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":80000000,"height":2000},
+  "tolerance": {"lengthMm":0.01},
+  "knownDefect": {},
+  "input": {
+    "ring": [
+      [4000,0],
+      [8000,0],
+      [8000,4000],
+      [12000,4000],
+      [12000,8000],
+      [8000,8000],
+      [8000,12000],
+      [4000,12000],
+      [4000,8000],
+      [0,8000],
+      [0,4000],
+      [4000,4000]
+    ],
+    "speeds": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  }
+}

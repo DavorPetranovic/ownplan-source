@@ -1,0 +1,21 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "robust/degenerate/near-collinear-spike-1e-9",
+  "tier": "s",
+  "tags": ["robust","cat:degenerate"],
+  "source": {"kind":"hand","model":"robust:polygon-boolean-2d","generator":"lab/robust/polygon-boolean-2d.ts"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":{"union":1300000,"intersection":300000,"difference":700000,"xor":1000000}},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "subject": [
+      {"outer":[[0,0],[1000,0],[1000,500],[1000.000000001,500.5],[1000,501],[1000,1000],[0,1000]],"holes":[]}
+    ],
+    "clip": [
+      {"outer":[[500,200],[1500,200],[1500,800],[500,800]],"holes":[]}
+    ]
+  }
+}

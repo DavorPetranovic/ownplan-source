@@ -1,0 +1,19 @@
+{
+  "fixture": 1,
+  "port": "hidden-line-projection@1",
+  "id": "robust/degenerate/vertical-face-only",
+  "tier": "s",
+  "tags": ["robust","cat:degenerate"],
+  "source": {"kind":"hand","generator":"lab/robust/hidden-line-projection.ts"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "mode": "plan",
+    "meshes": [
+      {"positions":{"$f32":"AAAAAAAAAAAAAAAAAIA7RQAAAAAAAAAAAIA7RQAAAAAAABZFAAAAAAAAAAAAABZF"},"indices":{"$u32":"AAAAAAEAAAACAAAAAAAAAAIAAAADAAAA"}}
+    ]
+  }
+}

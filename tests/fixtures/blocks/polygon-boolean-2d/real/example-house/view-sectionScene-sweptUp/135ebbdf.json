@@ -1,0 +1,24 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "real/example-house/view-sectionScene-sweptUp/135ebbdf",
+  "tier": "s",
+  "tags": ["real","synthetic","callsite:src/core/view/sectionScene.ts#sweptUp","op:union"],
+  "source": {"kind":"model","model":"example-house","file":"scripts/examples/block-fixtures.ts","generator":"scripts/examples/block-fixtures.ts","seed":1,"site":"src/core/view/sectionScene.ts#sweptUp","op":"union"},
+  "expect": "ok",
+  "requires": ["acceptsOverlappingPieces"],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "subject": [
+      {"outer":[[-17706.2,10150],[-17700,10150],[-17700,10165.5],[-17700,10750],[-17706.2,10750],[-18000,10750],[-18000,10639.666666666666],[-18000,10150]],"holes":[]}
+    ],
+    "clip": [
+      {"outer":[[-17706.2,10150],[-17700,10150],[-17700,10000000],[-17706.2,10000000]],"holes":[]},
+      {"outer":[[-17700,10750],[-17706.2,10750],[-17706.2,10000000],[-17700,10000000]],"holes":[]},
+      {"outer":[[-17706.2,10750],[-18000,10750],[-18000,10000000],[-17706.2,10000000]],"holes":[]},
+      {"outer":[[-18000,10150],[-17706.2,10150],[-17706.2,10000000],[-18000,10000000]],"holes":[]}
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "fixture": 1,
+  "port": "polygon-triangulation-2d@1",
+  "id": "real/example-house/mesh-extrude-addCaps/8da3b876",
+  "tier": "s",
+  "tags": ["real","synthetic","callsite:src/core/mesh/extrude.ts#addCaps"],
+  "source": {"kind":"model","model":"example-house","file":"scripts/examples/block-fixtures.ts","generator":"scripts/examples/block-fixtures.ts","seed":1,"site":"src/core/mesh/extrude.ts#addCaps"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "rings": [
+      [[13000,8000],[17500,8000],[17500,9800],[13000,9800]],
+      [[13300,9500],[17200,9500],[17200,8300],[13300,8300]]
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "fixture": 1,
+  "port": "hidden-line-projection@1",
+  "id": "robust/collinear/wall-on-slab~translate",
+  "tier": "s",
+  "tags": ["robust","cat:collinear","metamorphic"],
+  "source": {"kind":"generator","generator":"lab/robust/hidden-line-projection.ts"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "metamorphic": {"base":"robust/collinear/wall-on-slab","transform":{"kind":"translate","dx":100000,"dy":-200000}},
+  "input": {
+    "mode": "plan",
+    "meshes": [
+      {"positions":{"$f32":"AFbCRwDNQ8gAAEjDAALQRwDNQ8gAAEjDAALQRwDrPsgAAEjDAFbCRwDrPsgAAEjDAFbCRwDNQ8gAAAAAAALQRwDNQ8gAAAAAAALQRwDrPsgAAAAAAFbCRwDrPsgAAAAA"},"indices":{"$u32":"AAAAAAIAAAABAAAAAAAAAAMAAAACAAAABAAAAAUAAAAGAAAABAAAAAYAAAAHAAAAAAAAAAEAAAAFAAAAAAAAAAUAAAAEAAAAAQAAAAIAAAAGAAAAAQAAAAYAAAAFAAAAAgAAAAMAAAAHAAAAAgAAAAcAAAAGAAAAAwAAAAAAAAAEAAAAAwAAAAQAAAAHAAAA"}},
+      {"positions":{"$f32":"AFDDRwBQQ8gAAAAAAAjPRwBQQ8gAAAAAAAjPRwAeQ8gAAAAAAFDDRwAeQ8gAAAAAAFDDRwBQQ8gAwChFAAjPRwBQQ8gAwChFAAjPRwAeQ8gAwChFAFDDRwAeQ8gAwChF"},"indices":{"$u32":"AAAAAAIAAAABAAAAAAAAAAMAAAACAAAABAAAAAUAAAAGAAAABAAAAAYAAAAHAAAAAAAAAAEAAAAFAAAAAAAAAAUAAAAEAAAAAQAAAAIAAAAGAAAAAQAAAAYAAAAFAAAAAgAAAAMAAAAHAAAAAgAAAAcAAAAGAAAAAwAAAAAAAAAEAAAAAwAAAAQAAAAHAAAA"}}
+    ]
+  }
+}

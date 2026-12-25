@@ -1,0 +1,22 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "robust/survey/hole-touch-vertex~mga",
+  "tier": "s",
+  "tags": ["robust","cat:survey","probe:holesTouchingOuter","metamorphic:translate"],
+  "source": {"kind":"generator","model":"robust:polygon-boolean-2d","generator":"lab/robust/polygon-boolean-2d.ts","params":{"base":"robust/coincident/hole-touch-vertex","transform":{"kind":"translate","dx":300000000,"dy":6250000000}}},
+  "expect": "ok",
+  "requires": ["holesTouchingOuter"],
+  "truths": {"area":{"union":1550000,"intersection":300000,"difference":550000,"xor":1250000}},
+  "tolerance": {},
+  "knownDefect": {},
+  "metamorphic": {"base":"robust/coincident/hole-touch-vertex","transform":{"kind":"translate","dx":300000000,"dy":6250000000}},
+  "input": {
+    "subject": [
+      {"outer":[[300000000,6250000000],[300001000,6250000000],[300001000,6250001000],[300000000,6250001000]],"holes":[[[300000500,6250000800],[300000500,6250000200],[300000000,6250000500]]]}
+    ],
+    "clip": [
+      {"outer":[[300000700,6250000000],[300001700,6250000000],[300001700,6250001000],[300000700,6250001000]],"holes":[]}
+    ]
+  }
+}

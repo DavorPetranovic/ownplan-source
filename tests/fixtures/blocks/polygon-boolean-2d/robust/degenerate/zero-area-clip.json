@@ -1,0 +1,21 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "robust/degenerate/zero-area-clip",
+  "tier": "s",
+  "tags": ["robust","cat:degenerate"],
+  "source": {"kind":"hand","model":"robust:polygon-boolean-2d","generator":"lab/robust/polygon-boolean-2d.ts"},
+  "expect": "may-fail",
+  "requires": [],
+  "truths": {"area":{"union":1000000,"intersection":0,"difference":1000000,"xor":1000000}},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "subject": [
+      {"outer":[[0,0],[1000,0],[1000,1000],[0,1000]],"holes":[]}
+    ],
+    "clip": [
+      {"outer":[[0,500],[500,500],[1000,500]],"holes":[]}
+    ]
+  }
+}

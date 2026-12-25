@@ -1,0 +1,20 @@
+{
+  "fixture": 1,
+  "port": "polygon-triangulation-2d@1",
+  "id": "robust/coincident/hole-touching-outer-vertex~scale0.001",
+  "tier": "s",
+  "tags": ["robust","cat:coincident","probe:holesTouchingOuter","app-shape","metamorphic:scale"],
+  "source": {"kind":"generator","model":"robust:polygon-triangulation-2d","generator":"lab/robust/polygon-triangulation-2d.ts","params":{"base":"robust/coincident/hole-touching-outer-vertex","transform":{"kind":"scale","s":0.001}}},
+  "expect": "ok",
+  "requires": ["holesTouchingOuter"],
+  "truths": {"area":0.00009400000000000001},
+  "tolerance": {},
+  "knownDefect": {},
+  "metamorphic": {"base":"robust/coincident/hole-touching-outer-vertex","transform":{"kind":"scale","s":0.001}},
+  "input": {
+    "rings": [
+      [[0,0],[0.01,0],[0.01,0.01],[0,0.01]],
+      [[0.002,0.004],[0.004,0.002],[0,0]]
+    ]
+  }
+}

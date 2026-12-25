@@ -1,0 +1,32 @@
+{
+  "fixture": 1,
+  "port": "terrain-tin-cdt@1",
+  "id": "robust/coincident/hole-shares-boundary-edge",
+  "tier": "s",
+  "tags": ["robust","cat:coincident","exterior:drop","probe:dropsHoleInteriors=true"],
+  "source": {"kind":"hand","model":"robust:terrain-tin-cdt","generator":"lab/robust/terrain-tin-cdt.ts"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":100000000,"holes":[[0,1,4]]},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "points": [
+      [0,0],
+      [10000,0],
+      [10000,10000],
+      [0,10000],
+      [5000,2500]
+    ],
+    "edges": [
+      [0,1],
+      [1,2],
+      [2,3],
+      [3,0],
+      [1,4],
+      [4,0]
+    ],
+    "delaunay": true,
+    "exterior": "drop"
+  }
+}

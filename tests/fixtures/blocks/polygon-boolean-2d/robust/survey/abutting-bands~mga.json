@@ -1,0 +1,22 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "robust/survey/abutting-bands~mga",
+  "tier": "s",
+  "tags": ["robust","cat:survey","metamorphic:translate"],
+  "source": {"kind":"generator","model":"robust:polygon-boolean-2d","generator":"lab/robust/polygon-boolean-2d.ts","params":{"base":"robust/collinear/abutting-bands","transform":{"kind":"translate","dx":300000000,"dy":6250000000}}},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":{"union":2000000,"intersection":0,"difference":1000000,"xor":2000000},"pieces":{"union":1,"intersection":0}},
+  "tolerance": {},
+  "knownDefect": {},
+  "metamorphic": {"base":"robust/collinear/abutting-bands","transform":{"kind":"translate","dx":300000000,"dy":6250000000}},
+  "input": {
+    "subject": [
+      {"outer":[[300000000,6250000000],[300005000,6250000000],[300005000,6250000200],[300000000,6250000200]],"holes":[]}
+    ],
+    "clip": [
+      {"outer":[[300000000,6250000200],[300005000,6250000200],[300005000,6250000400],[300000000,6250000400]],"holes":[]}
+    ]
+  }
+}

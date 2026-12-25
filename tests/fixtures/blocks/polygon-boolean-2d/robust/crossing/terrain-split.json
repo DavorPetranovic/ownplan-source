@@ -1,0 +1,21 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "robust/crossing/terrain-split",
+  "tier": "s",
+  "tags": ["robust","cat:crossing","app-shape"],
+  "source": {"kind":"hand","model":"robust:polygon-boolean-2d","generator":"lab/robust/polygon-boolean-2d.ts"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"pieces":{"difference":2,"intersection":1}},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "subject": [
+      {"outer":[[0,0],[4000,-500],[8000,0],[8500,3000],[4000,3500],[-500,3000]],"holes":[]}
+    ],
+    "clip": [
+      {"outer":[[3500,-2000],[4500,-2000],[4500,6000],[3500,6000]],"holes":[]}
+    ]
+  }
+}

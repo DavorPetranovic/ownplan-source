@@ -1,0 +1,21 @@
+{
+  "fixture": 1,
+  "port": "hidden-line-projection@1",
+  "id": "robust/collinear/hidden-tilted-slab-over-box",
+  "tier": "s",
+  "tags": ["robust","cat:collinear","probe:hiddenEdges"],
+  "source": {"kind":"hand","generator":"lab/robust/hidden-line-projection.ts"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "mode": "plan",
+    "meshes": [
+      {"positions":{"$f32":"AAAAANbpokInQadEAAD6RNbpokInQadEAAD6RI9Jf0TMAdJEAAAAAI9Jf0TMAdJEAAAAANUxqcE0fspEAAD6RNUxqcE0fspEAAD6RMWiZUTZPvVEAAAAAMWiZUTZPvVE"},"indices":{"$u32":"AAAAAAIAAAABAAAAAAAAAAMAAAACAAAABAAAAAUAAAAGAAAABAAAAAYAAAAHAAAAAAAAAAEAAAAFAAAAAAAAAAUAAAAEAAAAAQAAAAIAAAAGAAAAAQAAAAYAAAAFAAAAAgAAAAMAAAAHAAAAAgAAAAcAAAAGAAAAAwAAAAAAAAAEAAAAAwAAAAQAAAAHAAAA"}},
+      {"positions":{"$f32":"AABIQwAAAAAAAAAAAADhRAAAAAAAAAAAAADhRAAAekQAAAAAAABIQwAAekQAAAAAAABIQwAAAAAAAHpEAADhRAAAAAAAAHpEAADhRAAAekQAAHpEAABIQwAAekQAAHpE"},"indices":{"$u32":"AAAAAAIAAAABAAAAAAAAAAMAAAACAAAABAAAAAUAAAAGAAAABAAAAAYAAAAHAAAAAAAAAAEAAAAFAAAAAAAAAAUAAAAEAAAAAQAAAAIAAAAGAAAAAQAAAAYAAAAFAAAAAgAAAAMAAAAHAAAAAgAAAAcAAAAGAAAAAwAAAAAAAAAEAAAAAwAAAAQAAAAHAAAA"}}
+    ],
+    "hidden": true
+  }
+}

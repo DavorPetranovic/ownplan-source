@@ -1,0 +1,18 @@
+{
+  "fixture": 1,
+  "port": "polygon-triangulation-2d@1",
+  "id": "harvest/harvest-sweep/mesh-sweep-sweepOutline/748b3144",
+  "tier": "s",
+  "tags": ["harvest","callsite:src/core/mesh/sweep.ts#sweepOutline"],
+  "source": {"kind":"harvest","model":"harvest:sweep","file":"tests/sweep.test.ts","site":"src/core/mesh/sweep.ts#sweepOutline"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "rings": [
+      [[-50,0],[50,0],[50,100],[-50,100]]
+    ]
+  }
+}

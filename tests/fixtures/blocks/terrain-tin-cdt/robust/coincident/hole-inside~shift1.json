@@ -1,0 +1,39 @@
+{
+  "fixture": 1,
+  "port": "terrain-tin-cdt@1",
+  "id": "robust/coincident/hole-inside~shift1",
+  "tier": "s",
+  "tags": ["robust","cat:coincident","exterior:drop","probe:dropsHoleInteriors=true","metamorphic:ring-shift"],
+  "source": {"kind":"generator","model":"robust:terrain-tin-cdt","generator":"lab/robust/terrain-tin-cdt.ts","params":{"base":"robust/coincident/hole-inside","transform":{"kind":"ring-shift","by":1}}},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":96000000,"holes":[[5,6,7,8]]},
+  "tolerance": {},
+  "knownDefect": {},
+  "metamorphic": {"base":"robust/coincident/hole-inside","transform":{"kind":"ring-shift","by":1}},
+  "input": {
+    "points": [
+      [2500,2500],
+      [0,0],
+      [10000,0],
+      [10000,10000],
+      [0,10000],
+      [4000,4000],
+      [6000,4000],
+      [6000,6000],
+      [4000,6000]
+    ],
+    "edges": [
+      [1,2],
+      [2,3],
+      [3,4],
+      [4,1],
+      [5,6],
+      [6,7],
+      [7,8],
+      [8,5]
+    ],
+    "delaunay": true,
+    "exterior": "drop"
+  }
+}

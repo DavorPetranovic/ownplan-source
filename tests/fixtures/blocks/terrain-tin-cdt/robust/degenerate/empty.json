@@ -1,0 +1,19 @@
+{
+  "fixture": 1,
+  "port": "terrain-tin-cdt@1",
+  "id": "robust/degenerate/empty",
+  "tier": "s",
+  "tags": ["robust","cat:degenerate","exterior:keep"],
+  "source": {"kind":"hand","model":"robust:terrain-tin-cdt","generator":"lab/robust/terrain-tin-cdt.ts"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":0,"triangles":0},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "points": [],
+    "edges": [],
+    "delaunay": true,
+    "exterior": "keep"
+  }
+}

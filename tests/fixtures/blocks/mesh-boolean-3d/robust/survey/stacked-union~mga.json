@@ -1,0 +1,19 @@
+{
+  "fixture": 1,
+  "port": "mesh-boolean-3d@1",
+  "id": "robust/survey/stacked-union~mga",
+  "tier": "s",
+  "tags": ["robust","cat:survey","op:union","metamorphic:translate","float32-limit"],
+  "source": {"kind":"generator","model":"robust:mesh-boolean-3d","generator":"lab/robust/mesh-boolean-3d.ts","params":{"base":"robust/collinear/stacked-union","copy":"mga"}},
+  "expect": "may-fail",
+  "requires": ["welds"],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "target": {"positions":{"$f32":"GA2PTbdDuk8AAAAAGA2PTblDuk8AAAAANw2PTblDuk8AAAAANw2PTbdDuk8AAAAAGA2PTbdDuk8AAHpENw2PTbdDuk8AAHpENw2PTblDuk8AAHpEGA2PTblDuk8AAHpEGA2PTbdDuk8AAAAANw2PTbdDuk8AAAAANw2PTbdDuk8AAHpEGA2PTbdDuk8AAHpEGA2PTblDuk8AAAAAGA2PTblDuk8AAHpENw2PTblDuk8AAHpENw2PTblDuk8AAAAAGA2PTbdDuk8AAAAAGA2PTbdDuk8AAHpEGA2PTblDuk8AAHpEGA2PTblDuk8AAAAANw2PTbdDuk8AAAAANw2PTblDuk8AAAAANw2PTblDuk8AAHpENw2PTbdDuk8AAHpE"},"indices":{"$u32":"AAAAAAEAAAACAAAAAAAAAAIAAAADAAAABAAAAAUAAAAGAAAABAAAAAYAAAAHAAAACAAAAAkAAAAKAAAACAAAAAoAAAALAAAADAAAAA0AAAAOAAAADAAAAA4AAAAPAAAAEAAAABEAAAASAAAAEAAAABIAAAATAAAAFAAAABUAAAAWAAAAFAAAABYAAAAXAAAA"}},
+    "ops": [
+      {"op":"union","mesh":{"positions":{"$f32":"GA2PTbdDuk8AAHpEGA2PTblDuk8AAHpENw2PTblDuk8AAHpENw2PTbdDuk8AAHpEGA2PTbdDuk8AAPpENw2PTbdDuk8AAPpENw2PTblDuk8AAPpEGA2PTblDuk8AAPpEGA2PTbdDuk8AAHpENw2PTbdDuk8AAHpENw2PTbdDuk8AAPpEGA2PTbdDuk8AAPpEGA2PTblDuk8AAHpEGA2PTblDuk8AAPpENw2PTblDuk8AAPpENw2PTblDuk8AAHpEGA2PTbdDuk8AAHpEGA2PTbdDuk8AAPpEGA2PTblDuk8AAPpEGA2PTblDuk8AAHpENw2PTbdDuk8AAHpENw2PTblDuk8AAHpENw2PTblDuk8AAPpENw2PTbdDuk8AAPpE"},"indices":{"$u32":"AAAAAAEAAAACAAAAAAAAAAIAAAADAAAABAAAAAUAAAAGAAAABAAAAAYAAAAHAAAACAAAAAkAAAAKAAAACAAAAAoAAAALAAAADAAAAA0AAAAOAAAADAAAAA4AAAAPAAAAEAAAABEAAAASAAAAEAAAABIAAAATAAAAFAAAABUAAAAWAAAAFAAAABYAAAAXAAAA"}}}
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "robust/degenerate/repeated-vertex",
+  "tier": "s",
+  "tags": ["robust","cat:degenerate"],
+  "source": {"kind":"hand","model":"robust:polygon-boolean-2d","generator":"lab/robust/polygon-boolean-2d.ts"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":{"union":1750000,"intersection":250000,"difference":750000,"xor":1500000}},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "subject": [
+      {"outer":[[0,0],[1000,0],[1000,0],[1000,1000],[0,1000]],"holes":[]}
+    ],
+    "clip": [
+      {"outer":[[500,500],[1500,500],[1500,1500],[500,1500]],"holes":[]}
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "robust/crossing/island-in-hole~scale1000",
+  "tier": "s",
+  "tags": ["robust","cat:crossing","metamorphic:scale"],
+  "source": {"kind":"generator","model":"robust:polygon-boolean-2d","generator":"lab/robust/polygon-boolean-2d.ts","params":{"base":"robust/crossing/island-in-hole","transform":{"kind":"scale","s":1000}}},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":{"union":8500000000000,"intersection":1500000000000,"difference":4500000000000,"xor":7000000000000}},
+  "tolerance": {},
+  "knownDefect": {},
+  "metamorphic": {"base":"robust/crossing/island-in-hole","transform":{"kind":"scale","s":1000}},
+  "input": {
+    "subject": [
+      {"outer":[[0,0],[3000000,0],[3000000,3000000],[0,3000000]],"holes":[[[500000,2500000],[2500000,2500000],[2500000,500000],[500000,500000]]]},
+      {"outer":[[1000000,1000000],[2000000,1000000],[2000000,2000000],[1000000,2000000]],"holes":[]}
+    ],
+    "clip": [
+      {"outer":[[1500000,-500000],[2500000,-500000],[2500000,3500000],[1500000,3500000]],"holes":[]}
+    ]
+  }
+}

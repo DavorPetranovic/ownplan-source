@@ -1,0 +1,22 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "real/stress-medium/schedule-surfaces-bool/fe3f4df2",
+  "tier": "s",
+  "tags": ["real","synthetic","callsite:src/core/schedule/surfaces.ts#bool","op:difference"],
+  "source": {"kind":"model","model":"stress-medium","file":"scripts/examples/block-fixtures.ts","generator":"scripts/examples/block-fixtures.ts","seed":1,"site":"src/core/schedule/surfaces.ts#bool","op":"difference"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "subject": [
+      {"outer":[[-9000,20000],[-1000,20000],[-1000,25000],[-9000,25000]],"holes":[]},
+      {"outer":[[21000,20000],[29000,20000],[29000,25000],[21000,25000]],"holes":[]}
+    ],
+    "clip": [
+      {"outer":[[-150,-150],[20150,-150],[20150,12150],[14000,12150],[14000,15150],[6000,15150],[6000,12150],[-150,12150]],"holes":[]}
+    ]
+  }
+}

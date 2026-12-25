@@ -1,0 +1,28 @@
+{
+  "fixture": 1,
+  "port": "terrain-tin-cdt@1",
+  "id": "robust/degenerate/single-triangle~scale1000",
+  "tier": "s",
+  "tags": ["robust","cat:degenerate","exterior:drop","metamorphic:scale"],
+  "source": {"kind":"generator","model":"robust:terrain-tin-cdt","generator":"lab/robust/terrain-tin-cdt.ts","params":{"base":"robust/degenerate/single-triangle","transform":{"kind":"scale","s":1000}}},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":50000000000000,"triangles":1},
+  "tolerance": {},
+  "knownDefect": {},
+  "metamorphic": {"base":"robust/degenerate/single-triangle","transform":{"kind":"scale","s":1000}},
+  "input": {
+    "points": [
+      [0,0],
+      [10000000,0],
+      [5000000,10000000]
+    ],
+    "edges": [
+      [0,1],
+      [1,2],
+      [2,0]
+    ],
+    "delaunay": true,
+    "exterior": "drop"
+  }
+}

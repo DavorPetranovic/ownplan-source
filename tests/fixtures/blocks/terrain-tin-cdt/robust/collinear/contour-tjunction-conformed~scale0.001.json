@@ -1,0 +1,34 @@
+{
+  "fixture": 1,
+  "port": "terrain-tin-cdt@1",
+  "id": "robust/collinear/contour-tjunction-conformed~scale0.001",
+  "tier": "s",
+  "tags": ["robust","cat:collinear","exterior:drop","metamorphic:scale"],
+  "source": {"kind":"generator","model":"robust:terrain-tin-cdt","generator":"lab/robust/terrain-tin-cdt.ts","params":{"base":"robust/collinear/contour-tjunction-conformed","transform":{"kind":"scale","s":0.001}}},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":100},
+  "tolerance": {},
+  "knownDefect": {},
+  "metamorphic": {"base":"robust/collinear/contour-tjunction-conformed","transform":{"kind":"scale","s":0.001}},
+  "input": {
+    "points": [
+      [0,0],
+      [10,0],
+      [10,10],
+      [0,10],
+      [5,0],
+      [5,5]
+    ],
+    "edges": [
+      [0,4],
+      [4,1],
+      [1,2],
+      [2,3],
+      [3,0],
+      [4,5]
+    ],
+    "delaunay": true,
+    "exterior": "drop"
+  }
+}

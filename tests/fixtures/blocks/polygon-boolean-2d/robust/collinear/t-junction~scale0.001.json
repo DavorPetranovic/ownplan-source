@@ -1,0 +1,22 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "robust/collinear/t-junction~scale0.001",
+  "tier": "s",
+  "tags": ["robust","cat:collinear","metamorphic:scale"],
+  "source": {"kind":"generator","model":"robust:polygon-boolean-2d","generator":"lab/robust/polygon-boolean-2d.ts","params":{"base":"robust/collinear/t-junction","transform":{"kind":"scale","s":0.001}}},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":{"union":3,"intersection":0,"difference":2,"xor":3},"pieces":{"union":1,"intersection":0}},
+  "tolerance": {},
+  "knownDefect": {},
+  "metamorphic": {"base":"robust/collinear/t-junction","transform":{"kind":"scale","s":0.001}},
+  "input": {
+    "subject": [
+      {"outer":[[0,0],[2,0],[2,1],[0,1]],"holes":[]}
+    ],
+    "clip": [
+      {"outer":[[0.5,1],[1.5,1],[1.5,2],[0.5,2]],"holes":[]}
+    ]
+  }
+}

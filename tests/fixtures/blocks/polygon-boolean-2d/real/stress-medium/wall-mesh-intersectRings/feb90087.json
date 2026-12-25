@@ -1,0 +1,21 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "real/stress-medium/wall-mesh-intersectRings/feb90087",
+  "tier": "s",
+  "tags": ["real","synthetic","callsite:src/core/wall/mesh.ts#intersectRings","op:intersection"],
+  "source": {"kind":"model","model":"stress-medium","file":"scripts/examples/block-fixtures.ts","generator":"scripts/examples/block-fixtures.ts","seed":1,"site":"src/core/wall/mesh.ts#intersectRings","op":"intersection"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "subject": [
+      {"outer":[[150,6100],[2090,6100],[2090,6200],[150,6200]],"holes":[]}
+    ],
+    "clip": [
+      {"outer":[[13635,10006150],[10000000,10006150],[10000000,-9993850],[13635,-9993850]],"holes":[]}
+    ]
+  }
+}

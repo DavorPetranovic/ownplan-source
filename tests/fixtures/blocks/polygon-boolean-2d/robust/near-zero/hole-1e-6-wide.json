@@ -1,0 +1,21 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "robust/near-zero/hole-1e-6-wide",
+  "tier": "s",
+  "tags": ["robust","cat:near-zero"],
+  "source": {"kind":"hand","model":"robust:polygon-boolean-2d","generator":"lab/robust/polygon-boolean-2d.ts"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":{"union":1499999.9992,"intersection":500000,"difference":499999.9992,"xor":999999.9992}},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "subject": [
+      {"outer":[[0,0],[1000,0],[1000,1000],[0,1000]],"holes":[[[400,900],[400.000001,900],[400.000001,100],[400,100]]]}
+    ],
+    "clip": [
+      {"outer":[[500,0],[1500,0],[1500,1000],[500,1000]],"holes":[]}
+    ]
+  }
+}

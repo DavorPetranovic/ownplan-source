@@ -1,0 +1,21 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "robust/degenerate/aba-ring-edge-touch",
+  "tier": "s",
+  "tags": ["robust","cat:degenerate","aba-ring"],
+  "source": {"kind":"hand","model":"robust:polygon-boolean-2d","generator":"lab/robust/polygon-boolean-2d.ts"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":{"intersection":0},"pieces":{"intersection":0}},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "subject": [
+      {"outer":[[0,0],[5000,0],[5000,200],[0,200]],"holes":[]}
+    ],
+    "clip": [
+      {"outer":[[5000,-10000000],[5900,-10000000],[5900,10000000],[5000,10000000]],"holes":[]}
+    ]
+  }
+}

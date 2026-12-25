@@ -1,0 +1,32 @@
+{
+  "fixture": 1,
+  "port": "terrain-tin-cdt@1",
+  "id": "robust/collinear/fuzz-region-pass-c0d5-0",
+  "tier": "s",
+  "tags": ["robust","cat:collinear","exterior:keep","app-path"],
+  "source": {"kind":"generator","model":"robust:terrain-tin-cdt","generator":"lab/robust/terrain-tin-cdt.ts","seed":49365,"params":{"index":4,"offset":[0,0],"call":"region-pass 0"}},
+  "expect": "ok",
+  "requires": [],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "points": [
+      [7051.952792956459,5454.193981336775],
+      [10802.080026138736,5023.424733158874],
+      [7996.883160750018,6255.806243887195],
+      [7605.470487562549,5923.759344730639],
+      [7645.1158516416,5468.238335935114],
+      [7778.469094768305,5370.7405778492075],
+      [10323.419900559558,5078.407417640625],
+      [10395.878338340917,5201.877609620114]
+    ],
+    "edges": [
+      [3,4],
+      [4,5],
+      [6,7]
+    ],
+    "delaunay": true,
+    "exterior": "keep"
+  }
+}

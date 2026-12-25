@@ -1,0 +1,201 @@
+<!doctype html>
+<html lang="en" data-project-page="pool">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Pool and deck, 8 Sample Street · Ownplan project</title>
+<style>
+/* Same tokens as the Ownplan app (src/styles/global.css). */
+:root{--bg:#f6f7f9;--panel:#ffffff;--panel-2:#f3f4f6;--border:#e4e7ec;--text:#1b1f27;--muted:#6a7181;--accent:#2563eb;--accent-soft:#e8effc;--ok:#059669;--ok-soft:#e3f6ef;--warn:#b45309;--warn-soft:#fdf1dc;--danger:#dc2626;--danger-soft:#fde8e8;--shadow-sm:0 1px 2px rgba(16,24,40,.06);--shadow-md:0 2px 6px -1px rgba(16,24,40,.08),0 8px 24px -6px rgba(16,24,40,.12);--radius:6px;--radius-lg:10px}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:13px/1.45 'Inter',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.bar{background:var(--panel);border-bottom:1px solid var(--border);padding:8px 16px;display:flex;align-items:center;gap:12px;flex-wrap:wrap}
+.brand{font-weight:600}.brand span{color:var(--muted);font-weight:400}
+.grow{flex:1}
+.badge{font-size:11px;padding:2px 8px;border-radius:999px;background:var(--warn-soft);color:var(--warn);white-space:nowrap}
+.btn{display:inline-block;background:var(--accent);color:#fff;border-radius:var(--radius);padding:6px 12px;font-weight:600;box-shadow:var(--shadow-sm)}
+.btn:hover{text-decoration:none;filter:brightness(1.06)}
+.wrap{max-width:1200px;margin:0 auto;padding:18px 16px 48px;display:flex;flex-direction:column;gap:14px}
+h1{font-size:20px;line-height:1.2;margin:0;font-weight:600}
+.sub{color:var(--muted);font-size:12px}
+.strip{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.cell{background:var(--panel);border:1px solid var(--border);border-radius:var(--radius-lg);padding:10px 14px;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;gap:2px}
+.lbl{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--muted)}
+.val{font-weight:600;font-size:15px}
+.tabs{display:flex;gap:2px;flex-wrap:wrap;background:var(--panel-2);border:1px solid var(--border);border-radius:var(--radius);padding:3px;align-self:flex-start}
+.tab{border:0;background:none;color:var(--muted);padding:5px 12px;border-radius:4px;cursor:pointer;font:500 13px/1.3 inherit}
+.tab[aria-selected=true]{background:var(--panel);color:var(--text);box-shadow:var(--shadow-sm)}
+.tab .n{color:var(--muted);font-size:11px;margin-left:4px}
+.tab:focus-visible,.btn:focus-visible,a:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.card{background:var(--panel);border:1px solid var(--border);border-radius:var(--radius-lg);box-shadow:var(--shadow-sm);overflow-x:auto}
+.card h2{font-size:13px;margin:0;padding:10px 14px;font-weight:600;border-bottom:1px solid var(--border);display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.card h2 .sub{font-weight:400}
+table{border-collapse:collapse;width:100%}
+th{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);text-align:left;padding:7px 14px;background:var(--panel-2);white-space:nowrap}
+td{padding:7px 14px;border-top:1px solid var(--border);vertical-align:top}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+tr.sel td{background:var(--accent-soft)}
+tr.grp td{background:var(--panel-2);font-weight:600;padding-top:6px;padding-bottom:6px}
+tr.done td.t{color:var(--muted);text-decoration:line-through}
+.chip{display:inline-block;font-size:11px;padding:2px 8px;border-radius:999px;background:var(--panel-2);color:var(--muted);white-space:nowrap}
+.chip.ok{background:var(--ok-soft);color:var(--ok)}.chip.info{background:var(--accent-soft);color:var(--accent)}.chip.warn{background:var(--warn-soft);color:var(--warn)}.chip.bad{background:var(--danger-soft);color:var(--danger)}
+.cols{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+.list{list-style:none;margin:0;padding:6px 14px 10px;display:flex;flex-direction:column}
+.list li{padding:6px 0;border-top:1px solid var(--border);display:flex;justify-content:space-between;gap:12px}
+.list li:first-child{border-top:0}
+.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;font-size:12px}
+.g{min-width:1040px;display:grid;grid-template-columns:200px 96px repeat(20,minmax(0,1fr))}
+.g>div{border-top:1px solid var(--border);min-height:28px;display:flex;align-items:center;position:relative}
+.g .h{background:var(--panel-2);border-top:0;flex-direction:column;justify-content:center;font-size:10.5px;color:var(--muted);line-height:1.25;min-height:36px}
+.g .h b{font-weight:600;color:var(--text)}
+.g .name{padding:0 14px;white-space:nowrap}.g .dates{color:var(--muted);font-size:11.5px;white-space:nowrap}
+.g .grp{background:var(--panel-2);font-weight:600;font-size:11px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);min-height:24px}
+.g .shut{background:repeating-linear-gradient(135deg,transparent 0 5px,rgba(106,113,129,.12) 5px 6px)}
+.g .now{box-shadow:inset 2px 0 0 var(--accent)}
+.bar2{height:12px;width:100%;background:var(--panel-2);border:1px solid #cfd6e0}
+.bar2.done{background:var(--ok-soft);border-color:var(--ok)}.bar2.live{background:var(--warn-soft);border-color:var(--warn)}.bar2.next{background:var(--accent-soft);border-color:var(--accent)}
+.bar2.a{border-radius:3px 0 0 3px}.bar2.b{border-radius:0 3px 3px 0}.bar2.a.b{border-radius:3px}.bar2:not(.a){border-left:0}.bar2:not(.b){border-right:0}
+.dia{width:11px;height:11px;transform:rotate(45deg);background:var(--accent);margin:0 auto}.dia.done{background:var(--ok)}.dia.key{background:var(--danger)}
+.legend{padding:8px 14px;color:var(--muted);font-size:11.5px;display:flex;gap:16px;flex-wrap:wrap;border-top:1px solid var(--border)}
+footer{color:var(--muted);font-size:12px}
+[hidden]{display:none!important}
+@media (max-width:820px){.strip{grid-template-columns:repeat(2,minmax(0,1fr))}.cols{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<div class="bar">
+  <div class="brand">Ownplan <span>· project workspace</span></div>
+  <div class="grow"></div>
+  <span class="badge">Demo project, fictional data</span>
+  <a class="btn" href="/model?project=pool">Open model</a>
+</div>
+<div class="wrap">
+<div>
+  <h1>Pool and deck, 8 Sample Street</h1>
+  <div class="sub">Example Architects · project 2614 · started 5 Oct 2026 · week 7 of 20</div>
+</div>
+<div class="strip">
+  <div class="cell"><span class="lbl">Stage</span><span class="val">Documentation</span></div>
+  <div class="cell"><span class="lbl">Submission</span><span class="val">Fri 11 Dec 2026</span><span class="sub">3 weeks away</span></div>
+  <div class="cell"><span class="lbl">Consultants</span><span class="val">4 of 6 appointed</span><span class="sub">$11,950 committed</span></div>
+  <div class="cell"><span class="lbl">To do</span><span class="val" id="todoCount"></span><span class="sub" id="todoLate"></span></div>
+</div>
+<nav class="tabs" role="tablist" id="tabs"></nav>
+<main id="view"></main>
+<footer>A concept demo of a Ownplan project workspace: one address, one record and one assistant per project. Every name, firm and figure here is made up.</footer>
+</div>
+<script>
+const MODEL='/model?project=pool';
+const el=(tag,attrs,...kids)=>{const e=document.createElement(tag);for(const[k,v]of Object.entries(attrs||{})){if(v==null||v===false)continue;if(k==='class')e.className=v;else if(k==='text')e.textContent=v;else e.setAttribute(k,v===true?'':v);}for(const c of kids.flat())if(c!=null&&c!==false)e.append(c.nodeType?c:document.createTextNode(String(c)));return e;};
+const chip=(cls,text)=>el('span',{class:'chip '+cls,text});
+const money=n=>n==null?'–':'$'+n.toLocaleString('en-AU');
+const card=(title,sub,...body)=>el('section',{class:'card'},title?el('h2',null,title,sub?el('span',{class:'sub',text:sub}):null):null,...body);
+const table=(heads,rows)=>el('table',null,el('thead',null,el('tr',null,heads.map(h=>el('th',{class:h.n?'n':null,text:h.t||h})))),el('tbody',null,rows));
+
+/* ---- data (all fictional) ---- */
+const TODOS=[
+  {t:'Approve the drainage and backwash fee proposal',who:'You',due:'Mon 23 Nov',ref:'Consultants',late:false},
+  {t:'Appoint a certifier (two quotes in)',who:'You',due:'Fri 27 Nov',ref:'Consultants'},
+  {t:'Confirm the coping stone the client picked',who:'You',due:'Wed 25 Nov',ref:'Documents'},
+  {t:'Send the structural brief to Placeholder Structures',who:'You',due:'Thu 19 Nov',ref:'Documents',late:true},
+  {t:'Finish A-200 Sections for the engineer',who:'You',due:'Fri 27 Nov',ref:'Drawings'},
+  {t:'Chase Demo Certification for a quote',who:'Assistant',due:'Tue 24 Nov',ref:'Consultants'},
+  {t:'Draft the submission checklist from the council page',who:'Assistant',due:'Mon 30 Nov',ref:'Programme'},
+  {t:'Issue A-001 and A-100 for coordination',who:'You',due:'Fri 13 Nov',done:true},
+  {t:'Build the terrain model from the detail survey',who:'Assistant',due:'Mon 19 Oct',done:true}];
+const SHEETS=[
+  ['A-001','Site plan','1:200','B','ok','Issued for coordination'],
+  ['A-100','Pool and deck plan','1:100','B','ok','Issued for coordination'],
+  ['A-200','Sections','1:50','A','warn','In progress'],
+  ['A-300','Pool barrier details','1:100','A','warn','In progress'],
+  ['A-900','Schedule of areas','1:100','A','','Draft']];
+/* response: sel = appointed, quoted, none = no response, out = declined (not their scope) */
+const CONSULTANTS=[
+  ['Land surveyor','Detail survey',[['Example Surveying','sel',1900,'Delivered 16 Oct'],['Sample Land Surveys','quoted',2300,'3 week lead time'],['Demo Spatial','none',null,'Asked 6 Oct, no reply']]],
+  ['Geotechnical engineer','Site investigation report',[['Sample Geotech','sel',2750,'Delivered 6 Nov'],['Placeholder Ground Engineering','out',null,'Does not take residential pools']]],
+  ['Structural engineer','Pool shell and retaining wall design',[['Placeholder Structures','sel',4200,'Due 27 Nov'],['Example Consulting Engineers','quoted',5600,'Could not start before December'],['Demo Structural','none',null,'Asked 26 Oct, no reply']]],
+  ['Landscape designer','Planting and paving plan',[['Example Landscape Studio','sel',3100,'Due 4 Dec'],['Sample Gardens','quoted',3900,'']]],
+  ['Hydraulic engineer','Drainage and backwash design',[['Demo Hydraulics','quoted',2400,'Waiting on your approval'],['Sample Civil','out',null,'Stormwater only, no pool backwash']]],
+  ['Certifier','Approval and inspections',[['Example Building Approvals','quoted',2950,''],['Sample Certifiers','quoted',3300,'Includes all inspections'],['Demo Certification','none',null,'Asked 12 Nov, no reply']]]];
+const DOCS=[
+  ['Client brief','Client','Brief','Mon 5 Oct','docs/client-brief.html'],
+  ['Detail survey summary','Example Surveying','Survey','Fri 16 Oct','docs/survey-summary.html'],
+  ['Site investigation report','Sample Geotech','Report','Fri 6 Nov','docs/site-investigation.html'],
+  ['Fee proposal, drainage and backwash','Demo Hydraulics','Quote','Thu 12 Nov','docs/fee-proposal-hydraulic.html'],
+  ['Structural brief (draft)','Assistant','Brief','Tue 17 Nov','docs/structural-brief.html']];
+const RECORD=[
+  ['Thu 19 Nov','Assistant','Coping object built from the client’s photo, 600 × 400 × 30, adjustable','a41c9e2'],
+  ['Wed 18 Nov','Architect','Pool moved 400 mm from the east boundary','7d02b15'],
+  ['Tue 17 Nov','Assistant','Structural brief drafted from sheet A-200','e0b77aa'],
+  ['Fri 13 Nov','Architect','A-001 and A-100 issued for coordination, revision B','c58a1d4'],
+  ['Mon 9 Nov','Assistant','Programme updated after the site investigation report','3f9e6c0'],
+  ['Mon 19 Oct','Assistant','Terrain model built from the detail survey','19be7a3']];
+/* programme: week 1 starts Mon 5 Oct 2026; [name, first week, last week] or milestone [name, week, date, kind] */
+const WEEKS=20,NOW=7,START=new Date(2026,9,5);
+const PLAN=[
+  ['Design',[['Brief and site visit',1,1],['Concept design',2,4],['Design development',5,7],['Documentation',7,10]]],
+  ['Consultants',[['Detail survey',1,2],['Site investigation',3,5],['Structural design',5,8],['Landscape plan',6,9],['Drainage and backwash',8,9]]],
+  ['Approval',[['Submission pack',9,10],['Submission',10,'Fri 11 Dec','key'],['Assessment',11,15],['Approval expected',15,'Fri 15 Jan']]],
+  ['Construction',[['Tender to pool builders',11,15],['Builder appointed',16,'Fri 22 Jan'],['Construction starts',18,'Mon 1 Feb']]]];
+const SHUT=[12,13,14];
+const MON=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const wkDate=w=>{const d=new Date(START);d.setDate(d.getDate()+7*(w-1));return d;};
+const dm=d=>d.getDate()+' '+MON[d.getMonth()];
+const span=(a,b)=>{const s=wkDate(a),e=wkDate(b);e.setDate(e.getDate()+4);return dm(s)+' to '+dm(e);};
+
+/* ---- views ---- */
+const open=()=>TODOS.filter(x=>!x.done);
+const VIEWS={
+  overview:()=>el('div',{class:'cols'},
+    card('Waiting on you',null,el('ul',{class:'list'},open().filter(x=>x.who==='You').slice(0,4).map(x=>el('li',null,el('span',{text:x.t}),x.late?chip('bad','Overdue'):el('span',{class:'sub',text:x.due}))))),
+    card('Next dates',null,el('ul',{class:'list'},[['Structural design due','Fri 27 Nov'],['Landscape plan due','Fri 4 Dec'],['Submission','Fri 11 Dec'],['Office closed','21 Dec to 8 Jan'],['Approval expected','Fri 15 Jan']].map(([a,b])=>el('li',null,el('span',{text:a}),el('span',{class:'sub',text:b}))))),
+    card('This week, by the project assistant',null,el('ul',{class:'list'},RECORD.filter(r=>r[1]==='Assistant').slice(0,3).map(r=>el('li',null,el('span',{text:r[2]}),el('span',{class:'sub',text:r[0].slice(0,3)})))))),
+  todo:()=>card('To do',open().length+' open',table(['','Task','Owner','Due','About'],TODOS.map((x,i)=>{
+    const cb=el('input',{type:'checkbox','aria-label':'Done: '+x.t});cb.checked=!!x.done;
+    cb.addEventListener('change',()=>{TODOS[i].done=cb.checked;render();});
+    return el('tr',{class:x.done?'done':null},el('td',null,cb),el('td',{class:'t',text:x.t}),el('td',{text:x.who}),el('td',null,x.late&&!x.done?chip('bad',x.due+', overdue'):x.due),el('td',null,x.ref?el('a',{href:'#'+x.ref.toLowerCase(),text:x.ref}):''));}))),
+  drawings:()=>card('Drawings','Each sheet opens live in the model',table(['Sheet','Title','Scale','Rev','Status',''],SHEETS.map(([no,title,scale,rev,cls,status])=>el('tr',null,
+    el('td',{class:'mono'},el('a',{href:MODEL+'&sheet='+no,text:no})),el('td',null,el('a',{href:MODEL+'&sheet='+no,text:title})),el('td',{text:scale}),el('td',{text:rev}),el('td',null,chip(cls,status)),el('td',{class:'n'},el('a',{href:MODEL+'&sheet='+no,text:'Open sheet'})))))),
+  consultants:()=>card('Consultants','Who was asked, who answered, who was appointed',table(['Firm','Response',{t:'Fee',n:true},'Note'],CONSULTANTS.flatMap(([disc,scope,firms])=>[
+    el('tr',{class:'grp'},el('td',{colspan:'4'},disc,el('span',{class:'sub',text:'  ·  '+scope}))),
+    ...firms.map(([firm,r,fee,note])=>el('tr',{class:r==='sel'?'sel':null},el('td',{text:firm}),
+      el('td',null,r==='sel'?chip('ok','Appointed'):r==='quoted'?chip('info','Quoted'):r==='none'?chip('warn','No response'):chip('','Declined')),
+      el('td',{class:'n',text:money(fee)}),el('td',{class:'sub',text:note})))]))),
+  programme:()=>{
+    const g=el('div',{class:'g'});
+    const cls=w=>(SHUT.includes(w)?' shut':'')+(w===NOW?' now':'');
+    g.append(el('div',{class:'h name',text:''}),el('div',{class:'h',text:''}));
+    for(let w=1;w<=WEEKS;w++)g.append(el('div',{class:'h'+cls(w)},el('b',{text:'W'+w}),dm(wkDate(w))));
+    for(const [grp,rows] of PLAN){
+      g.append(el('div',{class:'grp name',text:grp}),el('div',{class:'grp'}));
+      for(let w=1;w<=WEEKS;w++)g.append(el('div',{class:'grp'+cls(w)}));
+      for(const r of rows){
+        const ms=typeof r[2]==='string';
+        g.append(el('div',{class:'name',text:r[0]}),el('div',{class:'dates',text:ms?r[2]:span(r[1],r[2])}));
+        for(let w=1;w<=WEEKS;w++){
+          const c=el('div',{class:cls(w).trim()});
+          if(ms){if(w===r[1])c.append(el('div',{class:'dia'+(r[3]?' '+r[3]:''),title:r[0]+', '+r[2]}));}
+          else if(w>=r[1]&&w<=r[2]){const st=r[2]<NOW?'done':r[1]<=NOW?'live':'next';c.append(el('div',{class:'bar2 '+st+(w===r[1]?' a':'')+(w===r[2]?' b':''),title:r[0]+', '+span(r[1],r[2])}));}
+          g.append(c);}
+      }
+    }
+    return card('Programme','Week 1 starts Mon 5 Oct 2026 · today is in week 7',g,
+      el('div',{class:'legend'},el('span',{text:'Green: done'}),el('span',{text:'Amber: under way'}),el('span',{text:'Blue: to come'}),el('span',{text:'Red diamond: submission'}),el('span',{text:'Hatched: office closed'})));},
+  documents:()=>card('Documents','Mock-ups, written for this demo',table(['Document','From','Kind','Received'],DOCS.map(([name,from,kind,when,href])=>el('tr',null,el('td',null,el('a',{href,text:name})),el('td',{text:from}),el('td',{text:kind}),el('td',{text:when}))))),
+  record:()=>card('Record','Every change, by person or assistant',table(['When','Who','Change','Commit'],RECORD.map(([w,who,what,c])=>el('tr',null,el('td',{text:w}),el('td',{text:who}),el('td',{text:what}),el('td',{class:'mono',text:c})))))};
+const TABS=[['overview','Overview'],['todo','To do'],['drawings','Drawings'],['consultants','Consultants'],['programme','Programme'],['documents','Documents'],['record','Record']];
+function render(){
+  let v=location.hash.slice(1);if(!VIEWS[v])v='overview';
+  const counts={todo:open().length,drawings:SHEETS.length,documents:DOCS.length};
+  document.getElementById('tabs').replaceChildren(...TABS.map(([k,l])=>{const b=el('button',{class:'tab',role:'tab','aria-selected':String(k===v)},l,counts[k]!=null?el('span',{class:'n',text:counts[k]}):null);b.addEventListener('click',()=>{location.hash=k;});return b;}));
+  document.getElementById('view').replaceChildren(VIEWS[v]());
+  const late=open().filter(x=>x.late).length;
+  document.getElementById('todoCount').textContent=open().length+' open';
+  document.getElementById('todoLate').textContent=late?late+' overdue':'none overdue';
+}
+addEventListener('hashchange',render);render();
+</script>
+</body>
+</html>

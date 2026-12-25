@@ -1,0 +1,43 @@
+{
+  "fixture": 1,
+  "port": "roof-skeleton-2d@1",
+  "id": "robust/coincident/comb-equal-teeth",
+  "tier": "s",
+  "tags": ["robust","cat:coincident","simultaneous","split"],
+  "source": {"kind":"hand","model":"robust:roof-skeleton-2d"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":60000000,"height":1500},
+  "tolerance": {"lengthMm":0.01},
+  "knownDefect": {},
+  "input": {
+    "ring": [
+      [0,0],
+      [14000,0],
+      [14000,3000],
+      [12000,3000],
+      [12000,6000],
+      [9000,6000],
+      [9000,3000],
+      [5000,3000],
+      [5000,6000],
+      [2000,6000],
+      [2000,3000],
+      [0,3000]
+    ],
+    "speeds": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  }
+}

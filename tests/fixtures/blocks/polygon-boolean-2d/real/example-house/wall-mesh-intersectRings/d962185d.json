@@ -1,0 +1,21 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "real/example-house/wall-mesh-intersectRings/d962185d",
+  "tier": "s",
+  "tags": ["real","synthetic","callsite:src/core/wall/mesh.ts#intersectRings","op:intersection"],
+  "source": {"kind":"model","model":"example-house","file":"scripts/examples/block-fixtures.ts","generator":"scripts/examples/block-fixtures.ts","seed":1,"site":"src/core/wall/mesh.ts#intersectRings","op":"intersection"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "subject": [
+      {"outer":[[3865,8865],[5200,8865],[5200,9135],[4135,9135],[4135,18865],[5200,18865],[5200,19135],[3865,19135]],"holes":[]}
+    ],
+    "clip": [
+      {"outer":[[9000,-9981000],[6600,-9981000],[6600,10019000],[9000,10019000]],"holes":[]}
+    ]
+  }
+}

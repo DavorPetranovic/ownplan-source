@@ -1,0 +1,22 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "robust/coincident/hole-touch-vertex~ring-reverse",
+  "tier": "s",
+  "tags": ["robust","cat:coincident","probe:holesTouchingOuter","metamorphic:ring-reverse"],
+  "source": {"kind":"generator","model":"robust:polygon-boolean-2d","generator":"lab/robust/polygon-boolean-2d.ts","params":{"base":"robust/coincident/hole-touch-vertex","transform":{"kind":"ring-reverse"}}},
+  "expect": "ok",
+  "requires": ["holesTouchingOuter"],
+  "truths": {"area":{"union":1550000,"intersection":300000,"difference":550000,"xor":1250000}},
+  "tolerance": {},
+  "knownDefect": {},
+  "metamorphic": {"base":"robust/coincident/hole-touch-vertex","transform":{"kind":"ring-reverse"}},
+  "input": {
+    "subject": [
+      {"outer":[[0,1000],[1000,1000],[1000,0],[0,0]],"holes":[[[0,500],[500,200],[500,800]]]}
+    ],
+    "clip": [
+      {"outer":[[700,1000],[1700,1000],[1700,0],[700,0]],"holes":[]}
+    ]
+  }
+}

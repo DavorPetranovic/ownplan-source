@@ -1,0 +1,20 @@
+{
+  "fixture": 1,
+  "port": "polygon-triangulation-2d@1",
+  "id": "robust/survey/sweep-1e8",
+  "tier": "s",
+  "tags": ["robust","cat:survey","offset:1e8","metamorphic:translate","sweep"],
+  "source": {"kind":"generator","model":"robust:polygon-triangulation-2d","generator":"lab/robust/polygon-triangulation-2d.ts","params":{"base":"robust/survey/sweep-0","transform":{"kind":"translate","dx":100000000,"dy":100000000}}},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":5500000},
+  "tolerance": {},
+  "knownDefect": {},
+  "metamorphic": {"base":"robust/survey/sweep-0","transform":{"kind":"translate","dx":100000000,"dy":100000000}},
+  "input": {
+    "rings": [
+      [[100000000,100000000],[100003000,100000000],[100003000,100002000],[100000000,100002000]],
+      [[100001000,100001000],[100002000,100001000],[100002000,100000500],[100001000,100000500]]
+    ]
+  }
+}

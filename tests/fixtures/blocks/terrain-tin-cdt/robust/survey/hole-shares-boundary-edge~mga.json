@@ -1,0 +1,33 @@
+{
+  "fixture": 1,
+  "port": "terrain-tin-cdt@1",
+  "id": "robust/survey/hole-shares-boundary-edge~mga",
+  "tier": "s",
+  "tags": ["robust","cat:survey","exterior:drop","probe:dropsHoleInteriors=true","metamorphic:translate"],
+  "source": {"kind":"generator","model":"robust:terrain-tin-cdt","generator":"lab/robust/terrain-tin-cdt.ts","params":{"base":"robust/coincident/hole-shares-boundary-edge","transform":{"kind":"translate","dx":300000000,"dy":6250000000}}},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":100000000,"holes":[[0,1,4]]},
+  "tolerance": {},
+  "knownDefect": {},
+  "metamorphic": {"base":"robust/coincident/hole-shares-boundary-edge","transform":{"kind":"translate","dx":300000000,"dy":6250000000}},
+  "input": {
+    "points": [
+      [300000000,6250000000],
+      [300010000,6250000000],
+      [300010000,6250010000],
+      [300000000,6250010000],
+      [300005000,6250002500]
+    ],
+    "edges": [
+      [0,1],
+      [1,2],
+      [2,3],
+      [3,0],
+      [1,4],
+      [4,0]
+    ],
+    "delaunay": true,
+    "exterior": "drop"
+  }
+}

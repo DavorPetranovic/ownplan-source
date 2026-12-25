@@ -1,0 +1,20 @@
+{
+  "fixture": 1,
+  "port": "polygon-triangulation-2d@1",
+  "id": "robust/survey/mga-1mm-features",
+  "tier": "s",
+  "tags": ["robust","cat:survey"],
+  "source": {"kind":"hand","model":"robust:polygon-triangulation-2d","generator":"lab/robust/polygon-triangulation-2d.ts"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":193},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "rings": [
+      [[300000000,6250000000],[300000020,6250000000],[300000020,6250000010],[300000000,6250000010]],
+      [[300000002,6250000003],[300000003,6250000003],[300000003,6250000002],[300000002,6250000002]],
+      [[300000004,6250000008],[300000005,6250000008],[300000005,6250000002],[300000004,6250000002]]
+    ]
+  }
+}

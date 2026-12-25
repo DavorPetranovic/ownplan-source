@@ -1,0 +1,35 @@
+{
+  "fixture": 1,
+  "port": "terrain-tin-cdt@1",
+  "id": "robust/crossing/crossing-contours",
+  "tier": "s",
+  "tags": ["robust","cat:crossing","exterior:drop","invalid-input","probe:resolvesCrossings"],
+  "source": {"kind":"hand","model":"robust:terrain-tin-cdt","generator":"lab/robust/terrain-tin-cdt.ts"},
+  "expect": "may-fail",
+  "requires": [],
+  "truths": {"area":100000000,"crossings":1},
+  "tolerance": {},
+  "knownDefect": {"cdt2d@1.0.0":"BUILD-LOG M3 F1: ok answer to crossing constraints with a constraint missing (the surface ignores a break-line)"},
+  "input": {
+    "points": [
+      [0,0],
+      [10000,0],
+      [10000,10000],
+      [0,10000],
+      [1000,1000],
+      [9000,9000],
+      [1000,9000],
+      [9000,1000]
+    ],
+    "edges": [
+      [0,1],
+      [1,2],
+      [2,3],
+      [3,0],
+      [4,5],
+      [6,7]
+    ],
+    "delaunay": true,
+    "exterior": "drop"
+  }
+}

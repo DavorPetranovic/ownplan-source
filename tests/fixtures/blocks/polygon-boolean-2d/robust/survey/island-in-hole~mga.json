@@ -1,0 +1,23 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "robust/survey/island-in-hole~mga",
+  "tier": "s",
+  "tags": ["robust","cat:survey","metamorphic:translate"],
+  "source": {"kind":"generator","model":"robust:polygon-boolean-2d","generator":"lab/robust/polygon-boolean-2d.ts","params":{"base":"robust/crossing/island-in-hole","transform":{"kind":"translate","dx":300000000,"dy":6250000000}}},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":{"union":8500000,"intersection":1500000,"difference":4500000,"xor":7000000}},
+  "tolerance": {},
+  "knownDefect": {},
+  "metamorphic": {"base":"robust/crossing/island-in-hole","transform":{"kind":"translate","dx":300000000,"dy":6250000000}},
+  "input": {
+    "subject": [
+      {"outer":[[300000000,6250000000],[300003000,6250000000],[300003000,6250003000],[300000000,6250003000]],"holes":[[[300000500,6250002500],[300002500,6250002500],[300002500,6250000500],[300000500,6250000500]]]},
+      {"outer":[[300001000,6250001000],[300002000,6250001000],[300002000,6250002000],[300001000,6250002000]],"holes":[]}
+    ],
+    "clip": [
+      {"outer":[[300001500,6249999500],[300002500,6249999500],[300002500,6250003500],[300001500,6250003500]],"holes":[]}
+    ]
+  }
+}

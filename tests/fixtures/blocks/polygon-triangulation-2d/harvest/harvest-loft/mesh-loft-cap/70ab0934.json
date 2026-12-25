@@ -1,0 +1,18 @@
+{
+  "fixture": 1,
+  "port": "polygon-triangulation-2d@1",
+  "id": "harvest/harvest-loft/mesh-loft-cap/70ab0934",
+  "tier": "s",
+  "tags": ["harvest","callsite:src/core/mesh/loft.ts#cap"],
+  "source": {"kind":"harvest","model":"harvest:loft","file":"tests/loft.test.ts","site":"src/core/mesh/loft.ts#cap"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "rings": [
+      [[-200,-200],[200,-200],[200,200],[-200,200]]
+    ]
+  }
+}

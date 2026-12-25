@@ -1,0 +1,24 @@
+{
+  "fixture": 1,
+  "port": "terrain-tin-cdt@1",
+  "id": "robust/degenerate/two-points-edge",
+  "tier": "s",
+  "tags": ["robust","cat:degenerate","exterior:drop"],
+  "source": {"kind":"hand","model":"robust:terrain-tin-cdt","generator":"lab/robust/terrain-tin-cdt.ts"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":0,"triangles":0},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "points": [
+      [0,0],
+      [10000,0]
+    ],
+    "edges": [
+      [0,1]
+    ],
+    "delaunay": true,
+    "exterior": "drop"
+  }
+}

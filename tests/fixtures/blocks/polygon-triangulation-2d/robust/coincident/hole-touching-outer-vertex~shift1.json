@@ -1,0 +1,20 @@
+{
+  "fixture": 1,
+  "port": "polygon-triangulation-2d@1",
+  "id": "robust/coincident/hole-touching-outer-vertex~shift1",
+  "tier": "s",
+  "tags": ["robust","cat:coincident","probe:holesTouchingOuter","app-shape","metamorphic:ring-shift"],
+  "source": {"kind":"generator","model":"robust:polygon-triangulation-2d","generator":"lab/robust/polygon-triangulation-2d.ts","params":{"base":"robust/coincident/hole-touching-outer-vertex","transform":{"kind":"ring-shift","by":1}}},
+  "expect": "ok",
+  "requires": ["holesTouchingOuter"],
+  "truths": {"area":94},
+  "tolerance": {},
+  "knownDefect": {},
+  "metamorphic": {"base":"robust/coincident/hole-touching-outer-vertex","transform":{"kind":"ring-shift","by":1}},
+  "input": {
+    "rings": [
+      [[10,0],[10,10],[0,10],[0,0]],
+      [[4,2],[0,0],[2,4]]
+    ]
+  }
+}

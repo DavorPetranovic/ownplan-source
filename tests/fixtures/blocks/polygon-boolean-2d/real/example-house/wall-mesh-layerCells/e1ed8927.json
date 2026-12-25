@@ -1,0 +1,21 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "real/example-house/wall-mesh-layerCells/e1ed8927",
+  "tier": "s",
+  "tags": ["real","synthetic","callsite:src/core/wall/mesh.ts#layerCells","op:difference","op:intersection"],
+  "source": {"kind":"model","model":"example-house","file":"scripts/examples/block-fixtures.ts","generator":"scripts/examples/block-fixtures.ts","seed":1,"site":"src/core/wall/mesh.ts#layerCells","op":"difference,intersection"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "subject": [
+      {"outer":[[4135,13945],[15865,13945],[15865,14055],[4135,14055]],"holes":[]}
+    ],
+    "clip": [
+      {"outer":[[4000,13945],[16000,13945],[16000,14055],[4000,14055]],"holes":[]}
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "fixture": 1,
+  "port": "polygon-triangulation-2d@1",
+  "id": "robust/crossing/hole-outside",
+  "tier": "s",
+  "tags": ["robust","cat:crossing","invalid-input"],
+  "source": {"kind":"hand","model":"robust:polygon-triangulation-2d","generator":"lab/robust/polygon-triangulation-2d.ts"},
+  "expect": "may-fail",
+  "requires": [],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "rings": [
+      [[0,0],[10,0],[10,10],[0,10]],
+      [[12,6],[16,6],[16,2],[12,2]]
+    ]
+  }
+}

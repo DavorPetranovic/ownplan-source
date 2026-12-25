@@ -1,0 +1,22 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "robust/coincident/identical~swap-operands",
+  "tier": "s",
+  "tags": ["robust","cat:coincident","metamorphic:swap-operands"],
+  "source": {"kind":"generator","model":"robust:polygon-boolean-2d","generator":"lab/robust/polygon-boolean-2d.ts","params":{"base":"robust/coincident/identical","transform":{"kind":"swap-operands"}}},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":{"union":960000,"intersection":960000,"xor":0},"pieces":{"xor":0}},
+  "tolerance": {},
+  "knownDefect": {},
+  "metamorphic": {"base":"robust/coincident/identical","transform":{"kind":"swap-operands"}},
+  "input": {
+    "subject": [
+      {"outer":[[0,0],[1000,0],[1000,1000],[0,1000]],"holes":[[[300,500],[500,500],[500,300],[300,300]]]}
+    ],
+    "clip": [
+      {"outer":[[0,0],[1000,0],[1000,1000],[0,1000]],"holes":[[[300,500],[500,500],[500,300],[300,300]]]}
+    ]
+  }
+}

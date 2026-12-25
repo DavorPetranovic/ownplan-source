@@ -1,0 +1,28 @@
+{
+  "fixture": 1,
+  "port": "terrain-tin-cdt@1",
+  "id": "robust/collinear/local-pass-chord~scale1000",
+  "tier": "s",
+  "tags": ["robust","cat:collinear","exterior:keep","metamorphic:scale"],
+  "source": {"kind":"generator","model":"robust:terrain-tin-cdt","generator":"lab/robust/terrain-tin-cdt.ts","params":{"base":"robust/collinear/local-pass-chord","transform":{"kind":"scale","s":1000}}},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":50000000000000},
+  "tolerance": {},
+  "knownDefect": {},
+  "metamorphic": {"base":"robust/collinear/local-pass-chord","transform":{"kind":"scale","s":1000}},
+  "input": {
+    "points": [
+      [2500000,5000000],
+      [7500000,5000000],
+      [0,0],
+      [10000000,0],
+      [5000000,10000000]
+    ],
+    "edges": [
+      [0,1]
+    ],
+    "delaunay": true,
+    "exterior": "keep"
+  }
+}

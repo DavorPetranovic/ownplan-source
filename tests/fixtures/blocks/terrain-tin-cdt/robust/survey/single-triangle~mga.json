@@ -1,0 +1,28 @@
+{
+  "fixture": 1,
+  "port": "terrain-tin-cdt@1",
+  "id": "robust/survey/single-triangle~mga",
+  "tier": "s",
+  "tags": ["robust","cat:survey","exterior:drop","metamorphic:translate"],
+  "source": {"kind":"generator","model":"robust:terrain-tin-cdt","generator":"lab/robust/terrain-tin-cdt.ts","params":{"base":"robust/degenerate/single-triangle","transform":{"kind":"translate","dx":300000000,"dy":6250000000}}},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":50000000,"triangles":1},
+  "tolerance": {},
+  "knownDefect": {},
+  "metamorphic": {"base":"robust/degenerate/single-triangle","transform":{"kind":"translate","dx":300000000,"dy":6250000000}},
+  "input": {
+    "points": [
+      [300000000,6250000000],
+      [300010000,6250000000],
+      [300005000,6250010000]
+    ],
+    "edges": [
+      [0,1],
+      [1,2],
+      [2,0]
+    ],
+    "delaunay": true,
+    "exterior": "drop"
+  }
+}

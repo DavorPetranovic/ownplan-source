@@ -1,0 +1,21 @@
+{
+  "fixture": 1,
+  "port": "polygon-triangulation-2d@1",
+  "id": "robust/coincident/holes-sharing-edge~scale1000",
+  "tier": "s",
+  "tags": ["robust","cat:coincident","metamorphic:scale"],
+  "source": {"kind":"generator","model":"robust:polygon-triangulation-2d","generator":"lab/robust/polygon-triangulation-2d.ts","params":{"base":"robust/coincident/holes-sharing-edge","transform":{"kind":"scale","s":1000}}},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":64000000},
+  "tolerance": {},
+  "knownDefect": {},
+  "metamorphic": {"base":"robust/coincident/holes-sharing-edge","transform":{"kind":"scale","s":1000}},
+  "input": {
+    "rings": [
+      [[0,0],[10000,0],[10000,10000],[0,10000]],
+      [[2000,8000],[5000,8000],[5000,2000],[2000,2000]],
+      [[5000,8000],[8000,8000],[8000,2000],[5000,2000]]
+    ]
+  }
+}

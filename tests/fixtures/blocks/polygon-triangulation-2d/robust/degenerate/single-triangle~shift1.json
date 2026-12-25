@@ -1,0 +1,19 @@
+{
+  "fixture": 1,
+  "port": "polygon-triangulation-2d@1",
+  "id": "robust/degenerate/single-triangle~shift1",
+  "tier": "s",
+  "tags": ["robust","cat:degenerate","metamorphic:ring-shift"],
+  "source": {"kind":"generator","model":"robust:polygon-triangulation-2d","generator":"lab/robust/polygon-triangulation-2d.ts","params":{"base":"robust/degenerate/single-triangle","transform":{"kind":"ring-shift","by":1}}},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":50},
+  "tolerance": {},
+  "knownDefect": {},
+  "metamorphic": {"base":"robust/degenerate/single-triangle","transform":{"kind":"ring-shift","by":1}},
+  "input": {
+    "rings": [
+      [[10,0],[0,10],[0,0]]
+    ]
+  }
+}

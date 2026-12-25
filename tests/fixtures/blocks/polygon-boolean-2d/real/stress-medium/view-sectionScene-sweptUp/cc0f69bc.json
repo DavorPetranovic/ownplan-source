@@ -1,0 +1,24 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "real/stress-medium/view-sectionScene-sweptUp/cc0f69bc",
+  "tier": "s",
+  "tags": ["real","synthetic","callsite:src/core/view/sectionScene.ts#sweptUp","op:union"],
+  "source": {"kind":"model","model":"stress-medium","file":"scripts/examples/block-fixtures.ts","generator":"scripts/examples/block-fixtures.ts","seed":1,"site":"src/core/view/sectionScene.ts#sweptUp","op":"union"},
+  "expect": "ok",
+  "requires": ["acceptsOverlappingPieces"],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "subject": [
+      {"outer":[[17663.316062176167,2750],[18900,2750],[18900,2771.06],[18900,2780],[17663.316062176167,2780],[14650,2780],[14650,2760.111330049261],[14650,2750]],"holes":[]}
+    ],
+    "clip": [
+      {"outer":[[17663.316062176167,2750],[18900,2750],[18900,10000000],[17663.316062176167,10000000]],"holes":[]},
+      {"outer":[[18900,2780],[17663.316062176167,2780],[17663.316062176167,10000000],[18900,10000000]],"holes":[]},
+      {"outer":[[17663.316062176167,2780],[14650,2780],[14650,10000000],[17663.316062176167,10000000]],"holes":[]},
+      {"outer":[[14650,2750],[17663.316062176167,2750],[17663.316062176167,10000000],[14650,10000000]],"holes":[]}
+    ]
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "robust/collinear/opening-quad-flush-33deg~scale0.001",
+  "tier": "s",
+  "tags": ["robust","cat:collinear","app-shape","callsite:src/core/wall/mesh.ts#intersectRings","metamorphic:scale"],
+  "source": {"kind":"generator","model":"robust:polygon-boolean-2d","generator":"lab/robust/polygon-boolean-2d.ts","params":{"base":"robust/collinear/opening-quad-flush-33deg","transform":{"kind":"scale","s":0.001}}},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":{"union":1,"intersection":0.18,"difference":0.8200000000000001,"xor":0.8200000000000001}},
+  "tolerance": {},
+  "knownDefect": {},
+  "metamorphic": {"base":"robust/collinear/opening-quad-flush-33deg","transform":{"kind":"scale","s":0.001}},
+  "input": {
+    "subject": [
+      {"outer":[[0,0],[4.193352839727121,2.7231951750751353],[4.0844250327241145,2.8909292886642204],[-0.10892780700300542,0.16773411358908483]],"holes":[]}
+    ],
+    "clip": [
+      {"outer":[[1.006404681534509,0.6535668420180325],[1.7612081926853904,1.1437419735315568],[1.652280385682385,1.3114760871206417],[0.8974768745315035,0.8213009556071174]],"holes":[]}
+    ]
+  }
+}

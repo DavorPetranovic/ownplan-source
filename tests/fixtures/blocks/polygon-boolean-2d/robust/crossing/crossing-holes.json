@@ -1,0 +1,21 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "robust/crossing/crossing-holes",
+  "tier": "s",
+  "tags": ["robust","cat:crossing","invalid-input"],
+  "source": {"kind":"hand","model":"robust:polygon-boolean-2d","generator":"lab/robust/polygon-boolean-2d.ts"},
+  "expect": "may-fail",
+  "requires": [],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "subject": [
+      {"outer":[[0,0],[1000,0],[1000,1000],[0,1000]],"holes":[[[100,300],[600,300],[600,100],[100,100]],[[200,550],[400,550],[400,50],[200,50]]]}
+    ],
+    "clip": [
+      {"outer":[[500,0],[1500,0],[1500,1000],[500,1000]],"holes":[]}
+    ]
+  }
+}

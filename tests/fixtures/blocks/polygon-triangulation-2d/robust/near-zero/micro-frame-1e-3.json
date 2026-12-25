@@ -1,0 +1,19 @@
+{
+  "fixture": 1,
+  "port": "polygon-triangulation-2d@1",
+  "id": "robust/near-zero/micro-frame-1e-3",
+  "tier": "s",
+  "tags": ["robust","cat:near-zero"],
+  "source": {"kind":"hand","model":"robust:polygon-triangulation-2d","generator":"lab/robust/polygon-triangulation-2d.ts"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":8.4e-7},
+  "tolerance": {"lengthMm":1e-12},
+  "knownDefect": {},
+  "input": {
+    "rings": [
+      [[0,0],[0.001,0],[0.001,0.001],[0,0.001]],
+      [[0.0003,0.0007],[0.0007,0.0007],[0.0007,0.0003],[0.0003,0.0003]]
+    ]
+  }
+}

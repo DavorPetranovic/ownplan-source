@@ -1,0 +1,11 @@
+{
+  "_note": "The initial source release compares against the unmodified application immediately before release preparation, built locally on 2026-12-25 with its locked dependencies (1107686 B gzip level 9). The previous 863167 B reference was from November, before the intervening features. The 5% growth limit is unchanged.",
+  "__vite-browser-external": 53,
+  "drei": 7154,
+  "index": 1107686,
+  "manifold": 14364,
+  "r3f": 11839,
+  "react": 75817,
+  "three": 215894,
+  "vendor": 120043
+}

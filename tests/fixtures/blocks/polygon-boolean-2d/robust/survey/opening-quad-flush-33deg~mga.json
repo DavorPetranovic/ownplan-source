@@ -1,0 +1,22 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "robust/survey/opening-quad-flush-33deg~mga",
+  "tier": "s",
+  "tags": ["robust","cat:survey","app-shape","callsite:src/core/wall/mesh.ts#intersectRings","metamorphic:translate"],
+  "source": {"kind":"generator","model":"robust:polygon-boolean-2d","generator":"lab/robust/polygon-boolean-2d.ts","params":{"base":"robust/collinear/opening-quad-flush-33deg","transform":{"kind":"translate","dx":300000000,"dy":6250000000}}},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":{"union":1000000,"intersection":180000,"difference":820000,"xor":820000}},
+  "tolerance": {},
+  "knownDefect": {},
+  "metamorphic": {"base":"robust/collinear/opening-quad-flush-33deg","transform":{"kind":"translate","dx":300000000,"dy":6250000000}},
+  "input": {
+    "subject": [
+      {"outer":[[300000000,6250000000],[300004193.3528397,6250002723.195175],[300004084.42503273,6250002890.929289],[299999891.072193,6250000167.734114]],"holes":[]}
+    ],
+    "clip": [
+      {"outer":[[300001006.40468156,6250000653.566842],[300001761.2081927,6250001143.741974],[300001652.2803857,6250001311.476088],[300000897.47687453,6250000821.300956]],"holes":[]}
+    ]
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "fixture": 1,
+  "port": "polygon-triangulation-2d@1",
+  "id": "real/stress-medium/roofs-solve-solveRectEnvelope/97b2fa86",
+  "tier": "s",
+  "tags": ["real","synthetic","callsite:src/core/roofs/solve.ts#solveRectEnvelope"],
+  "source": {"kind":"model","model":"stress-medium","file":"scripts/examples/block-fixtures.ts","generator":"scripts/examples/block-fixtures.ts","seed":1,"site":"src/core/roofs/solve.ts#solveRectEnvelope"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "rings": [
+      [[-600,-600],[6150,6150],[-600,12900]]
+    ]
+  }
+}

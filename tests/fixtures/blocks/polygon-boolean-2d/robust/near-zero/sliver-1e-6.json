@@ -1,0 +1,21 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "robust/near-zero/sliver-1e-6",
+  "tier": "s",
+  "tags": ["robust","cat:near-zero"],
+  "source": {"kind":"hand","model":"robust:polygon-boolean-2d","generator":"lab/robust/polygon-boolean-2d.ts"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":{"union":1999999.999,"intersection":0.001,"difference":999999.999,"xor":1999999.998}},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "subject": [
+      {"outer":[[0,0],[1000,0],[1000,1000],[0,1000]],"holes":[]}
+    ],
+    "clip": [
+      {"outer":[[999.999999,0],[1999.9999990000001,0],[1999.9999990000001,1000],[999.999999,1000]],"holes":[]}
+    ]
+  }
+}

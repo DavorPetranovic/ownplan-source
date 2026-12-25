@@ -1,0 +1,22 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "robust/survey/xor-rooms~mga",
+  "tier": "s",
+  "tags": ["robust","cat:survey","app-shape","metamorphic:translate"],
+  "source": {"kind":"generator","model":"robust:polygon-boolean-2d","generator":"lab/robust/polygon-boolean-2d.ts","params":{"base":"robust/crossing/xor-rooms","transform":{"kind":"translate","dx":300000000,"dy":6250000000}}},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":{"union":21000000,"intersection":3000000,"difference":9000000,"xor":18000000}},
+  "tolerance": {},
+  "knownDefect": {},
+  "metamorphic": {"base":"robust/crossing/xor-rooms","transform":{"kind":"translate","dx":300000000,"dy":6250000000}},
+  "input": {
+    "subject": [
+      {"outer":[[300000000,6250000000],[300004000,6250000000],[300004000,6250003000],[300000000,6250003000]],"holes":[]}
+    ],
+    "clip": [
+      {"outer":[[300002000,6250001500],[300006000,6250001500],[300006000,6250004500],[300002000,6250004500]],"holes":[]}
+    ]
+  }
+}

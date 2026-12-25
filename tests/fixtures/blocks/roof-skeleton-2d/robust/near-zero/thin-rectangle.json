@@ -1,0 +1,27 @@
+{
+  "fixture": 1,
+  "port": "roof-skeleton-2d@1",
+  "id": "robust/near-zero/thin-rectangle",
+  "tier": "s",
+  "tags": ["robust","cat:near-zero"],
+  "source": {"kind":"hand","model":"robust:roof-skeleton-2d"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":20000,"height":1},
+  "tolerance": {"lengthMm":0.01},
+  "knownDefect": {},
+  "input": {
+    "ring": [
+      [0,0],
+      [10000,0],
+      [10000,2],
+      [0,2]
+    ],
+    "speeds": [
+      1,
+      1,
+      1,
+      1
+    ]
+  }
+}

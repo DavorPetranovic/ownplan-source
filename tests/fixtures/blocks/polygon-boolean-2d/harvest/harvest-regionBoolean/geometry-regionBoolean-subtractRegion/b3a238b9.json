@@ -1,0 +1,21 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "harvest/harvest-regionBoolean/geometry-regionBoolean-subtractRegion/b3a238b9",
+  "tier": "s",
+  "tags": ["harvest","callsite:src/core/geometry/regionBoolean.ts#subtractRegion","op:difference"],
+  "source": {"kind":"harvest","model":"harvest:regionBoolean","file":"tests/regionBoolean.test.ts","site":"src/core/geometry/regionBoolean.ts#subtractRegion","op":"difference"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "subject": [
+      {"outer":[[0,0],[100,0],[100,100],[0,100]],"holes":[]}
+    ],
+    "clip": [
+      {"outer":[[-10,-10],[110,-10],[110,110],[-10,110]],"holes":[]}
+    ]
+  }
+}

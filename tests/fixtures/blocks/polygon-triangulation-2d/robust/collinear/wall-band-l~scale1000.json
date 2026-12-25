@@ -1,0 +1,19 @@
+{
+  "fixture": 1,
+  "port": "polygon-triangulation-2d@1",
+  "id": "robust/collinear/wall-band-l~scale1000",
+  "tier": "s",
+  "tags": ["robust","cat:collinear","app-shape","metamorphic:scale"],
+  "source": {"kind":"generator","model":"robust:polygon-triangulation-2d","generator":"lab/robust/polygon-triangulation-2d.ts","params":{"base":"robust/collinear/wall-band-l","transform":{"kind":"scale","s":1000}}},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":1760000000000},
+  "tolerance": {},
+  "knownDefect": {},
+  "metamorphic": {"base":"robust/collinear/wall-band-l","transform":{"kind":"scale","s":1000}},
+  "input": {
+    "rings": [
+      [[0,0],[2500000,0],[5000000,0],[5000000,200000],[200000,200000],[200000,2000000],[200000,4000000],[0,4000000],[0,2000000]]
+    ]
+  }
+}

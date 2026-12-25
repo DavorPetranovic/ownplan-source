@@ -1,0 +1,21 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "robust/coincident/holes-touch-vertex-rot33",
+  "tier": "s",
+  "tags": ["robust","cat:coincident"],
+  "source": {"kind":"hand","model":"robust:polygon-boolean-2d","generator":"lab/robust/polygon-boolean-2d.ts"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":{"union":910000,"intersection":210000,"difference":610000,"xor":700000}},
+  "tolerance": {},
+  "knownDefect": {"polygon-clipping@0.15.7":"BUILD-LOG W5 S1: zero-width spur in an output ring (a fold-back within tolerance, 200 to 900 mm long and below 1e-12 mm wide)"},
+  "input": {
+    "subject": [
+      {"outer":[[0,0],[838.6705679454241,544.639035015027],[294.031532930397,1383.3096029604512],[-544.639035015027,838.6705679454241]],"holes":[[[-104.58540391842871,528.2630909757174],[147.0157664651985,691.6548014802256],[310.40747696970664,440.05363109659834],[58.8063065860794,276.6619205920902]],[[-16.375944039309616,943.2559718638528],[235.2252263443176,1106.6476823683608],[398.61693684882573,855.0465119847337],[147.0157664651985,691.6548014802256]]]}
+    ],
+    "clip": [
+      {"outer":[[335.4682271781696,217.85561400601082],[587.0693975617968,381.247324510519],[42.43036254676974,1219.917892455943],[-209.17080783685742,1056.5261819514349]],"holes":[]}
+    ]
+  }
+}

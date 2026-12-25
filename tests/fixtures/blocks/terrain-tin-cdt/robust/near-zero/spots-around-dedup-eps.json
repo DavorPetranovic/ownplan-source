@@ -1,0 +1,34 @@
+{
+  "fixture": 1,
+  "port": "terrain-tin-cdt@1",
+  "id": "robust/near-zero/spots-around-dedup-eps",
+  "tier": "s",
+  "tags": ["robust","cat:near-zero","exterior:drop","near-coincident"],
+  "source": {"kind":"hand","model":"robust:terrain-tin-cdt","generator":"lab/robust/terrain-tin-cdt.ts"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":100000000},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "points": [
+      [0,0],
+      [10000,0],
+      [10000,10000],
+      [0,10000],
+      [5000,5000],
+      [5000.00015,5000.00011],
+      [5000.00026,5000],
+      [5000.00037,5000.00011],
+      [5000.00059,5000]
+    ],
+    "edges": [
+      [0,1],
+      [1,2],
+      [2,3],
+      [3,0]
+    ],
+    "delaunay": true,
+    "exterior": "drop"
+  }
+}

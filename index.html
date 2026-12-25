@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <!-- Not waited for: the page shows in its own font until this one is here. -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+      media="print"
+      onload="this.media='all'"
+    />
+    <title>Ownplan</title>
+    <style>
+      /* The loading display, from the first moment of the page on: here before the app is, and used by it
+         (src/ui/Loading.tsx). What moves is moved by transform and opacity alone, so that it keeps moving
+         while the page is held by work. */
+      body { margin: 0; }
+      .loading {
+        box-sizing: border-box; width: 420px; max-width: calc(100vw - 32px); padding: 18px 20px 20px;
+        background: var(--panel, #fff); color: var(--text, #1b1f27); border: 1px solid var(--border, #e4e7ec); border-radius: 12px;
+        box-shadow: 0 2px 6px -1px rgba(16, 24, 40, 0.08), 0 8px 24px -6px rgba(16, 24, 40, 0.12);
+        font: 600 17px/24px Inter, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+      }
+      .loading-line { display: flex; justify-content: space-between; gap: 16px; margin-bottom: 12px; white-space: nowrap; }
+      .loading-count { color: var(--muted, #6a7181); font-weight: 400; font-variant-numeric: tabular-nums; }
+      .loading-bar { position: relative; height: 10px; border-radius: 5px; overflow: hidden; background: #d9e4f9; }
+      .loading-fill, .loading-run { position: absolute; inset: 0; will-change: transform; }
+      .loading-fill { background: var(--accent, #2563eb); transform-origin: 0 0; transform: scaleX(0); transition: transform 0.4s ease-out; }
+      .loading-run {
+        width: 40%; background: linear-gradient(90deg, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0.75) 45%, rgba(37, 99, 235, 0.6) 75%, rgba(37, 99, 235, 0));
+        animation: loading-run 1.6s linear infinite;
+      }
+      .loading.done { animation: loading-gone 0.2s 0.45s ease-in both; }
+      @keyframes loading-gone { from { opacity: 1; } to { opacity: 0; } }
+      @keyframes loading-run { from { transform: translateX(-100%); } to { transform: translateX(250%); } }
+      @keyframes loading-breathe { from { opacity: 0.15; } to { opacity: 0.85; } }
+      @media (prefers-reduced-motion: reduce) {
+        .loading-fill { transition: none; }
+        .loading-run { width: 100%; background: rgba(255, 255, 255, 0.6); will-change: opacity; animation: loading-breathe 2.4s ease-in-out infinite alternate; }
+      }
+      .boot { position: fixed; inset: 0; background: #f6f7f9; }
+      .boot > .loading { position: absolute; left: 50%; top: 50%; translate: -50% -50%; }
+      .boot.failed .loading-bar { display: none; }
+      .boot:not(.failed) button { display: none; }
+      .boot.failed .loading-line { margin: 0; align-items: center; }
+    </style>
+    <script>
+      // The app itself does not come: say so where it was awaited.
+      addEventListener('error', function (e) {
+        var boot = document.querySelector('.boot');
+        if (!boot || (e.target !== window && e.target.tagName !== 'SCRIPT')) return;
+        boot.className = 'boot failed';
+        boot.querySelector('.loading-line span').textContent = 'Ownplan cannot be loaded now.';
+      }, true);
+    </script>
+  </head>
+  <body>
+    <div id="root">
+      <div class="boot">
+        <noscript><style>.boot { display: none; }</style>Ownplan needs JavaScript.</noscript>
+        <div class="loading">
+          <div class="loading-line" role="status"><span>Loading</span><button type="button" onclick="location.reload()">Try again</button></div>
+          <div class="loading-bar"><div class="loading-fill"></div><div class="loading-run"></div></div>
+        </div>
+      </div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

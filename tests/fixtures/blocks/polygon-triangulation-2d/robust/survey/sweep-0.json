@@ -1,0 +1,19 @@
+{
+  "fixture": 1,
+  "port": "polygon-triangulation-2d@1",
+  "id": "robust/survey/sweep-0",
+  "tier": "s",
+  "tags": ["robust","cat:survey"],
+  "source": {"kind":"hand","model":"robust:polygon-triangulation-2d","generator":"lab/robust/polygon-triangulation-2d.ts"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":5500000},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "rings": [
+      [[0,0],[3000,0],[3000,2000],[0,2000]],
+      [[1000,1000],[2000,1000],[2000,500],[1000,500]]
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "robust/coincident/l-slab-minus-edge-rect",
+  "tier": "s",
+  "tags": ["robust","cat:coincident","app-shape"],
+  "source": {"kind":"hand","model":"robust:polygon-boolean-2d","generator":"lab/robust/polygon-boolean-2d.ts"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":{"union":9000000,"intersection":0,"difference":5000000,"xor":9000000},"pieces":{"union":1,"intersection":0,"difference":1}},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "subject": [
+      {"outer":[[0,0],[3000,0],[3000,1000],[1000,1000],[1000,3000],[0,3000]],"holes":[]}
+    ],
+    "clip": [
+      {"outer":[[1000,1000],[3000,1000],[3000,3000],[1000,3000]],"holes":[]}
+    ]
+  }
+}

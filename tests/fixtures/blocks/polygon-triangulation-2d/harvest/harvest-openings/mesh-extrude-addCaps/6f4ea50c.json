@@ -1,0 +1,18 @@
+{
+  "fixture": 1,
+  "port": "polygon-triangulation-2d@1",
+  "id": "harvest/harvest-openings/mesh-extrude-addCaps/6f4ea50c",
+  "tier": "s",
+  "tags": ["harvest","callsite:src/core/mesh/extrude.ts#addCaps"],
+  "source": {"kind":"harvest","model":"harvest:openings","file":"tests/openings.test.ts","site":"src/core/mesh/extrude.ts#addCaps"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "rings": [
+      [[5800,-115],[10115,-115],[10115,6000],[9885,6000],[9885,115],[5800,115]]
+    ]
+  }
+}

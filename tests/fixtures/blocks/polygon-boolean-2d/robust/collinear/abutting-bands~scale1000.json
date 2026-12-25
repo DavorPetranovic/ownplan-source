@@ -1,0 +1,22 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "robust/collinear/abutting-bands~scale1000",
+  "tier": "s",
+  "tags": ["robust","cat:collinear","metamorphic:scale"],
+  "source": {"kind":"generator","model":"robust:polygon-boolean-2d","generator":"lab/robust/polygon-boolean-2d.ts","params":{"base":"robust/collinear/abutting-bands","transform":{"kind":"scale","s":1000}}},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":{"union":2000000000000,"intersection":0,"difference":1000000000000,"xor":2000000000000},"pieces":{"union":1,"intersection":0}},
+  "tolerance": {},
+  "knownDefect": {},
+  "metamorphic": {"base":"robust/collinear/abutting-bands","transform":{"kind":"scale","s":1000}},
+  "input": {
+    "subject": [
+      {"outer":[[0,0],[5000000,0],[5000000,200000],[0,200000]],"holes":[]}
+    ],
+    "clip": [
+      {"outer":[[0,200000],[5000000,200000],[5000000,400000],[0,400000]],"holes":[]}
+    ]
+  }
+}

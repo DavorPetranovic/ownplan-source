@@ -1,0 +1,20 @@
+{
+  "fixture": 1,
+  "port": "polygon-triangulation-2d@1",
+  "id": "robust/coincident/walls2d-2-doors-246deg",
+  "tier": "s",
+  "tags": ["robust","cat:coincident","app-shape","callsite:src/render/scene2d/Walls2D.tsx#buildFill"],
+  "source": {"kind":"hand","model":"robust:polygon-triangulation-2d","generator":"lab/robust/polygon-triangulation-2d.ts","params":{"wallMm":[5000,200],"doors":2,"doorMm":900,"insetMm":1,"rotationDeg":246,"path":"resolveWallBands + openingQuad(m, o, 1)"}},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":644392},
+  "tolerance": {},
+  "knownDefect": {"earcut@3.0.1":"M2 F2 (lab/build-log/M2-polygon-triangulation-2d.md): wrong area on the Walls2D poche of a wall at 246 deg, any door count; earcut 3.2.4 too"},
+  "input": {
+    "rings": [
+      [[1091.3545457642601,1959.32633569242],[-942.3286696147404,-2608.4009525205847],[-1125.0377611432607,-2527.0536239054245],[908.6454542357399,2040.67366430758]],
+      [[845.9922778180617,1410.6922522922926],[480.7427723359931,590.328431329237],[299.86077172275816,670.8622866582455],[665.1102772048266,1491.226107621301]],
+      [[256.2241453581515,86.05133871052116],[-109.02536012391704,-734.3124822525347],[-289.90736073715203,-653.7786269235262],[75.34214474491648,166.5851940395296]]
+    ]
+  }
+}

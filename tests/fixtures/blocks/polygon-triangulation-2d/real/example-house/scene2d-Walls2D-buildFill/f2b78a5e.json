@@ -1,0 +1,23 @@
+{
+  "fixture": 1,
+  "port": "polygon-triangulation-2d@1",
+  "id": "real/example-house/scene2d-Walls2D-buildFill/f2b78a5e",
+  "tier": "s",
+  "tags": ["real","synthetic","callsite:src/render/scene2d/Walls2D.tsx#buildFill","mirrored"],
+  "source": {"kind":"model","model":"example-house","file":"scripts/examples/block-fixtures.ts","generator":"scripts/examples/block-fixtures.ts","seed":1,"site":"src/render/scene2d/Walls2D.tsx#buildFill"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "rings": [
+      [[4135,9135],[15865,9135],[15865,18865],[4135,18865],[4135,9135],[3865,8865],[3865,19135],[16135,19135],[16135,8865],[3865,8865]],
+      [[5001,9134],[6499,9134],[6499,8866],[5001,8866]],
+      [[10001,9134],[11499,9134],[11499,8866],[10001,8866]],
+      [[13999,18866],[12001,18866],[12001,19134],[13999,19134]],
+      [[7999,18866],[6801,18866],[6801,19134],[7999,19134]],
+      [[15866,13501],[15866,14399],[16134,14399],[16134,13501]]
+    ]
+  }
+}

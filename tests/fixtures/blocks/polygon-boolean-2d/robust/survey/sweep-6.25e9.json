@@ -1,0 +1,22 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "robust/survey/sweep-6.25e9",
+  "tier": "s",
+  "tags": ["robust","cat:survey","probe:maxAbsCoordMm","probe:quantumMm","offset:6.25e9","metamorphic:translate","sweep"],
+  "source": {"kind":"generator","model":"robust:polygon-boolean-2d","generator":"lab/robust/polygon-boolean-2d.ts","params":{"base":"robust/survey/sweep-0","transform":{"kind":"translate","dx":6250000000,"dy":6250000000}}},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":{"union":1710000,"intersection":250000,"difference":710000,"xor":1460000}},
+  "tolerance": {},
+  "knownDefect": {},
+  "metamorphic": {"base":"robust/survey/sweep-0","transform":{"kind":"translate","dx":6250000000,"dy":6250000000}},
+  "input": {
+    "subject": [
+      {"outer":[[6250000000,6250000000],[6250001000,6250000000],[6250001000,6250001000],[6250000000,6250001000]],"holes":[[[6250000200,6250000400],[6250000400,6250000400],[6250000400,6250000200],[6250000200,6250000200]]]}
+    ],
+    "clip": [
+      {"outer":[[6250000500,6250000500],[6250001500,6250000500],[6250001500,6250001500],[6250000500,6250001500]],"holes":[]}
+    ]
+  }
+}

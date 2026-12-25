@@ -1,0 +1,19 @@
+{
+  "fixture": 1,
+  "port": "polygon-triangulation-2d@1",
+  "id": "real/example-house/scene2d-Walls2D-buildFill/a6697d22",
+  "tier": "s",
+  "tags": ["real","synthetic","callsite:src/render/scene2d/Walls2D.tsx#buildFill","mirrored"],
+  "source": {"kind":"model","model":"example-house","file":"scripts/examples/block-fixtures.ts","generator":"scripts/examples/block-fixtures.ts","seed":1,"site":"src/render/scene2d/Walls2D.tsx#buildFill"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "rings": [
+      [[9945,14000],[9945,18865],[10055,18865],[10055,14000]],
+      [[9946,15501],[9946,16319],[10054,16319],[10054,15501]]
+    ]
+  }
+}

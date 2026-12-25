@@ -1,0 +1,38 @@
+{
+  "fixture": 1,
+  "port": "terrain-tin-cdt@1",
+  "id": "robust/crossing/three-contours-one-point",
+  "tier": "s",
+  "tags": ["robust","cat:crossing","exterior:drop","invalid-input","probe:resolvesCrossings"],
+  "source": {"kind":"hand","model":"robust:terrain-tin-cdt","generator":"lab/robust/terrain-tin-cdt.ts"},
+  "expect": "may-fail",
+  "requires": [],
+  "truths": {"area":100000000},
+  "tolerance": {},
+  "knownDefect": {"cdt2d@1.0.0":"BUILD-LOG M3 F2: ok answer to crossing constraints with no triangles (the terrain vanishes)"},
+  "input": {
+    "points": [
+      [0,0],
+      [10000,0],
+      [10000,10000],
+      [0,10000],
+      [8000,5000],
+      [2000,5000],
+      [6500,7598.0762113533165],
+      [3500,2401.923788646684],
+      [3500.000000000001,7598.0762113533165],
+      [6499.999999999999,2401.923788646684]
+    ],
+    "edges": [
+      [0,1],
+      [1,2],
+      [2,3],
+      [3,0],
+      [4,5],
+      [6,7],
+      [8,9]
+    ],
+    "delaunay": true,
+    "exterior": "drop"
+  }
+}

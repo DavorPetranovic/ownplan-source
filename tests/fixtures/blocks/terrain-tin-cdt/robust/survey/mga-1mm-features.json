@@ -1,0 +1,39 @@
+{
+  "fixture": 1,
+  "port": "terrain-tin-cdt@1",
+  "id": "robust/survey/mga-1mm-features",
+  "tier": "s",
+  "tags": ["robust","cat:survey","exterior:drop"],
+  "source": {"kind":"hand","model":"robust:terrain-tin-cdt","generator":"lab/robust/terrain-tin-cdt.ts"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":1500000000},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "points": [
+      [300000000,6250000000],
+      [300050000,6250000000],
+      [300050000,6250030000],
+      [300000000,6250030000],
+      [300000000,6250015000],
+      [300025000,6250015001],
+      [300050000,6250015000],
+      [300010000,6250010000],
+      [300010001,6250010000],
+      [300010000,6250010001]
+    ],
+    "edges": [
+      [0,1],
+      [1,6],
+      [6,2],
+      [2,3],
+      [3,4],
+      [4,0],
+      [4,5],
+      [5,6]
+    ],
+    "delaunay": true,
+    "exterior": "drop"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "fixture": 1,
+  "port": "polygon-triangulation-2d@1",
+  "id": "robust/coincident/holes-touching-vertex",
+  "tier": "s",
+  "tags": ["robust","cat:coincident"],
+  "source": {"kind":"hand","model":"robust:polygon-triangulation-2d","generator":"lab/robust/polygon-triangulation-2d.ts"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":82},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "rings": [
+      [[0,0],[10,0],[10,10],[0,10]],
+      [[2,5],[5,5],[5,2],[2,2]],
+      [[5,8],[8,8],[8,5],[5,5]]
+    ]
+  }
+}

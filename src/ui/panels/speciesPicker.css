@@ -1,0 +1,23 @@
+/* The species list: the search field stays on top, the rows scroll under it. */
+.species-menu { display: flex; flex-direction: column; gap: 4px; overflow: hidden; }
+.species-menu > input { flex: none; width: 100%; box-sizing: border-box; }
+.species-list { overflow-y: auto; min-height: 0; }
+.species-list .sp-row.marked { background: var(--panel-2); }
+.species-names { display: flex; flex-direction: column; min-width: 0; text-align: left; }
+.species-names > span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.species-botanical { font-size: 11px; font-style: italic; color: var(--muted); }
+.species-none { margin: 4px 6px; }
+/* The species mix of a planting area: the species, then its share and heights. */
+.mix-table { display: grid; grid-template-columns: 42px 1fr 1fr 16px; gap: 3px 4px; align-items: center; font-size: 11px; color: var(--muted); }
+.mix-table .mix-wide { grid-column: 2 / 4; }
+.mix-table .mix-species { grid-column: 1 / 4; min-width: 0; }
+.mix-table .mix-species .settings-field { margin: 0; }
+.mix-table input { height: 22px; box-sizing: border-box; width: 100%; min-width: 0; border: 1px solid transparent; border-radius: 4px; padding: 0 5px; font-size: 12px; text-align: right; color: var(--text); background: var(--panel-2); }
+.mix-table input:focus { outline: none; border-color: var(--accent); }
+.mix-btn { border: 0; background: none; padding: 0; cursor: pointer; color: var(--muted); line-height: 1; text-align: center; }
+.mix-btn:hover { color: var(--text); }
+/* Two numbers and one unit in a row: from, to. */
+.prop-card .settings-field .prop-num.prop-range { align-items: center; gap: 4px; }
+.prop-card .settings-field .prop-num.prop-range input { min-width: 0; padding: 0 5px; appearance: textfield; }
+.prop-range input::-webkit-inner-spin-button { display: none; }
+.prop-range .prop-num-u { position: static; transform: none; }

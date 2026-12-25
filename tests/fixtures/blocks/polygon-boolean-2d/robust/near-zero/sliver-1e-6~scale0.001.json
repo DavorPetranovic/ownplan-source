@@ -1,0 +1,22 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "robust/near-zero/sliver-1e-6~scale0.001",
+  "tier": "s",
+  "tags": ["robust","cat:near-zero","metamorphic:scale"],
+  "source": {"kind":"generator","model":"robust:polygon-boolean-2d","generator":"lab/robust/polygon-boolean-2d.ts","params":{"base":"robust/near-zero/sliver-1e-6","transform":{"kind":"scale","s":0.001}}},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":{"union":1.9999999990000001,"intersection":1e-9,"difference":0.999999999,"xor":1.999999998}},
+  "tolerance": {},
+  "knownDefect": {},
+  "metamorphic": {"base":"robust/near-zero/sliver-1e-6","transform":{"kind":"scale","s":0.001}},
+  "input": {
+    "subject": [
+      {"outer":[[0,0],[1,0],[1,1],[0,1]],"holes":[]}
+    ],
+    "clip": [
+      {"outer":[[0.999999999,0],[1.9999999990000001,0],[1.9999999990000001,1],[0.999999999,1]],"holes":[]}
+    ]
+  }
+}

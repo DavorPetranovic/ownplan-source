@@ -1,0 +1,43 @@
+/* Reviewer corrections and sign-offs (G37): the Corrections window, the new
+   correction form, and the issue register's sign-off card. Compact rows on
+   the app's tokens. */
+
+.cr-window { display: flex; flex-direction: column; gap: 6px; height: 100%; min-height: 0; font-size: var(--ui-font-sm); color: var(--text); }
+.cr-row { display: flex; align-items: center; gap: 4px; }
+.cr-row .grow { flex: 1; }
+.cr-row select, .cr-row input, .cr-form select, .cr-form input, .cr-form textarea, .cr-reply textarea {
+  min-width: 0; border: 1px solid var(--border); border-radius: 4px; background: var(--panel);
+  font: inherit; font-size: 12px; color: var(--text); padding: 2px 6px;
+}
+.cr-row select, .cr-row input, .cr-form select, .cr-form input { height: 24px; }
+.cr-row input[type='search'] { flex: 1; }
+.cr-tool { height: 24px; padding: 0 8px; border: 1px solid var(--border); border-radius: 4px; background: var(--panel); color: var(--text); cursor: pointer; font: inherit; font-size: 12px; }
+.cr-tool.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+.cr-list { flex: 1; min-height: 0; overflow: auto; display: flex; flex-direction: column; gap: 4px; }
+.cr-item { border: 1px solid var(--border); border-radius: 6px; padding: 4px 6px; cursor: pointer; }
+.cr-item.sel { border-color: var(--accent); background: var(--accent-soft); cursor: default; }
+.cr-head { display: flex; align-items: center; gap: 6px; }
+.cr-dot { width: 8px; height: 8px; border-radius: 50%; background: #dc2626; flex: none; }
+.cr-dot.resolved { background: #94a3b8; }
+.cr-text { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.cr-item.sel .cr-text { white-space: pre-wrap; }
+.cr-tag { font-size: 10.5px; color: var(--muted); border: 1px solid var(--border); border-radius: 3px; padding: 0 4px; white-space: nowrap; }
+.cr-meta { color: var(--muted); font-size: 11px; display: flex; gap: 6px; margin-top: 2px; }
+.cr-meta .grow { flex: 1; }
+.cr-link { border: 0; background: transparent; color: var(--accent); cursor: pointer; padding: 0; font: inherit; font-size: 11px; }
+.cr-trail { margin: 6px 0 0 14px; display: flex; flex-direction: column; gap: 4px; }
+.cr-reply-item { border-left: 2px solid var(--border); padding-left: 6px; }
+.cr-reply-item.agent { border-left-color: var(--accent); }
+.cr-reply-item.resolve { border-left-color: #15803d; }
+.cr-reply-item .cr-meta { margin: 0; }
+.cr-reply { display: flex; flex-direction: column; gap: 4px; margin: 6px 0 0 14px; }
+.cr-reply textarea, .cr-form textarea { resize: vertical; min-height: 44px; }
+.cr-empty { color: var(--muted); padding: 4px; }
+.cr-form { display: flex; flex-direction: column; gap: 6px; font-size: var(--ui-font-sm); }
+.cr-form .cr-row > span { color: var(--muted); width: 64px; flex: none; }
+
+.so-row { display: flex; align-items: center; gap: 6px; min-height: 22px; }
+.so-status { font-size: 10.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.4px; color: #15803d; }
+.so-status.reviewed { color: var(--accent); }
+.so-hash { font-family: ui-monospace, Consolas, monospace; font-size: 11px; color: var(--muted); }
+.so-err { color: var(--danger); }

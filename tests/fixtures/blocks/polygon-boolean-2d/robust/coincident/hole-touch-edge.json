@@ -1,0 +1,21 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "robust/coincident/hole-touch-edge",
+  "tier": "s",
+  "tags": ["robust","cat:coincident","probe:holesTouchingOuter","app-shape"],
+  "source": {"kind":"hand","model":"robust:polygon-boolean-2d","generator":"lab/robust/polygon-boolean-2d.ts"},
+  "expect": "ok",
+  "requires": ["holesTouchingOuter"],
+  "truths": {"area":{"union":1180000,"intersection":30000,"difference":880000,"xor":1150000}},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "subject": [
+      {"outer":[[0,0],[5000,0],[5000,200],[0,200]],"holes":[[[1200,100],[2100,100],[2100,0],[1200,0]]]}
+    ],
+    "clip": [
+      {"outer":[[1500,-500],[1800,-500],[1800,500],[1500,500]],"holes":[]}
+    ]
+  }
+}

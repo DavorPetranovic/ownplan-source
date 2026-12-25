@@ -1,0 +1,19 @@
+{
+  "fixture": 1,
+  "port": "hidden-line-projection@1",
+  "id": "harvest/harvest-tilt/tests-tilt.test/3ef5db25",
+  "tier": "s",
+  "tags": ["harvest","callsite:tests/tilt.test.ts:357"],
+  "source": {"kind":"harvest","model":"harvest:tilt","file":"tests/tilt.test.ts","site":"tests/tilt.test.ts:357"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "mode": "plan",
+    "meshes": [
+      {"positions":{"$f32":"AAAAAAAAAAAAAAAAAAB6RAAAAAAAAAAAAAB6RAriiSkAAHpEAAAAAAriiSkAAHpEAAAAAAAA+sMK4gkpAAB6RAAA+sMK4gkpAAB6RAAA+sMAAHpEAAAAAAAA+sMAAHpEAAAAAAAAAAAAAAAAAAB6RAAAAAAAAAAAAAB6RAriiSkAAHpEAAAAAAriiSkAAHpEAAAAAAAA+sMK4gkpAAB6RAAA+sMK4gkpAAB6RAAA+sMAAHpEAAAAAAAA+sMAAHpE"},"indices":{"$u32":"AgAAAAAAAAADAAAABgAAAAcAAAAEAAAAAAAAAAIAAAABAAAABAAAAAUAAAAGAAAACAAAAAkAAAANAAAACAAAAA0AAAAMAAAACQAAAAoAAAAOAAAACQAAAA4AAAANAAAACgAAAAsAAAAPAAAACgAAAA8AAAAOAAAACwAAAAgAAAAMAAAACwAAAAwAAAAPAAAA"}}
+    ]
+  }
+}

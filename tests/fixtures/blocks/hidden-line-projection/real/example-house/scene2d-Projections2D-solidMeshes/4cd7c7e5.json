@@ -1,0 +1,19 @@
+{
+  "fixture": 1,
+  "port": "hidden-line-projection@1",
+  "id": "real/example-house/scene2d-Projections2D-solidMeshes/4cd7c7e5",
+  "tier": "s",
+  "tags": ["real","synthetic","callsite:src/render/scene2d/Projections2D.tsx#solidMeshes","mirrored"],
+  "source": {"kind":"model","model":"example-house","file":"scripts/examples/block-fixtures.ts","generator":"scripts/examples/block-fixtures.ts","seed":1,"site":"src/render/scene2d/Projections2D.tsx#solidMeshes"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "mode": "plan",
+    "meshes": [
+      {"positions":{"$f32":"AIC7RQCQYkYAKFJGAMBaRgCQYkYAKFJGAMBaRpz3ikaS6GRGAIC7RZz3ikaS6GRGAIC7RSNZYkZNvlJGAMBaRiNZYkZNvlJGAMBaRi3cikbefmVGAIC7RS3cikbefmVGAIC7RQCQYkYAKFJGAMBaRgCQYkYAKFJGAMBaRpz3ikaS6GRGAIC7RZz3ikaS6GRGAIC7RSNZYkZNvlJGAMBaRiNZYkZNvlJGAMBaRi3cikbefmVGAIC7RS3cikbefmVG"},"indices":{"$u32":"AgAAAAAAAAADAAAABgAAAAcAAAAEAAAAAAAAAAIAAAABAAAABAAAAAUAAAAGAAAACAAAAAkAAAANAAAACAAAAA0AAAAMAAAACQAAAAoAAAAOAAAACQAAAA4AAAANAAAACgAAAAsAAAAPAAAACgAAAA8AAAAOAAAACwAAAAgAAAAMAAAACwAAAAwAAAAPAAAA"}}
+    ]
+  }
+}

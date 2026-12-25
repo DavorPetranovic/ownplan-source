@@ -1,0 +1,21 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "robust/coincident/edge-gap-1e-9",
+  "tier": "s",
+  "tags": ["robust","cat:coincident"],
+  "source": {"kind":"hand","model":"robust:polygon-boolean-2d","generator":"lab/robust/polygon-boolean-2d.ts"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":{"union":2000000,"intersection":0,"difference":1000000,"xor":2000000}},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "subject": [
+      {"outer":[[0,0],[1000,0],[1000,1000],[0,1000]],"holes":[]}
+    ],
+    "clip": [
+      {"outer":[[1000.000000001,0],[2000.000000001,0],[2000.000000001,1000],[1000.000000001,1000]],"holes":[]}
+    ]
+  }
+}

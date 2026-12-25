@@ -1,0 +1,39 @@
+{
+  "fixture": 1,
+  "port": "terrain-tin-cdt@1",
+  "id": "robust/coincident/hole-inside~scale0.001",
+  "tier": "s",
+  "tags": ["robust","cat:coincident","exterior:drop","probe:dropsHoleInteriors=true","metamorphic:scale"],
+  "source": {"kind":"generator","model":"robust:terrain-tin-cdt","generator":"lab/robust/terrain-tin-cdt.ts","params":{"base":"robust/coincident/hole-inside","transform":{"kind":"scale","s":0.001}}},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":96,"holes":[[4,5,6,7]]},
+  "tolerance": {},
+  "knownDefect": {},
+  "metamorphic": {"base":"robust/coincident/hole-inside","transform":{"kind":"scale","s":0.001}},
+  "input": {
+    "points": [
+      [0,0],
+      [10,0],
+      [10,10],
+      [0,10],
+      [4,4],
+      [6,4],
+      [6,6],
+      [4,6],
+      [2.5,2.5]
+    ],
+    "edges": [
+      [0,1],
+      [1,2],
+      [2,3],
+      [3,0],
+      [4,5],
+      [5,6],
+      [6,7],
+      [7,4]
+    ],
+    "delaunay": true,
+    "exterior": "drop"
+  }
+}

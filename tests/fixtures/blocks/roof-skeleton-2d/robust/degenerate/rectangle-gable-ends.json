@@ -1,0 +1,27 @@
+{
+  "fixture": 1,
+  "port": "roof-skeleton-2d@1",
+  "id": "robust/degenerate/rectangle-gable-ends",
+  "tier": "s",
+  "tags": ["robust","cat:degenerate","probe:staticEdges"],
+  "source": {"kind":"hand","model":"robust:roof-skeleton-2d"},
+  "expect": "ok",
+  "requires": ["staticEdges"],
+  "truths": {"area":84000000,"height":3500},
+  "tolerance": {"lengthMm":0.01},
+  "knownDefect": {},
+  "input": {
+    "ring": [
+      [0,0],
+      [12000,0],
+      [12000,7000],
+      [0,7000]
+    ],
+    "speeds": [
+      1,
+      0,
+      1,
+      0
+    ]
+  }
+}

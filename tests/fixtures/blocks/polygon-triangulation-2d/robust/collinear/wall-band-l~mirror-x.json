@@ -1,0 +1,19 @@
+{
+  "fixture": 1,
+  "port": "polygon-triangulation-2d@1",
+  "id": "robust/collinear/wall-band-l~mirror-x",
+  "tier": "s",
+  "tags": ["robust","cat:collinear","app-shape","metamorphic:mirror-x"],
+  "source": {"kind":"generator","model":"robust:polygon-triangulation-2d","generator":"lab/robust/polygon-triangulation-2d.ts","params":{"base":"robust/collinear/wall-band-l","transform":{"kind":"mirror-x"}}},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":1760000},
+  "tolerance": {},
+  "knownDefect": {},
+  "metamorphic": {"base":"robust/collinear/wall-band-l","transform":{"kind":"mirror-x"}},
+  "input": {
+    "rings": [
+      [[0,0],[-2500,0],[-5000,0],[-5000,200],[-200,200],[-200,2000],[-200,4000],[0,4000],[0,2000]]
+    ]
+  }
+}

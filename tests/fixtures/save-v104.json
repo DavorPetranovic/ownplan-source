@@ -1,0 +1,1925 @@
+{
+  "format": "cad-d-project",
+  "version": 104,
+  "activeSpaceId": "space_model",
+  "spaceOrder": [
+    "space_model",
+    "space_template"
+  ],
+  "spaces": {
+    "space_model": {
+      "id": "space_model",
+      "name": "Model",
+      "kind": "2d3d"
+    },
+    "space_template": {
+      "id": "space_template",
+      "name": "A3 template",
+      "kind": "2d",
+      "master": {
+        "size": "A3"
+      }
+    }
+  },
+  "models": {
+    "space_model": {
+      "version": 104,
+      "edges": {
+        "edge_f1": {
+          "id": "edge_f1",
+          "start": [
+            0,
+            0
+          ],
+          "end": [
+            10000,
+            0
+          ],
+          "profileId": "profile_f1"
+        },
+        "edge_f2": {
+          "id": "edge_f2",
+          "start": [
+            10000,
+            0
+          ],
+          "end": [
+            10000,
+            8000
+          ],
+          "profileId": "profile_f1"
+        },
+        "edge_f3": {
+          "id": "edge_f3",
+          "start": [
+            10000,
+            8000
+          ],
+          "end": [
+            0,
+            8000
+          ],
+          "profileId": "profile_f1"
+        },
+        "edge_f4": {
+          "id": "edge_f4",
+          "start": [
+            0,
+            8000
+          ],
+          "end": [
+            0,
+            0
+          ],
+          "profileId": "profile_f1"
+        },
+        "edge_f5": {
+          "id": "edge_f5",
+          "start": [
+            0,
+            0
+          ],
+          "end": [
+            10000,
+            0
+          ],
+          "profileId": "profile_f2"
+        },
+        "edge_f6": {
+          "id": "edge_f6",
+          "start": [
+            10000,
+            0
+          ],
+          "end": [
+            10000,
+            8000
+          ],
+          "profileId": "profile_f2"
+        },
+        "edge_f7": {
+          "id": "edge_f7",
+          "start": [
+            10000,
+            8000
+          ],
+          "end": [
+            0,
+            8000
+          ],
+          "profileId": "profile_f2"
+        },
+        "edge_f8": {
+          "id": "edge_f8",
+          "start": [
+            0,
+            8000
+          ],
+          "end": [
+            0,
+            0
+          ],
+          "profileId": "profile_f2"
+        },
+        "edge_f9": {
+          "id": "edge_f9",
+          "start": [
+            8000,
+            6000
+          ],
+          "end": [
+            8800,
+            6000
+          ],
+          "profileId": "profile_f3"
+        },
+        "edge_f10": {
+          "id": "edge_f10",
+          "start": [
+            8800,
+            6000
+          ],
+          "end": [
+            8800,
+            6800
+          ],
+          "profileId": "profile_f3"
+        },
+        "edge_f11": {
+          "id": "edge_f11",
+          "start": [
+            8800,
+            6800
+          ],
+          "end": [
+            8000,
+            6800
+          ],
+          "profileId": "profile_f3"
+        },
+        "edge_f12": {
+          "id": "edge_f12",
+          "start": [
+            8000,
+            6800
+          ],
+          "end": [
+            8000,
+            6000
+          ],
+          "profileId": "profile_f3"
+        }
+      },
+      "profiles": {
+        "profile_f1": {
+          "id": "profile_f1",
+          "name": "Ground slab",
+          "type": "closedProfile",
+          "edgeIds": [
+            "edge_f1",
+            "edge_f2",
+            "edge_f3",
+            "edge_f4"
+          ]
+        },
+        "profile_f2": {
+          "id": "profile_f2",
+          "name": "First floor slab",
+          "type": "closedProfile",
+          "edgeIds": [
+            "edge_f5",
+            "edge_f6",
+            "edge_f7",
+            "edge_f8"
+          ]
+        },
+        "profile_f3": {
+          "id": "profile_f3",
+          "name": "Riser duct",
+          "type": "closedProfile",
+          "edgeIds": [
+            "edge_f9",
+            "edge_f10",
+            "edge_f11",
+            "edge_f12"
+          ]
+        }
+      },
+      "parameters": {
+        "param_f1": {
+          "id": "param_f1",
+          "name": "Wall height",
+          "value": 2700,
+          "unit": "mm",
+          "originSpaceId": "space_model"
+        }
+      },
+      "links": {},
+      "glues": {},
+      "filletLinks": {},
+      "extrusions": {
+        "extrusion_f1": {
+          "id": "extrusion_f1",
+          "name": "Ground slab",
+          "type": "extrudeRegion",
+          "outerProfileId": "profile_f1",
+          "holeProfileIds": [],
+          "height": 300,
+          "levelId": "level-0",
+          "baseOffset": -300,
+          "areaClass": "living"
+        },
+        "extrusion_f2": {
+          "id": "extrusion_f2",
+          "name": "First floor slab",
+          "type": "extrudeRegion",
+          "outerProfileId": "profile_f2",
+          "holeProfileIds": [
+            "profile_f3"
+          ],
+          "height": 213,
+          "levelId": "level_upper",
+          "baseOffset": -213,
+          "slabTypeId": "slabtype_f1",
+          "stairwells": true
+        }
+      },
+      "revolves": {},
+      "sweeps": {},
+      "lofts": {},
+      "walls": {
+        "wall_f1": {
+          "id": "wall_f1",
+          "name": "Wall S",
+          "baseline": [
+            [
+              0,
+              0
+            ],
+            [
+              10000,
+              0
+            ]
+          ],
+          "justification": "center",
+          "thickness": 240,
+          "levelId": "level-0",
+          "materialId": "mat_f1"
+        },
+        "wall_f2": {
+          "id": "wall_f2",
+          "name": "Wall E",
+          "baseline": [
+            [
+              10000,
+              0
+            ],
+            [
+              10000,
+              8000
+            ]
+          ],
+          "justification": "center",
+          "thickness": 240,
+          "levelId": "level-0",
+          "heightParameterId": "param_f1"
+        },
+        "wall_f3": {
+          "id": "wall_f3",
+          "name": "Wall N",
+          "baseline": [
+            [
+              0,
+              8000
+            ],
+            [
+              10000,
+              8000
+            ]
+          ],
+          "justification": "center",
+          "thickness": 240,
+          "levelId": "level-0"
+        },
+        "wall_f4": {
+          "id": "wall_f4",
+          "name": "Wall W",
+          "baseline": [
+            [
+              0,
+              8000
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "justification": "center",
+          "thickness": 240,
+          "levelId": "level-0",
+          "wallTypeId": "wt_f1"
+        },
+        "wall_f5": {
+          "id": "wall_f5",
+          "name": "Partition",
+          "baseline": [
+            [
+              6000,
+              8000
+            ],
+            [
+              6000,
+              0
+            ]
+          ],
+          "justification": "left",
+          "thickness": 110,
+          "levelId": "level-0"
+        },
+        "wall_f6": {
+          "id": "wall_f6",
+          "name": "Upper S",
+          "baseline": [
+            [
+              0,
+              0
+            ],
+            [
+              10000,
+              0
+            ]
+          ],
+          "justification": "center",
+          "thickness": 240,
+          "levelId": "level_upper"
+        },
+        "wall_f7": {
+          "id": "wall_f7",
+          "name": "Upper E",
+          "baseline": [
+            [
+              10000,
+              0
+            ],
+            [
+              10000,
+              8000
+            ]
+          ],
+          "justification": "center",
+          "thickness": 240,
+          "levelId": "level_upper"
+        },
+        "wall_f8": {
+          "id": "wall_f8",
+          "name": "Upper N",
+          "baseline": [
+            [
+              10000,
+              8000
+            ],
+            [
+              0,
+              8000
+            ]
+          ],
+          "justification": "center",
+          "thickness": 240,
+          "levelId": "level_upper"
+        },
+        "wall_f9": {
+          "id": "wall_f9",
+          "name": "Upper W",
+          "baseline": [
+            [
+              0,
+              8000
+            ],
+            [
+              0,
+              0
+            ]
+          ],
+          "justification": "center",
+          "thickness": 240,
+          "levelId": "level_upper"
+        },
+        "wall_f10": {
+          "id": "wall_f10",
+          "name": "Front fence",
+          "baseline": [
+            [
+              -4000,
+              -6000
+            ],
+            [
+              14000,
+              -6000
+            ]
+          ],
+          "justification": "center",
+          "thickness": 50,
+          "levelId": "level-0",
+          "height": 1200,
+          "siteKind": "fence"
+        }
+      },
+      "solidOps": {},
+      "componentDefs": {},
+      "groups": {},
+      "layers": {
+        "layer_f1": {
+          "id": "layer_f1",
+          "name": "Structure",
+          "locked": true
+        }
+      },
+      "levels": {
+        "level-0": {
+          "id": "level-0",
+          "name": "Level 0",
+          "elevation": 0,
+          "cutHeight": 1200
+        },
+        "level_upper": {
+          "id": "level_upper",
+          "name": "First floor",
+          "elevation": 3000,
+          "height": 2700
+        }
+      },
+      "pens": {
+        "pen-fine": {
+          "id": "pen-fine",
+          "name": "Fine",
+          "color": "#1e293b",
+          "weight": 0.13
+        },
+        "pen-medium": {
+          "id": "pen-medium",
+          "name": "Medium",
+          "color": "#1e293b",
+          "weight": 0.25
+        },
+        "pen-heavy": {
+          "id": "pen-heavy",
+          "name": "Heavy",
+          "color": "#0f172a",
+          "weight": 0.5
+        },
+        "pen-extra": {
+          "id": "pen-extra",
+          "name": "Extra Heavy",
+          "color": "#000000",
+          "weight": 0.7
+        }
+      },
+      "lineTypes": {
+        "line-solid": {
+          "id": "line-solid",
+          "name": "Solid",
+          "segments": [],
+          "scale": "paper",
+          "round": 0
+        },
+        "line-dashed": {
+          "id": "line-dashed",
+          "name": "Dashed",
+          "segments": [
+            {
+              "dash": 1.5,
+              "gap": 1
+            }
+          ],
+          "scale": "paper",
+          "round": 0
+        },
+        "line-dotted": {
+          "id": "line-dotted",
+          "name": "Dotted",
+          "segments": [
+            {
+              "dash": 0.2,
+              "gap": 0.8
+            }
+          ],
+          "scale": "paper",
+          "round": 1
+        },
+        "line-center": {
+          "id": "line-center",
+          "name": "Center",
+          "segments": [
+            {
+              "dash": 6,
+              "gap": 1.5
+            },
+            {
+              "dash": 1,
+              "gap": 1.5
+            }
+          ],
+          "scale": "paper",
+          "round": 0
+        },
+        "line-hidden": {
+          "id": "line-hidden",
+          "name": "Hidden",
+          "segments": [
+            {
+              "dash": 0.8,
+              "gap": 0.7
+            }
+          ],
+          "scale": "paper",
+          "round": 0
+        }
+      },
+      "materials": {
+        "mat-default": {
+          "id": "mat-default",
+          "name": "Default",
+          "color": "#94a3b8",
+          "roughness": 0.9,
+          "metalness": 0
+        },
+        "mat_f1": {
+          "id": "mat_f1",
+          "name": "Concrete",
+          "color": "#8a8f98",
+          "roughness": 0.8,
+          "metalness": 0
+        }
+      },
+      "fills": {
+        "fill-solid": {
+          "id": "fill-solid",
+          "name": "Solid",
+          "pattern": "solid",
+          "color": "#cbd5e1"
+        },
+        "fill-blend": {
+          "id": "fill-blend",
+          "name": "Blend 50%",
+          "pattern": "percentBlend",
+          "color": "#475569",
+          "background": "#ffffff",
+          "blendPercent": 50
+        },
+        "fill-hatch": {
+          "id": "fill-hatch",
+          "name": "Hatch 45°",
+          "pattern": "hatch45",
+          "color": "#475569"
+        },
+        "fill-concrete": {
+          "id": "fill-concrete",
+          "name": "Concrete",
+          "pattern": "concrete",
+          "color": "#64748b"
+        },
+        "fill-earth": {
+          "id": "fill-earth",
+          "name": "Earth",
+          "pattern": "earth",
+          "color": "#92765a"
+        }
+      },
+      "hatchPatterns": {
+        "hp-grid": {
+          "id": "hp-grid",
+          "name": "Grid",
+          "families": [
+            {
+              "angle": 0,
+              "spacing": 300
+            },
+            {
+              "angle": 90,
+              "spacing": 300
+            }
+          ]
+        },
+        "hp-diagonal-grid": {
+          "id": "hp-diagonal-grid",
+          "name": "Diagonal grid",
+          "families": [
+            {
+              "angle": 45,
+              "spacing": 250
+            },
+            {
+              "angle": -45,
+              "spacing": 250
+            }
+          ]
+        },
+        "hp-timber": {
+          "id": "hp-timber",
+          "name": "Timber",
+          "families": [
+            {
+              "angle": 45,
+              "spacing": 140
+            },
+            {
+              "angle": 45,
+              "spacing": 140,
+              "offset": 45
+            }
+          ]
+        },
+        "hp-dashed-45": {
+          "id": "hp-dashed-45",
+          "name": "Dashed 45°",
+          "families": [
+            {
+              "angle": 45,
+              "spacing": 220,
+              "dash": [
+                120,
+                80
+              ]
+            }
+          ]
+        }
+      },
+      "views": {
+        "view_f1": {
+          "id": "view_f1",
+          "spaceId": "space_model",
+          "name": "Ground floor plan",
+          "kind": "plan",
+          "levelId": "level-0",
+          "scale": 100,
+          "hiddenLayers": [
+            "layer_f1"
+          ]
+        },
+        "view_f2": {
+          "id": "view_f2",
+          "spaceId": "space_model",
+          "name": "First floor plan",
+          "kind": "plan",
+          "levelId": "level_upper",
+          "scale": 100
+        },
+        "view_f3": {
+          "id": "view_f3",
+          "spaceId": "space_model",
+          "name": "Roof plan",
+          "kind": "plan",
+          "levelId": "level_upper",
+          "scale": 100,
+          "roofPlan": true
+        },
+        "view_f4": {
+          "id": "view_f4",
+          "spaceId": "space_model",
+          "name": "Section A",
+          "kind": "section",
+          "scale": 50,
+          "sectionLineId": "section_f1"
+        },
+        "view_f5": {
+          "id": "view_f5",
+          "spaceId": "space_model",
+          "name": "South elevation",
+          "kind": "elevation",
+          "scale": 100,
+          "sectionLineId": "section_f2"
+        }
+      },
+      "sectionLines": {
+        "section_f1": {
+          "id": "section_f1",
+          "name": "A",
+          "a": [
+            -1000,
+            3000
+          ],
+          "b": [
+            11000,
+            3000
+          ],
+          "side": 1,
+          "viewId": "view_f4"
+        },
+        "section_f2": {
+          "id": "section_f2",
+          "name": "South",
+          "a": [
+            -1000,
+            -1500
+          ],
+          "b": [
+            11000,
+            -1500
+          ],
+          "side": 1,
+          "viewId": "view_f5",
+          "marker": "elevation",
+          "groundAt": 0
+        }
+      },
+      "sheets": {
+        "sheet_f1": {
+          "id": "sheet_f1",
+          "name": "Floor plans",
+          "size": "A3",
+          "viewports": {
+            "vp_f1": {
+              "id": "vp_f1",
+              "viewId": "view_f1",
+              "sheetRect": {
+                "x": 20,
+                "y": 19.75,
+                "w": 140,
+                "h": 120
+              },
+              "number": "1"
+            },
+            "vp_f2": {
+              "id": "vp_f2",
+              "viewId": "view_f2",
+              "sheetRect": {
+                "x": 220,
+                "y": 56.45,
+                "w": 140,
+                "h": 120
+              },
+              "number": "2"
+            }
+          },
+          "masterId": "space_template",
+          "groupId": "group_f1",
+          "number": "A1"
+        },
+        "sheet_f2": {
+          "id": "sheet_f2",
+          "name": "Section and elevation",
+          "size": "A3",
+          "viewports": {
+            "vp_f3": {
+              "id": "vp_f3",
+              "viewId": "view_f4",
+              "sheetRect": {
+                "x": 30,
+                "y": 150,
+                "w": 364,
+                "h": 156.322099609375
+              },
+              "number": "1"
+            },
+            "vp_f4": {
+              "id": "vp_f4",
+              "viewId": "view_f5",
+              "sheetRect": {
+                "x": 30,
+                "y": 40,
+                "w": 124,
+                "h": 81.6585479736328
+              },
+              "number": "2"
+            }
+          },
+          "masterId": "space_template",
+          "groupId": "group_f1",
+          "number": "A2"
+        }
+      },
+      "annotations": {
+        "anno_f2": {
+          "id": "anno_f2",
+          "kind": "text",
+          "position": [
+            3000,
+            5000
+          ],
+          "text": "LIVING",
+          "levelId": "level-0"
+        },
+        "anno_f3": {
+          "id": "anno_f3",
+          "kind": "dimension",
+          "dimType": "aligned",
+          "a": {
+            "point": [
+              0,
+              0
+            ]
+          },
+          "b": {
+            "point": [
+              10000,
+              0
+            ]
+          },
+          "offset": -1200
+        },
+        "anno_f4": {
+          "id": "anno_f4",
+          "kind": "dimension",
+          "dimType": "aligned",
+          "a": {
+            "point": [
+              10000,
+              0
+            ]
+          },
+          "b": {
+            "point": [
+              10000,
+              8000
+            ]
+          },
+          "offset": -1200
+        },
+        "anno_f5": {
+          "id": "anno_f5",
+          "kind": "dimension",
+          "dimType": "aligned",
+          "a": {
+            "point": [
+              0,
+              0
+            ]
+          },
+          "b": {
+            "point": [
+              0,
+              3000
+            ]
+          },
+          "offset": 800,
+          "hostViewId": "view_f4"
+        },
+        "sched_f1": {
+          "id": "sched_f1",
+          "kind": "schedule",
+          "position": [
+            14000,
+            8000
+          ],
+          "title": "Rooms",
+          "table": "rooms"
+        },
+        "anno_f6": {
+          "id": "anno_f6",
+          "kind": "elementTag",
+          "position": [
+            3000,
+            3000
+          ],
+          "levelId": "level-0",
+          "target": {
+            "kind": "room",
+            "id": "room_f1"
+          }
+        }
+      },
+      "references": {},
+      "terrains": {
+        "terrain_f1": {
+          "id": "terrain_f1",
+          "name": "Lot 1 (fixture)",
+          "boundary": [
+            [
+              -4000,
+              -6000,
+              0
+            ],
+            [
+              14000,
+              -6000,
+              0
+            ],
+            [
+              14000,
+              18000,
+              0
+            ],
+            [
+              -4000,
+              18000,
+              0
+            ]
+          ],
+          "points": {},
+          "contours": {},
+          "regions": {}
+        }
+      },
+      "importedModels": {},
+      "importedModelDefs": {},
+      "filledRegions": {},
+      "projectInfo": {
+        "pi-name": {
+          "id": "pi-name",
+          "name": "Project Name",
+          "value": ""
+        },
+        "pi-client": {
+          "id": "pi-client",
+          "name": "Client",
+          "value": ""
+        },
+        "pi-address": {
+          "id": "pi-address",
+          "name": "Project Address",
+          "value": ""
+        },
+        "pi-architect": {
+          "id": "pi-architect",
+          "name": "Architect",
+          "value": ""
+        }
+      },
+      "textStyles": {
+        "text-default": {
+          "id": "text-default",
+          "name": "Default",
+          "height": 250,
+          "color": "#1e293b"
+        }
+      },
+      "dimStyles": {
+        "dim-default": {
+          "id": "dim-default",
+          "name": "Default",
+          "lineWidth": 1.2,
+          "witnessWidth": 0.8,
+          "tickWidth": 1.4,
+          "tickAngle": 45,
+          "tickLength": 7
+        }
+      },
+      "stairStyles": {
+        "stair-default": {
+          "id": "stair-default",
+          "name": "Default",
+          "home": {
+            "breakLine": true,
+            "whole": {
+              "penId": "pen-medium"
+            },
+            "lower": {
+              "visible": true,
+              "penId": "pen-medium"
+            },
+            "upper": {
+              "visible": true,
+              "penId": "pen-fine",
+              "lineTypeId": "line-dashed"
+            }
+          },
+          "showAbove": false,
+          "above": {
+            "breakLine": true,
+            "whole": {
+              "penId": "pen-medium"
+            },
+            "lower": {
+              "visible": false,
+              "penId": "pen-fine",
+              "lineTypeId": "line-dashed"
+            },
+            "upper": {
+              "visible": true,
+              "penId": "pen-medium"
+            }
+          },
+          "breakStroke": {
+            "penId": "pen-medium"
+          },
+          "arrow": {
+            "visible": true,
+            "penId": "pen-fine",
+            "head": "open",
+            "headSize": 3,
+            "start": "none"
+          }
+        }
+      },
+      "renovationFilters": {
+        "reno-existing": {
+          "id": "reno-existing",
+          "name": "Existing Plan",
+          "perStatus": {
+            "existing": "show",
+            "demolition": "show",
+            "proposed": "hide"
+          }
+        },
+        "reno-demolition": {
+          "id": "reno-demolition",
+          "name": "Demolition Plan",
+          "perStatus": {
+            "existing": "show",
+            "demolition": "override",
+            "proposed": "hide"
+          }
+        },
+        "reno-after-demo": {
+          "id": "reno-after-demo",
+          "name": "After Demolition",
+          "perStatus": {
+            "existing": "show",
+            "demolition": "hide",
+            "proposed": "hide"
+          }
+        },
+        "reno-proposed": {
+          "id": "reno-proposed",
+          "name": "Proposed Construction",
+          "perStatus": {
+            "existing": "show",
+            "demolition": "hide",
+            "proposed": "override"
+          }
+        }
+      },
+      "renovationStyles": {
+        "existing": {},
+        "demolition": {
+          "color": "#dc2626",
+          "fillColor": "#fca5a5",
+          "materialColor": "#ef4444"
+        },
+        "proposed": {
+          "color": "#16a34a",
+          "fillColor": "#86efac",
+          "materialColor": "#22c55e"
+        }
+      },
+      "styles3d": {},
+      "openings": {
+        "opening_f1": {
+          "id": "opening_f1",
+          "wallId": "wall_f1",
+          "segIndex": 0,
+          "distance": 1500,
+          "width": 920,
+          "kind": "door",
+          "headHeight": 2040,
+          "flipHinge": true,
+          "remarks": "Solid core"
+        },
+        "opening_f2": {
+          "id": "opening_f2",
+          "wallId": "wall_f3",
+          "segIndex": 0,
+          "distance": 2000,
+          "width": 1800,
+          "kind": "window",
+          "sillHeight": 900,
+          "headHeight": 2100
+        },
+        "opening_f3": {
+          "id": "opening_f3",
+          "wallId": "wall_f4",
+          "segIndex": 0,
+          "distance": 3000,
+          "width": 1200,
+          "kind": "window",
+          "sillHeight": 600,
+          "headHeight": 2100
+        },
+        "opening_f4": {
+          "id": "opening_f4",
+          "wallId": "wall_f5",
+          "segIndex": 0,
+          "distance": 3500,
+          "width": 820,
+          "kind": "door",
+          "headHeight": 2040
+        },
+        "opening_f5": {
+          "id": "opening_f5",
+          "wallId": "wall_f6",
+          "segIndex": 0,
+          "distance": 4000,
+          "width": 2400,
+          "kind": "window",
+          "sillHeight": 900,
+          "headHeight": 2100
+        }
+      },
+      "stairs": {
+        "stair_f1": {
+          "id": "stair_f1",
+          "name": "Stair 1",
+          "position": [
+            6500,
+            1000
+          ],
+          "rotation": 1.5707963267948966,
+          "builder": "basic",
+          "params": {
+            "width": 1000,
+            "going": 250,
+            "risers": 17,
+            "risersAuto": false,
+            "treadOn": true,
+            "riserOn": true,
+            "concreteOn": true,
+            "treadThickness": 40,
+            "riserThickness": 20,
+            "waist": 150,
+            "nosing": 0,
+            "bottomType": "floor",
+            "bottomDrop": 50,
+            "topType": "edge",
+            "topLength": 400,
+            "topThickness": 200,
+            "topDrop": 0
+          },
+          "levelId": "level-0"
+        },
+        "stair_f2": {
+          "id": "stair_f2",
+          "name": "Entry steps",
+          "position": [
+            -1500,
+            2000
+          ],
+          "rotation": 0,
+          "builder": "basic",
+          "params": {
+            "width": 1200,
+            "going": 280,
+            "risers": 3,
+            "risersAuto": true,
+            "treadOn": true,
+            "riserOn": true,
+            "concreteOn": true,
+            "treadThickness": 40,
+            "riserThickness": 20,
+            "waist": 150,
+            "nosing": 0,
+            "bottomType": "floor",
+            "bottomDrop": 50,
+            "topType": "edge",
+            "topLength": 400,
+            "topThickness": 200,
+            "topDrop": 0
+          },
+          "levelId": "level-0",
+          "baseOffset": -540,
+          "topLinked": false,
+          "height": 540
+        }
+      },
+      "roofs": {
+        "roof_f1": {
+          "id": "roof_f1",
+          "name": "Roof 1",
+          "levelId": "level_upper",
+          "baseOffset": 2700,
+          "footprint": [
+            [
+              0,
+              0
+            ],
+            [
+              10000,
+              0
+            ],
+            [
+              10000,
+              8000
+            ],
+            [
+              0,
+              8000
+            ]
+          ],
+          "edges": [
+            {},
+            {
+              "gable": true
+            },
+            {},
+            {
+              "gable": true
+            }
+          ],
+          "pitch": 0.3839724354387525,
+          "overhang": 600,
+          "vergeOverhang": 300,
+          "thickness": 200,
+          "gutter": {
+            "profile": "quad",
+            "size": 115
+          }
+        }
+      },
+      "rooms": {
+        "room_f1": {
+          "id": "room_f1",
+          "name": "Living",
+          "number": "1",
+          "levelId": "level-0",
+          "boundary": [
+            [
+              6000,
+              120
+            ],
+            [
+              6000,
+              7880
+            ],
+            [
+              125,
+              7880
+            ],
+            [
+              125,
+              120
+            ]
+          ],
+          "seed": [
+            3000,
+            4000
+          ],
+          "finishes": {
+            "floor": "Timber",
+            "walls": "Paint",
+            "ceiling": "Plasterboard"
+          }
+        },
+        "room_f2": {
+          "id": "room_f2",
+          "name": "Study",
+          "number": "2",
+          "levelId": "level-0",
+          "boundary": [
+            [
+              9880,
+              120
+            ],
+            [
+              9880,
+              7880
+            ],
+            [
+              6110,
+              7880
+            ],
+            [
+              6110,
+              120
+            ]
+          ],
+          "seed": [
+            8500,
+            4000
+          ],
+          "finishes": {
+            "floor": "Timber",
+            "walls": "Paint",
+            "ceiling": "Plasterboard"
+          }
+        }
+      },
+      "planRegions": {},
+      "sectionProfiles": {
+        "sp-default": {
+          "id": "sp-default",
+          "name": "90x45 timber",
+          "shape": "rectangle",
+          "dims": {
+            "d": 90,
+            "b": 45
+          }
+        },
+        "sp-200ub25": {
+          "id": "sp-200ub25",
+          "name": "200UB25.4",
+          "shape": "ishape",
+          "dims": {
+            "d": 203.2,
+            "b": 133,
+            "tf": 7.8,
+            "tw": 5.8,
+            "r1": 8.9
+          },
+          "catalogueKey": "au:200UB25.4"
+        },
+        "sp-89shs5": {
+          "id": "sp-89shs5",
+          "name": "89x89x5.0SHS",
+          "shape": "rhs",
+          "dims": {
+            "d": 89,
+            "b": 89,
+            "t": 5,
+            "ro": 12.5,
+            "ri": 7.5
+          },
+          "catalogueKey": "au:89x89x5.0SHS"
+        }
+      },
+      "structuralMembers": {
+        "beam_f1": {
+          "id": "beam_f1",
+          "name": "Beam 1",
+          "layerId": "layer_f1",
+          "levelId": "level-0",
+          "kind": "beam",
+          "start": [
+            0,
+            4000
+          ],
+          "end": [
+            6000,
+            4000
+          ],
+          "startZ": 2700,
+          "endZ": 2700
+        },
+        "column_f1": {
+          "id": "column_f1",
+          "name": "Column 1",
+          "levelId": "level-0",
+          "kind": "column",
+          "position": [
+            3000,
+            4000
+          ],
+          "rotation": 0
+        }
+      },
+      "slabTypes": {
+        "slabtype_f1": {
+          "id": "slabtype_f1",
+          "name": "Suspended floor",
+          "layers": [
+            {
+              "name": "Concrete",
+              "thickness": 200,
+              "materialId": "mat_f1"
+            },
+            {
+              "name": "Lining",
+              "thickness": 13
+            }
+          ]
+        }
+      },
+      "keynotes": {
+        "keynote_f1": {
+          "id": "keynote_f1",
+          "code": "B01",
+          "text": "Brick veneer"
+        }
+      },
+      "tagTemplates": {
+        "room": "<Room Number> <Room Name>"
+      },
+      "railings": {
+        "railing_f1": {
+          "path": [
+            [
+              6500,
+              1000
+            ],
+            [
+              6500,
+              5000
+            ]
+          ],
+          "type": "glass",
+          "height": 1000,
+          "levelId": "level-0",
+          "host": {
+            "kind": "stair",
+            "stairId": "stair_f1",
+            "side": "left"
+          },
+          "id": "railing_f1",
+          "name": "Railing 1"
+        }
+      },
+      "wallTypes": {
+        "wt_f1": {
+          "id": "wt_f1",
+          "name": "Brick veneer",
+          "mark": "WT1",
+          "skins": [
+            {
+              "name": "Brick",
+              "thickness": 110,
+              "function": "structure"
+            },
+            {
+              "name": "Cavity",
+              "thickness": 40,
+              "function": "cavity"
+            },
+            {
+              "name": "Stud and insulation",
+              "thickness": 90,
+              "function": "insulation"
+            },
+            {
+              "name": "Plasterboard",
+              "thickness": 10,
+              "function": "finish"
+            }
+          ],
+          "core": [
+            2,
+            2
+          ]
+        }
+      },
+      "viewFolders": {
+        "folder_f1": {
+          "id": "folder_f1",
+          "name": "Plans",
+          "order": 0,
+          "items": [
+            "view_f1",
+            "view_f2",
+            "view_f3"
+          ]
+        }
+      },
+      "viewPresets": {},
+      "layerPresets": {},
+      "sheetGroups": {
+        "group_f1": {
+          "id": "group_f1",
+          "name": "Architectural",
+          "order": 0,
+          "numberPrefix": "A"
+        }
+      },
+      "sheetOrder": [
+        "sheet_f2",
+        "sheet_f1"
+      ],
+      "issueSets": {
+        "issueset_f1": {
+          "id": "issueset_f1",
+          "name": "DA set",
+          "documents": [
+            {
+              "id": "doc_f1",
+              "name": "Drawings",
+              "entries": [
+                {
+                  "kind": "group",
+                  "groupId": "group_f1"
+                }
+              ],
+              "format": "pdf",
+              "fileNameTemplate": "DA",
+              "split": "one-file"
+            }
+          ]
+        }
+      },
+      "docSettings": {
+        "revisionScheme": "letter",
+        "defaultTemplateId": "space_template",
+        "trueNorth": 12
+      }
+    },
+    "space_template": {
+      "version": 104,
+      "edges": {},
+      "profiles": {},
+      "parameters": {
+        "param_f1": {
+          "id": "param_f1",
+          "name": "Wall height",
+          "value": 2700,
+          "unit": "mm",
+          "originSpaceId": "space_model"
+        }
+      },
+      "links": {},
+      "glues": {},
+      "filletLinks": {},
+      "extrusions": {},
+      "revolves": {},
+      "sweeps": {},
+      "lofts": {},
+      "walls": {},
+      "solidOps": {},
+      "componentDefs": {},
+      "groups": {},
+      "layers": {},
+      "levels": {
+        "level-0": {
+          "id": "level-0",
+          "name": "Level 0",
+          "elevation": 0
+        }
+      },
+      "pens": {
+        "pen-fine": {
+          "id": "pen-fine",
+          "name": "Fine",
+          "color": "#1e293b",
+          "weight": 0.13
+        },
+        "pen-medium": {
+          "id": "pen-medium",
+          "name": "Medium",
+          "color": "#1e293b",
+          "weight": 0.25
+        },
+        "pen-heavy": {
+          "id": "pen-heavy",
+          "name": "Heavy",
+          "color": "#0f172a",
+          "weight": 0.5
+        },
+        "pen-extra": {
+          "id": "pen-extra",
+          "name": "Extra Heavy",
+          "color": "#000000",
+          "weight": 0.7
+        }
+      },
+      "lineTypes": {
+        "line-solid": {
+          "id": "line-solid",
+          "name": "Solid",
+          "segments": [],
+          "scale": "paper",
+          "round": 0
+        },
+        "line-dashed": {
+          "id": "line-dashed",
+          "name": "Dashed",
+          "segments": [
+            {
+              "dash": 1.5,
+              "gap": 1
+            }
+          ],
+          "scale": "paper",
+          "round": 0
+        },
+        "line-dotted": {
+          "id": "line-dotted",
+          "name": "Dotted",
+          "segments": [
+            {
+              "dash": 0.2,
+              "gap": 0.8
+            }
+          ],
+          "scale": "paper",
+          "round": 1
+        },
+        "line-center": {
+          "id": "line-center",
+          "name": "Center",
+          "segments": [
+            {
+              "dash": 6,
+              "gap": 1.5
+            },
+            {
+              "dash": 1,
+              "gap": 1.5
+            }
+          ],
+          "scale": "paper",
+          "round": 0
+        },
+        "line-hidden": {
+          "id": "line-hidden",
+          "name": "Hidden",
+          "segments": [
+            {
+              "dash": 0.8,
+              "gap": 0.7
+            }
+          ],
+          "scale": "paper",
+          "round": 0
+        }
+      },
+      "materials": {
+        "mat-default": {
+          "id": "mat-default",
+          "name": "Default",
+          "color": "#94a3b8",
+          "roughness": 0.9,
+          "metalness": 0
+        }
+      },
+      "fills": {
+        "fill-solid": {
+          "id": "fill-solid",
+          "name": "Solid",
+          "pattern": "solid",
+          "color": "#cbd5e1"
+        },
+        "fill-blend": {
+          "id": "fill-blend",
+          "name": "Blend 50%",
+          "pattern": "percentBlend",
+          "color": "#475569",
+          "background": "#ffffff",
+          "blendPercent": 50
+        },
+        "fill-hatch": {
+          "id": "fill-hatch",
+          "name": "Hatch 45°",
+          "pattern": "hatch45",
+          "color": "#475569"
+        },
+        "fill-concrete": {
+          "id": "fill-concrete",
+          "name": "Concrete",
+          "pattern": "concrete",
+          "color": "#64748b"
+        },
+        "fill-earth": {
+          "id": "fill-earth",
+          "name": "Earth",
+          "pattern": "earth",
+          "color": "#92765a"
+        }
+      },
+      "hatchPatterns": {
+        "hp-grid": {
+          "id": "hp-grid",
+          "name": "Grid",
+          "families": [
+            {
+              "angle": 0,
+              "spacing": 300
+            },
+            {
+              "angle": 90,
+              "spacing": 300
+            }
+          ]
+        },
+        "hp-diagonal-grid": {
+          "id": "hp-diagonal-grid",
+          "name": "Diagonal grid",
+          "families": [
+            {
+              "angle": 45,
+              "spacing": 250
+            },
+            {
+              "angle": -45,
+              "spacing": 250
+            }
+          ]
+        },
+        "hp-timber": {
+          "id": "hp-timber",
+          "name": "Timber",
+          "families": [
+            {
+              "angle": 45,
+              "spacing": 140
+            },
+            {
+              "angle": 45,
+              "spacing": 140,
+              "offset": 45
+            }
+          ]
+        },
+        "hp-dashed-45": {
+          "id": "hp-dashed-45",
+          "name": "Dashed 45°",
+          "families": [
+            {
+              "angle": 45,
+              "spacing": 220,
+              "dash": [
+                120,
+                80
+              ]
+            }
+          ]
+        }
+      },
+      "views": {},
+      "sectionLines": {},
+      "sheets": {},
+      "annotations": {
+        "anno_f1": {
+          "id": "anno_f1",
+          "kind": "text",
+          "position": [
+            300,
+            20
+          ],
+          "text": "<Sheet Number> <Sheet Name>"
+        }
+      },
+      "references": {},
+      "terrains": {},
+      "importedModels": {},
+      "importedModelDefs": {},
+      "filledRegions": {},
+      "projectInfo": {
+        "pi-name": {
+          "id": "pi-name",
+          "name": "Project Name",
+          "value": ""
+        },
+        "pi-client": {
+          "id": "pi-client",
+          "name": "Client",
+          "value": ""
+        },
+        "pi-address": {
+          "id": "pi-address",
+          "name": "Project Address",
+          "value": ""
+        },
+        "pi-architect": {
+          "id": "pi-architect",
+          "name": "Architect",
+          "value": ""
+        }
+      },
+      "textStyles": {
+        "text-default": {
+          "id": "text-default",
+          "name": "Default",
+          "height": 250,
+          "color": "#1e293b"
+        }
+      },
+      "dimStyles": {
+        "dim-default": {
+          "id": "dim-default",
+          "name": "Default",
+          "lineWidth": 1.2,
+          "witnessWidth": 0.8,
+          "tickWidth": 1.4,
+          "tickAngle": 45,
+          "tickLength": 7
+        }
+      },
+      "stairStyles": {
+        "stair-default": {
+          "id": "stair-default",
+          "name": "Default",
+          "home": {
+            "breakLine": true,
+            "whole": {
+              "penId": "pen-medium"
+            },
+            "lower": {
+              "visible": true,
+              "penId": "pen-medium"
+            },
+            "upper": {
+              "visible": true,
+              "penId": "pen-fine",
+              "lineTypeId": "line-dashed"
+            }
+          },
+          "showAbove": false,
+          "above": {
+            "breakLine": true,
+            "whole": {
+              "penId": "pen-medium"
+            },
+            "lower": {
+              "visible": false,
+              "penId": "pen-fine",
+              "lineTypeId": "line-dashed"
+            },
+            "upper": {
+              "visible": true,
+              "penId": "pen-medium"
+            }
+          },
+          "breakStroke": {
+            "penId": "pen-medium"
+          },
+          "arrow": {
+            "visible": true,
+            "penId": "pen-fine",
+            "head": "open",
+            "headSize": 3,
+            "start": "none"
+          }
+        }
+      },
+      "renovationFilters": {
+        "reno-existing": {
+          "id": "reno-existing",
+          "name": "Existing Plan",
+          "perStatus": {
+            "existing": "show",
+            "demolition": "show",
+            "proposed": "hide"
+          }
+        },
+        "reno-demolition": {
+          "id": "reno-demolition",
+          "name": "Demolition Plan",
+          "perStatus": {
+            "existing": "show",
+            "demolition": "override",
+            "proposed": "hide"
+          }
+        },
+        "reno-after-demo": {
+          "id": "reno-after-demo",
+          "name": "After Demolition",
+          "perStatus": {
+            "existing": "show",
+            "demolition": "hide",
+            "proposed": "hide"
+          }
+        },
+        "reno-proposed": {
+          "id": "reno-proposed",
+          "name": "Proposed Construction",
+          "perStatus": {
+            "existing": "show",
+            "demolition": "hide",
+            "proposed": "override"
+          }
+        }
+      },
+      "renovationStyles": {
+        "existing": {},
+        "demolition": {
+          "color": "#dc2626",
+          "fillColor": "#fca5a5",
+          "materialColor": "#ef4444"
+        },
+        "proposed": {
+          "color": "#16a34a",
+          "fillColor": "#86efac",
+          "materialColor": "#22c55e"
+        }
+      },
+      "styles3d": {},
+      "openings": {},
+      "stairs": {},
+      "roofs": {},
+      "rooms": {},
+      "planRegions": {},
+      "sectionProfiles": {
+        "sp-default": {
+          "id": "sp-default",
+          "name": "90x45 timber",
+          "shape": "rectangle",
+          "dims": {
+            "d": 90,
+            "b": 45
+          }
+        },
+        "sp-200ub25": {
+          "id": "sp-200ub25",
+          "name": "200UB25.4",
+          "shape": "ishape",
+          "dims": {
+            "d": 203.2,
+            "b": 133,
+            "tf": 7.8,
+            "tw": 5.8,
+            "r1": 8.9
+          },
+          "catalogueKey": "au:200UB25.4"
+        },
+        "sp-89shs5": {
+          "id": "sp-89shs5",
+          "name": "89x89x5.0SHS",
+          "shape": "rhs",
+          "dims": {
+            "d": 89,
+            "b": 89,
+            "t": 5,
+            "ro": 12.5,
+            "ri": 7.5
+          },
+          "catalogueKey": "au:89x89x5.0SHS"
+        }
+      },
+      "structuralMembers": {},
+      "railings": {},
+      "viewFolders": {},
+      "viewPresets": {},
+      "layerPresets": {},
+      "sheetGroups": {},
+      "sheetOrder": [],
+      "issueSets": {},
+      "docSettings": {
+        "revisionScheme": "letter"
+      }
+    }
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "fixture": 1,
+  "port": "hidden-line-projection@1",
+  "id": "robust/survey/sweep-1e7",
+  "tier": "s",
+  "tags": ["robust","cat:survey","probe:maxAbsCoordMm","float32-limit"],
+  "source": {"kind":"generator","generator":"lab/robust/hidden-line-projection.ts","params":{"offsetMm":10000000}},
+  "expect": "may-fail",
+  "requires": [],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "mode": "plan",
+    "meshes": [
+      {"positions":{"$f32":"gJYYSwB8kkoAAAAAIKYYSwB8kkoAAAAAIKYYS3CTkkoAAAAAgJYYS3CTkkoAAAAAgJYYSwB8kkoAwChFIKYYSwB8kkoAwChFIKYYS3CTkkoAwChFgJYYS3CTkkoAwChF"},"indices":{"$u32":"AAAAAAIAAAABAAAAAAAAAAMAAAACAAAABAAAAAUAAAAGAAAABAAAAAYAAAAHAAAAAAAAAAEAAAAFAAAAAAAAAAUAAAAEAAAAAQAAAAIAAAAGAAAAAQAAAAYAAAAFAAAAAgAAAAMAAAAHAAAAAgAAAAcAAAAGAAAAAwAAAAAAAAAEAAAAAwAAAAQAAAAHAAAA"}},
+      {"positions":{"$f32":"aJoYS9CDkkoAwChFOKIYS9CDkkoAwChFOKIYS6CLkkoAwChFaJoYS6CLkkoAwChFaJoYS9CDkkoAgDtFOKIYS9CDkkoAgDtFOKIYS6CLkkoAgDtFaJoYS6CLkkoAgDtF"},"indices":{"$u32":"AAAAAAIAAAABAAAAAAAAAAMAAAACAAAABAAAAAUAAAAGAAAABAAAAAYAAAAHAAAAAAAAAAEAAAAFAAAAAAAAAAUAAAAEAAAAAQAAAAIAAAAGAAAAAQAAAAYAAAAFAAAAAgAAAAMAAAAHAAAAAgAAAAcAAAAGAAAAAwAAAAAAAAAEAAAAAwAAAAQAAAAHAAAA"}}
+    ]
+  }
+}

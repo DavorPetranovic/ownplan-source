@@ -1,0 +1,42 @@
+{
+  "fixture": 1,
+  "port": "terrain-tin-cdt@1",
+  "id": "robust/survey/sweep-1e8",
+  "tier": "s",
+  "tags": ["robust","cat:survey","exterior:drop","offset:1e8","metamorphic:translate","sweep"],
+  "source": {"kind":"generator","model":"robust:terrain-tin-cdt","generator":"lab/robust/terrain-tin-cdt.ts","params":{"base":"robust/survey/sweep-0","transform":{"kind":"translate","dx":100000000,"dy":100000000}}},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":240000000},
+  "tolerance": {},
+  "knownDefect": {},
+  "metamorphic": {"base":"robust/survey/sweep-0","transform":{"kind":"translate","dx":100000000,"dy":100000000}},
+  "input": {
+    "points": [
+      [100000000,100000000],
+      [100020000,100000000],
+      [100020000,100012000],
+      [100000000,100012000],
+      [100000000,100006000],
+      [100007000,100006500],
+      [100014000,100005500],
+      [100020000,100006000],
+      [100003000,100003000],
+      [100003001,100003000],
+      [100016000,100009000]
+    ],
+    "edges": [
+      [0,1],
+      [1,7],
+      [7,2],
+      [2,3],
+      [3,4],
+      [4,0],
+      [4,5],
+      [5,6],
+      [6,7]
+    ],
+    "delaunay": true,
+    "exterior": "drop"
+  }
+}

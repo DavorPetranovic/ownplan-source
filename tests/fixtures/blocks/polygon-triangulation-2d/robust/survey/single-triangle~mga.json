@@ -1,0 +1,19 @@
+{
+  "fixture": 1,
+  "port": "polygon-triangulation-2d@1",
+  "id": "robust/survey/single-triangle~mga",
+  "tier": "s",
+  "tags": ["robust","cat:survey","metamorphic:translate"],
+  "source": {"kind":"generator","model":"robust:polygon-triangulation-2d","generator":"lab/robust/polygon-triangulation-2d.ts","params":{"base":"robust/degenerate/single-triangle","transform":{"kind":"translate","dx":300000000,"dy":6250000000}}},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":50},
+  "tolerance": {},
+  "knownDefect": {},
+  "metamorphic": {"base":"robust/degenerate/single-triangle","transform":{"kind":"translate","dx":300000000,"dy":6250000000}},
+  "input": {
+    "rings": [
+      [[300000000,6250000000],[300000010,6250000000],[300000000,6250000010]]
+    ]
+  }
+}

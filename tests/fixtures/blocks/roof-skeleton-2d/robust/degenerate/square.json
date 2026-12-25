@@ -1,0 +1,27 @@
+{
+  "fixture": 1,
+  "port": "roof-skeleton-2d@1",
+  "id": "robust/degenerate/square",
+  "tier": "s",
+  "tags": ["robust","cat:degenerate","simultaneous"],
+  "source": {"kind":"hand","model":"robust:roof-skeleton-2d"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":100000000,"height":5000},
+  "tolerance": {"lengthMm":0.01},
+  "knownDefect": {},
+  "input": {
+    "ring": [
+      [0,0],
+      [10000,0],
+      [10000,10000],
+      [0,10000]
+    ],
+    "speeds": [
+      1,
+      1,
+      1,
+      1
+    ]
+  }
+}

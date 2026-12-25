@@ -1,0 +1,27 @@
+{
+  "fixture": 1,
+  "port": "roof-skeleton-2d@1",
+  "id": "robust/collinear/weighted-rectangle",
+  "tier": "s",
+  "tags": ["robust","cat:collinear","probe:weighted","probe:staticEdges"],
+  "source": {"kind":"hand","model":"robust:roof-skeleton-2d"},
+  "expect": "ok",
+  "requires": ["weighted","staticEdges"],
+  "truths": {"area":96000000,"height":2030.8532237714896},
+  "tolerance": {"lengthMm":0.01},
+  "knownDefect": {},
+  "input": {
+    "ring": [
+      [0,0],
+      [12000,0],
+      [12000,8000],
+      [0,8000]
+    ],
+    "speeds": [
+      1.191754,
+      0,
+      2.747477,
+      0
+    ]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "fixture": 1,
+  "port": "hidden-line-projection@1",
+  "id": "robust/coincident/column-through-slab~shuffle7",
+  "tier": "s",
+  "tags": ["robust","cat:coincident","probe:intersectionEdges","metamorphic"],
+  "source": {"kind":"generator","generator":"lab/robust/hidden-line-projection.ts"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "metamorphic": {"base":"robust/coincident/column-through-slab","transform":{"kind":"shuffle-pieces","seed":7}},
+  "input": {
+    "mode": "plan",
+    "meshes": [
+      {"positions":{"$f32":"AADhRAAA4UQAAAAAAIAJRQAA4UQAAAAAAIAJRQCACUUAAAAAAADhRACACUUAAAAAAADhRAAA4UQAgDtFAIAJRQAA4UQAgDtFAIAJRQCACUUAgDtFAADhRACACUUAgDtF"},"indices":{"$u32":"AAAAAAIAAAABAAAAAAAAAAMAAAACAAAABAAAAAUAAAAGAAAABAAAAAYAAAAHAAAAAAAAAAEAAAAFAAAAAAAAAAUAAAAEAAAAAQAAAAIAAAAGAAAAAQAAAAYAAAAFAAAAAgAAAAMAAAAHAAAAAgAAAAcAAAAGAAAAAwAAAAAAAAAEAAAAAwAAAAQAAAAHAAAA"}},
+      {"positions":{"$f32":"AAAAAAAAAAAAAHpEAAB6RQAAAAAAAHpEAAB6RQAAekUAAHpEAAAAAAAAekUAAHpEAAAAAAAAAAAAAJZEAAB6RQAAAAAAAJZEAAB6RQAAekUAAJZEAAAAAAAAekUAAJZE"},"indices":{"$u32":"AAAAAAIAAAABAAAAAAAAAAMAAAACAAAABAAAAAUAAAAGAAAABAAAAAYAAAAHAAAAAAAAAAEAAAAFAAAAAAAAAAUAAAAEAAAAAQAAAAIAAAAGAAAAAQAAAAYAAAAFAAAAAgAAAAMAAAAHAAAAAgAAAAcAAAAGAAAAAwAAAAAAAAAEAAAAAwAAAAQAAAAHAAAA"}}
+    ]
+  }
+}

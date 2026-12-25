@@ -1,0 +1,33 @@
+{
+  "fixture": 1,
+  "port": "terrain-tin-cdt@1",
+  "id": "robust/coincident/hole-shares-boundary-edge~rot90",
+  "tier": "s",
+  "tags": ["robust","cat:coincident","exterior:drop","probe:dropsHoleInteriors=true","metamorphic:rotate90"],
+  "source": {"kind":"generator","model":"robust:terrain-tin-cdt","generator":"lab/robust/terrain-tin-cdt.ts","params":{"base":"robust/coincident/hole-shares-boundary-edge","transform":{"kind":"rotate90","k":1}}},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":100000000,"holes":[[0,1,4]]},
+  "tolerance": {},
+  "knownDefect": {},
+  "metamorphic": {"base":"robust/coincident/hole-shares-boundary-edge","transform":{"kind":"rotate90","k":1}},
+  "input": {
+    "points": [
+      [0,0],
+      [0,10000],
+      [-10000,10000],
+      [-10000,0],
+      [-2500,5000]
+    ],
+    "edges": [
+      [0,1],
+      [1,2],
+      [2,3],
+      [3,0],
+      [1,4],
+      [4,0]
+    ],
+    "delaunay": true,
+    "exterior": "drop"
+  }
+}

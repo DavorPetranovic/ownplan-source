@@ -1,0 +1,20 @@
+{
+  "fixture": 1,
+  "port": "hidden-line-projection@1",
+  "id": "robust/coincident/frustum-through-slab",
+  "tier": "s",
+  "tags": ["robust","cat:coincident","probe:intersectionEdges"],
+  "source": {"kind":"hand","generator":"lab/robust/hidden-line-projection.ts"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "mode": "plan",
+    "meshes": [
+      {"positions":{"$f32":"AAB6xAAAesQAAHpEAECcRQAAesQAAHpEAECcRQBAnEUAAHpEAAB6xABAnEUAAHpEAAB6xAAAesQAAJZEAECcRQAAesQAAJZEAECcRQBAnEUAAJZEAAB6xABAnEUAAJZE"},"indices":{"$u32":"AAAAAAIAAAABAAAAAAAAAAMAAAACAAAABAAAAAUAAAAGAAAABAAAAAYAAAAHAAAAAAAAAAEAAAAFAAAAAAAAAAUAAAAEAAAAAQAAAAIAAAAGAAAAAQAAAAYAAAAFAAAAAgAAAAMAAAAHAAAAAgAAAAcAAAAGAAAAAwAAAAAAAAAEAAAAAwAAAAQAAAAHAAAA"}},
+      {"positions":{"$f32":"AACWQwAAAAAAAAAAAGCGRQAAAAAAAAAAAGCGRQAAekUAAAAAAACWQwAAekUAAAAAAIDtRAAAyEQAgDtFAMAoRQAAyEQAgDtFAMAoRQAAFkUAgDtFAIDtRAAAFkUAgDtF"},"indices":{"$u32":"AAAAAAIAAAABAAAAAAAAAAMAAAACAAAABAAAAAUAAAAGAAAABAAAAAYAAAAHAAAAAAAAAAEAAAAFAAAAAAAAAAUAAAAEAAAAAQAAAAIAAAAGAAAAAQAAAAYAAAAFAAAAAgAAAAMAAAAHAAAAAgAAAAcAAAAGAAAAAwAAAAAAAAAEAAAAAwAAAAQAAAAHAAAA"}}
+    ]
+  }
+}

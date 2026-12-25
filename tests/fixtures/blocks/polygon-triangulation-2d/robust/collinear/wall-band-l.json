@@ -1,0 +1,18 @@
+{
+  "fixture": 1,
+  "port": "polygon-triangulation-2d@1",
+  "id": "robust/collinear/wall-band-l",
+  "tier": "s",
+  "tags": ["robust","cat:collinear","app-shape"],
+  "source": {"kind":"hand","model":"robust:polygon-triangulation-2d","generator":"lab/robust/polygon-triangulation-2d.ts"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":1760000},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "rings": [
+      [[0,0],[2500,0],[5000,0],[5000,200],[200,200],[200,2000],[200,4000],[0,4000],[0,2000]]
+    ]
+  }
+}

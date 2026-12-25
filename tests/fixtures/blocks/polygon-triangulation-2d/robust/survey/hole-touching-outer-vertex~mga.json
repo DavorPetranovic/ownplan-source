@@ -1,0 +1,20 @@
+{
+  "fixture": 1,
+  "port": "polygon-triangulation-2d@1",
+  "id": "robust/survey/hole-touching-outer-vertex~mga",
+  "tier": "s",
+  "tags": ["robust","cat:survey","probe:holesTouchingOuter","app-shape","metamorphic:translate"],
+  "source": {"kind":"generator","model":"robust:polygon-triangulation-2d","generator":"lab/robust/polygon-triangulation-2d.ts","params":{"base":"robust/coincident/hole-touching-outer-vertex","transform":{"kind":"translate","dx":300000000,"dy":6250000000}}},
+  "expect": "ok",
+  "requires": ["holesTouchingOuter"],
+  "truths": {"area":94},
+  "tolerance": {},
+  "knownDefect": {},
+  "metamorphic": {"base":"robust/coincident/hole-touching-outer-vertex","transform":{"kind":"translate","dx":300000000,"dy":6250000000}},
+  "input": {
+    "rings": [
+      [[300000000,6250000000],[300000010,6250000000],[300000010,6250000010],[300000000,6250000010]],
+      [[300000002,6250000004],[300000004,6250000002],[300000000,6250000000]]
+    ]
+  }
+}

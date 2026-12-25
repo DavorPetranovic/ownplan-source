@@ -1,0 +1,18 @@
+{
+  "fixture": 1,
+  "port": "polygon-triangulation-2d@1",
+  "id": "real/stress-medium/mesh-extrude-addCaps/9ab53c23",
+  "tier": "s",
+  "tags": ["real","synthetic","callsite:src/core/mesh/extrude.ts#addCaps"],
+  "source": {"kind":"model","model":"stress-medium","file":"scripts/examples/block-fixtures.ts","generator":"scripts/examples/block-fixtures.ts","seed":1,"site":"src/core/mesh/extrude.ts#addCaps"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "rings": [
+      [[400,11100],[4450,11100],[4496.93033951207,11103.693497821458],[4542.705098312486,11114.683045111451],[4586.197149921867,11132.698042743486],[4626.335575687745,11157.294901687512],[4662.132034355968,11187.86796564403],[4692.705098312489,11223.664424312254],[4717.3019572565145,11263.802850078133],[4735.31695488855,11307.294901687514],[4746.306502178543,11353.06966048793],[4750,11400],[4750,11700],[400,11700]]
+    ]
+  }
+}

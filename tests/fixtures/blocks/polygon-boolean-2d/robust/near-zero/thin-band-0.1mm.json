@@ -1,0 +1,21 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "robust/near-zero/thin-band-0.1mm",
+  "tier": "s",
+  "tags": ["robust","cat:near-zero"],
+  "source": {"kind":"hand","model":"robust:polygon-boolean-2d","generator":"lab/robust/polygon-boolean-2d.ts"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":{"union":1800410,"intersection":90,"difference":410,"xor":1800320}},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "subject": [
+      {"outer":[[0,0],[5000,0],[5000,0.1],[0,0.1]],"holes":[]}
+    ],
+    "clip": [
+      {"outer":[[1200,-1000],[2100,-1000],[2100,1000],[1200,1000]],"holes":[]}
+    ]
+  }
+}

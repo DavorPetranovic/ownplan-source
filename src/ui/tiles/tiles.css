@@ -1,0 +1,325 @@
+/* View tiles (S5, M9 B): tiles placed flat over the work area, a 3 px gutter
+   between them, a floating title at the top left and floating icons at the
+   top right, the focus ring only when there is more than one tile. */
+
+.vt-work {
+  position: relative;
+  flex: 1 1 auto;
+  min-width: 0;
+  min-height: 0;
+  overflow: hidden;
+  background: var(--border);
+}
+
+.vt-tile {
+  position: absolute;
+  overflow: hidden;
+  background: var(--bg);
+}
+.vt-tile.sheet { background: #eceef2; }
+.vt-tile.focus::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border: 2px solid var(--accent);
+  pointer-events: none;
+  z-index: 12;
+}
+
+/* Drawn, for the programs it has compiled, and never seen (render/WarmView3D.tsx). */
+.warm-view { position: fixed; left: 0; top: 0; width: 320px; height: 180px; z-index: -1; opacity: 0; pointer-events: none; }
+
+/* What a 3D view is still waiting for (ViewLoading.tsx; the display itself is styled in index.html): in the
+   middle while there is nothing to see, then below the picture. The mouse turns the view through it. */
+.vt-loading { position: absolute; inset: 0; z-index: 10; display: flex; align-items: center; justify-content: center; padding: 28px 12px; pointer-events: none; }
+.vt-loading.over { align-items: flex-end; }
+.vt-loading.over > .loading { width: 340px; padding: 14px 16px 16px; font-size: 15px; line-height: 20px; }
+
+/* The floating row: title on the left, icons on the right, never overlapping. */
+.vt-tov {
+  position: absolute;
+  left: 8px;
+  right: 8px;
+  top: 7px;
+  z-index: 11;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  pointer-events: none;
+  white-space: nowrap;
+}
+.vt-tov > * { pointer-events: auto; }
+.vt-grow { flex: 1 1 auto; pointer-events: none !important; }
+
+.vt-plabel {
+  display: inline-flex;
+  align-items: center;
+  height: 24px;
+  padding: 0 1px;
+  min-width: 0;
+  flex: 0 1 auto;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font-size: 12px;
+}
+.vt-plabel.open { border-color: var(--accent); }
+.vt-vpsel {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 22px;
+  min-width: 64px;
+  max-width: 100%;
+  padding: 0 5px 0 6px;
+  border: 1px solid transparent;
+  border-radius: 5px;
+  background: transparent;
+  font: inherit;
+  font-size: 12px;
+  color: var(--text);
+  cursor: pointer;
+}
+.vt-vpsel b { font-weight: 600; overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.vt-vpsel .dn-ic { color: var(--muted); flex: none; }
+.vt-tile.is-focused .vt-vpsel > .dn-ic:first-child { color: var(--accent); }
+.vt-vpsel:hover, .vt-vpsel.open { background: var(--panel-2); }
+
+.vt-tbar {
+  flex: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 1px;
+  height: 24px;
+  padding: 0 2px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 6px;
+}
+.vt-ib {
+  width: 22px;
+  height: 20px;
+  display: inline-grid;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+}
+.vt-ib:hover:not([disabled]) { background: var(--panel-2); color: var(--text); }
+.vt-ib[disabled] { opacity: 0.35; cursor: default; }
+
+/* Dividers on every split line: a grab strip with a thin line that lights on hover. */
+.vt-divider { position: absolute; z-index: 13; }
+.vt-divider.row { cursor: col-resize; }
+.vt-divider.col { cursor: row-resize; }
+.vt-divider:hover, .vt-divider:active { background: color-mix(in srgb, var(--accent) 35%, transparent); }
+
+/* The tool HUDs and hints keep their places in the focused 2D tile, under the floating row. */
+.vt-tile .context-bar,
+.vt-tile .link-hint,
+.vt-tile .reassign-hud { top: 38px; }
+
+/* The draw HUD docks at the bottom edge of the focused tile in every tile size
+   (round 9): at the top it sat where the next click on a just-focused tile
+   lands (the drawing's upper area), and swallowed that click. Its backdrop
+   lets clicks through to the canvas (global.css); only its fields and buttons
+   take them. */
+.vt-tile .draw-hud {
+  top: auto;
+  bottom: 8px;
+  max-width: calc(100% - 16px);
+  box-sizing: border-box;
+  padding: 6px 10px;
+  gap: 4px;
+}
+
+/* A narrow tile (three or more side by side): the HUD is one compact strip
+   along the tile's bottom edge, about 30 px tall once drawing (a tile too
+   narrow even for that wraps it rather than push buttons out of reach). The
+   help lines fold away; the point count too, in a HUD with a method switch or
+   X/Y fields (other HUDs keep their row readout, the rotate angle). The method
+   switch shows in full until the first point, then folds away while the X/Y
+   fields show (switching the method resets the points anyway). It never opens
+   on hover: in a strip this narrow the opened switch rewraps the HUD out from
+   under the pointer, which closes it again, and the HUD flickers. The fields
+   and buttons tighten, so it covers little of the drawing. A short tile (two
+   rows of tiles, or a low window) takes the same strip: the full column HUD
+   would cover half of it and catch the next point's click on its buttons. */
+@container vt (max-width: 360px) or (max-height: 460px) {
+  .vt-tile .draw-hud {
+    left: 8px;
+    right: 8px;
+    transform: none;
+    min-width: 0;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: 3px 6px;
+    gap: 4px;
+    font-size: 12px;
+  }
+  /* The note editor stays a window (toolbar, page, footer) in a narrow tile: a strip has no room for a page. */
+  .vt-tile .draw-hud.note-hud { flex-direction: column; flex-wrap: nowrap; align-items: stretch; min-width: 0; width: auto; }
+  .vt-tile .draw-hud > .muted.small,
+  .vt-tile .draw-hud:has(> .draw-hud-methods, > .move-fields) .draw-hud-row > .muted.small { display: none; }
+  .vt-tile .draw-hud-row { flex: none; gap: 0; }
+  .vt-tile .draw-hud-methods { flex: none; padding: 1px; }
+  .vt-tile .draw-hud:has(> .move-fields) > .draw-hud-methods { display: none; }
+  .vt-tile .draw-hud-methods button { padding: 2px 5px; font-size: 11px; }
+  .vt-tile .draw-hud .move-fields { flex: 1 1 0; min-width: 0; gap: 4px; }
+  .vt-tile .draw-hud .move-fields label { min-width: 0; gap: 2px; }
+  .vt-tile .draw-hud .move-fields label span { font-size: 11px; width: auto; }
+  .vt-tile .draw-hud .move-fields input { min-width: 0; padding: 2px 4px; font-size: 11px; }
+  .vt-tile .draw-hud-actions { flex: 0 1 auto; max-width: 100%; flex-wrap: wrap; gap: 3px; }
+  .vt-tile .draw-hud-actions button { flex: none; padding: 2px 5px; font-size: 11px; white-space: nowrap; }
+}
+/* The narrowest tiles (near the 140 px minimum): while X/Y fields show, the
+   tool name folds away too (the tool stays armed in the toolbox), so the
+   fields and the buttons keep the room. */
+@container vt (max-width: 240px) {
+  .vt-tile .draw-hud:has(> .move-fields) > .draw-hud-row { display: none; }
+  .vt-tile .draw-hud .move-fields { flex-basis: 100%; }
+}
+
+/* S7: the link badge among each tile's icons (K-21, M9 B). The view name
+   shows only on the tile showing that view and hides on a narrow tile; the
+   dot marks settings changed, not saved. */
+/* Size containment (width and height): a tile's box is set by the layout, never
+   by its content, and the draw HUD queries the tile's height as well. */
+.vt-tile { container-type: size; container-name: vt; }
+.vt-sep { width: 1px; height: 14px; margin: 0 3px; background: var(--border); flex: none; }
+.vt-lnk {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 20px;
+  min-width: 26px;
+  max-width: 190px;
+  padding: 0 6px 0 5px;
+  border: 0;
+  border-radius: 4px;
+  background: transparent;
+  font: inherit;
+  font-size: 11.5px;
+  color: var(--muted);
+  cursor: pointer;
+}
+.vt-lnk > .dn-ic { color: var(--accent); flex: none; }
+.vt-lnk .v { overflow: hidden; text-overflow: ellipsis; min-width: 0; }
+.vt-lnk:hover, .vt-lnk.open { background: var(--panel-2); color: var(--text); }
+.vt-lnk.open { color: var(--accent); }
+@container vt (max-width: 360px) {
+  .vt-lnk .v { display: none; }
+  .vt-lnk { padding: 0 5px; }
+}
+/* On a narrow tile (three or more tiles in a row) the split buttons and the
+   separator show only while the pointer or the focus is on the title row.
+   Hidden (display: none), they leave the flow, the click path and the
+   accessibility tree, so the title gets their room and no hidden button lies
+   over Close to take its clicks. They sit at the
+   left end of the icon group (split right, split down, separator, link badge,
+   close), so revealing them grows the group leftwards over the title and
+   never moves the link badge or the close icon; the icons stay pinned to the
+   right edge (an overflowing row gives way on the left). Two tiles side by
+   side in a 1600 px window (about 460 px each) keep them visible. */
+.vt-tov { justify-content: flex-end; }
+.vt-tbar { position: relative; }
+@container vt (max-width: 300px) {
+  .vt-tov:not(:hover):not(:focus-within) .vt-split,
+  .vt-tov:not(:hover):not(:focus-within) .vt-sep { display: none; }
+  .vt-tbar > .vt-split { order: -2; }
+  .vt-tbar > .vt-sep { order: -1; }
+  .vt-tov { gap: 4px; }
+  .vt-plabel { overflow: hidden; }
+  .vt-vpsel { min-width: 0; }
+}
+.vt-wdot { width: 6px; height: 6px; border-radius: 50%; background: #c27803; display: inline-block; flex: none; }
+
+/* The View settings card: one card for every tile, opened from a link badge.
+   It stacks above floating palettes (60) and below popovers (65) and menus (70). */
+.vs-card {
+  position: fixed;
+  z-index: 62;
+  box-sizing: border-box;
+  padding: 0 0 6px;
+  background: var(--panel);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  box-shadow: 0 10px 30px rgba(16, 24, 40, 0.18);
+  font-size: 12px;
+  color: var(--text);
+}
+.vs-card button { font-family: inherit; }
+.vs-h { display: flex; align-items: center; gap: 6px; height: 32px; padding: 0 5px 0 10px; border-bottom: 1px solid var(--border); font-size: 12.5px; }
+.vs-h > .dn-ic { color: var(--accent); }
+.vs-h b { font-weight: 600; }
+.vs-h .datum { flex: 1; color: var(--muted); font-size: 11px; margin-left: 2px; }
+.vs-w { display: flex; align-items: center; gap: 6px; height: 28px; padding: 0 10px; }
+.vs-w > .dn-ic { color: var(--muted); }
+.vs-w .nm { font-weight: 600; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+.vs-w .datum { margin-left: auto; color: var(--muted); font-size: 11px; white-space: nowrap; }
+.vs-w .muted { color: var(--muted); }
+.vs-c { padding: 2px 10px 6px; }
+.vs-c-row { display: flex; align-items: center; gap: 5px; }
+.vs-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  height: 22px;
+  padding: 0 9px 0 7px;
+  border: 1px solid #f1c27d;
+  border-radius: 11px;
+  background: #fff4e0;
+  color: #a15c00;
+  font-size: 11.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.vs-badge:hover, .vs-badge.open { border-color: #c27803; }
+.vs-diff { margin-top: 4px; padding: 4px 0 0; border-top: 1px dashed var(--border); }
+.vs-diff .dr { display: grid; grid-template-columns: 92px minmax(0, 1fr); gap: 6px; align-items: center; min-height: 22px; }
+.vs-diff .k { color: var(--muted); }
+.vs-diff .d { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; display: inline-flex; align-items: center; gap: 4px; }
+.vs-diff .d s { color: var(--muted); }
+.vs-ask { margin-top: 6px; font-size: 12px; line-height: 1.4; }
+.vs-ask p { margin: 0; }
+.vs-ask .pa { display: flex; justify-content: flex-end; gap: 6px; margin-top: 6px; }
+.vs-f { display: grid; grid-template-columns: 112px minmax(0, 1fr); align-items: center; gap: 6px; height: 28px; padding: 0 10px; }
+.vs-f .k { display: inline-flex; align-items: center; gap: 5px; color: var(--muted); white-space: nowrap; }
+.vs-qf {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 5px;
+  width: 100%;
+  min-width: 0;
+  height: 22px;
+  padding: 0 4px 0 7px;
+  border: 1px solid var(--border);
+  border-radius: 5px;
+  background: var(--panel);
+  font-size: 12px;
+  color: var(--text);
+  cursor: pointer;
+}
+.vs-qf .v { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; min-width: 0; }
+.vs-qf .dn-ic { color: var(--muted); flex: none; }
+.vs-qf:hover, .vs-qf.open { border-color: var(--accent); }
+/* A field with an extra control after its value (the trace colour swatch). */
+.vs-f.x { grid-template-columns: 112px minmax(0, 1fr) auto; }
+.vs-sw {
+  width: 18px;
+  height: 18px;
+  padding: 0;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  background: none;
+  cursor: pointer;
+}
+.vs-sw::-webkit-color-swatch-wrapper { padding: 1px; }
+.vs-sw::-webkit-color-swatch { border: none; border-radius: 2px; }
+.vs-sw::-moz-color-swatch { border: none; border-radius: 2px; }
+.vs-sw:hover { border-color: var(--accent); }

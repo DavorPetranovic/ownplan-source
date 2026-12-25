@@ -1,0 +1,22 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "robust/coincident/shared-edge~scale1000",
+  "tier": "s",
+  "tags": ["robust","cat:coincident","metamorphic:scale"],
+  "source": {"kind":"generator","model":"robust:polygon-boolean-2d","generator":"lab/robust/polygon-boolean-2d.ts","params":{"base":"robust/coincident/shared-edge","transform":{"kind":"scale","s":1000}}},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":{"union":2000000000000,"intersection":0,"difference":1000000000000,"xor":2000000000000},"pieces":{"union":1,"intersection":0}},
+  "tolerance": {},
+  "knownDefect": {},
+  "metamorphic": {"base":"robust/coincident/shared-edge","transform":{"kind":"scale","s":1000}},
+  "input": {
+    "subject": [
+      {"outer":[[0,0],[1000000,0],[1000000,1000000],[0,1000000]],"holes":[]}
+    ],
+    "clip": [
+      {"outer":[[1000000,0],[2000000,0],[2000000,1000000],[1000000,1000000]],"holes":[]}
+    ]
+  }
+}

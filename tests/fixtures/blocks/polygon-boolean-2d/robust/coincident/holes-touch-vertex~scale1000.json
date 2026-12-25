@@ -1,0 +1,22 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "robust/coincident/holes-touch-vertex~scale1000",
+  "tier": "s",
+  "tags": ["robust","cat:coincident","metamorphic:scale"],
+  "source": {"kind":"generator","model":"robust:polygon-boolean-2d","generator":"lab/robust/polygon-boolean-2d.ts","params":{"base":"robust/coincident/holes-touch-vertex","transform":{"kind":"scale","s":1000}}},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":{"union":910000000000,"intersection":210000000000,"difference":610000000000,"xor":700000000000}},
+  "tolerance": {},
+  "knownDefect": {},
+  "metamorphic": {"base":"robust/coincident/holes-touch-vertex","transform":{"kind":"scale","s":1000}},
+  "input": {
+    "subject": [
+      {"outer":[[0,0],[1000000,0],[1000000,1000000],[0,1000000]],"holes":[[[200000,500000],[500000,500000],[500000,200000],[200000,200000]],[[500000,800000],[800000,800000],[800000,500000],[500000,500000]]]}
+    ],
+    "clip": [
+      {"outer":[[400000,0],[700000,0],[700000,1000000],[400000,1000000]],"holes":[]}
+    ]
+  }
+}

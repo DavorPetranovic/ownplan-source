@@ -1,0 +1,27 @@
+{
+  "fixture": 1,
+  "port": "roof-skeleton-2d@1",
+  "id": "robust/collinear/weighted-hip",
+  "tier": "s",
+  "tags": ["robust","cat:collinear","probe:weighted"],
+  "source": {"kind":"hand","model":"robust:roof-skeleton-2d"},
+  "expect": "ok",
+  "requires": ["weighted"],
+  "truths": {"area":60000000},
+  "tolerance": {"lengthMm":0.01},
+  "knownDefect": {},
+  "input": {
+    "ring": [
+      [0,0],
+      [10000,0],
+      [10000,6000],
+      [0,6000]
+    ],
+    "speeds": [
+      1,
+      1.732051,
+      2.747477,
+      1.732051
+    ]
+  }
+}

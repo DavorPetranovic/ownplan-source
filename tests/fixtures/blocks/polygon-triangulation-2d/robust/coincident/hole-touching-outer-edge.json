@@ -1,0 +1,19 @@
+{
+  "fixture": 1,
+  "port": "polygon-triangulation-2d@1",
+  "id": "robust/coincident/hole-touching-outer-edge",
+  "tier": "s",
+  "tags": ["robust","cat:coincident","probe:holesTouchingOuter","app-shape"],
+  "source": {"kind":"hand","model":"robust:polygon-triangulation-2d","generator":"lab/robust/polygon-triangulation-2d.ts"},
+  "expect": "ok",
+  "requires": ["holesTouchingOuter"],
+  "truths": {"area":94},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "rings": [
+      [[0,0],[10,0],[10,10],[0,10]],
+      [[3,3],[7,3],[5,0]]
+    ]
+  }
+}

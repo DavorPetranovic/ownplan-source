@@ -1,0 +1,266 @@
+/* Documentation Navigator (S4): the approved prototype's look (prototype/app.css),
+   ported onto the app's tokens. Rows are 24 px, padded 4 + depth * 14 (+ 14 under a
+   heading); icons sit at 22 + 14 * depth, so branch lines can be placed by number. */
+.doc-nav {
+  --exc: hsl(213 55% 40%);
+  --line: #cfd6e0;
+  --warn: #a15c00;
+  --sel: #eef2f9;
+  --row-sub: #f9fafb;
+  position: relative;
+  font-size: var(--ui-font-sm);
+  color: var(--text);
+  border-bottom: 1px solid var(--border);
+}
+.doc-nav button { font-family: inherit; }
+.dn-ic { flex: none; display: block; }
+
+/* header: tabs */
+.dn-head { display: flex; align-items: center; gap: 6px; padding: 6px 8px 4px; }
+.dn-tabs { flex: 1; min-width: 0; display: flex; gap: 2px; padding: 3px; background: var(--panel-2); border-radius: 6px; }
+.dn-tab {
+  flex: 1; min-width: 0; height: 22px; padding: 0 4px; border: 0; border-radius: 4px; background: transparent;
+  color: var(--muted); font-size: 12px; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 4px;
+  white-space: nowrap;
+}
+.dn-tab:hover { color: var(--text); }
+.dn-tab.on { background: var(--panel); color: var(--text); font-weight: 600; box-shadow: 0 1px 2px rgba(16, 24, 40, 0.1); }
+.dn-dot { width: 5px; height: 5px; border-radius: 50%; background: var(--accent); flex: none; display: inline-block; }
+
+/* action row and search */
+.dn-act { display: flex; flex-wrap: wrap; align-items: center; gap: 4px; padding: 2px 8px 4px; min-height: 30px; }
+.dn-btn {
+  height: 24px; padding: 0 8px; border: 1px solid var(--border); border-radius: 5px; background: var(--panel);
+  color: var(--text); font-size: 12px; cursor: pointer; display: inline-flex; align-items: center; gap: 4px; flex: none; white-space: nowrap;
+}
+.dn-btn:hover:not([disabled]) { border-color: var(--accent); }
+.dn-btn.on { color: var(--accent); border-color: var(--accent); background: var(--accent-soft); }
+.dn-btn.primary { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
+.dn-btn.primary:hover:not([disabled]) { filter: brightness(1.08); }
+.dn-btn[disabled] { opacity: 0.45; cursor: default; }
+.dn-btn.xs { height: 20px; padding: 0 8px; font-size: 11.5px; border-radius: 4px; }
+.dn-grow { flex: 1; }
+/* The tab's top row: the filter takes the width, New sits at its right. */
+.dn-act.dn-top { flex-wrap: nowrap; }
+.dn-act.dn-top .dn-srch { flex: 1; min-width: 0; margin: 0; }
+.dn-chip {
+  height: 22px; padding: 0 8px; border-radius: 11px; border: 1px solid var(--border); background: var(--panel);
+  font-size: 11px; color: var(--muted); cursor: pointer; white-space: nowrap; flex: none;
+}
+.dn-chip:hover { border-color: var(--accent); color: var(--text); }
+.dn-chip.on { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
+.dn-srch {
+  display: flex; align-items: center; gap: 6px; height: 24px; margin: 0 8px 6px; padding: 0 6px;
+  border: 1px solid var(--border); border-radius: 5px; color: var(--muted); background: var(--panel);
+}
+.dn-srch:focus-within { border-color: var(--accent); }
+.dn-srch input { border: 0; outline: 0; background: transparent; font: inherit; font-size: 12px; color: var(--text); flex: 1; min-width: 0; padding: 0; }
+.dn-srch input:focus-visible { box-shadow: none; }
+.dn-srch .dn-x { border: 0; background: transparent; color: var(--muted); cursor: pointer; padding: 0; display: inline-grid; }
+
+/* list */
+.dn-list {
+  padding: 2px 4px 10px; border-top: 1px solid var(--border); outline: none; max-height: 62vh; overflow-y: auto;
+  container: dn-list / inline-size;
+}
+/* A narrow rail: the settings values start further left (VALUE_X_NARROW in ViewOptionsBlock.tsx). */
+.dn-sln { display: none; }
+@container dn-list (max-width: 331px) {
+  .dn-srow { --dn-vx: 110px; }
+  .dn-slw { display: none; }
+  .dn-sln { display: inline; }
+}
+.dn-sec {
+  position: relative; display: flex; align-items: center; gap: 4px; height: 24px; padding: 0 6px; margin-top: 4px;
+  font-size: 10.5px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); cursor: pointer; user-select: none;
+}
+.dn-sec:hover { color: var(--text); }
+.dn-sec.holds { color: var(--accent); }
+.dn-row {
+  position: relative; display: flex; align-items: center; gap: 6px; height: 24px; padding-right: 6px;
+  border-radius: 4px; cursor: pointer; user-select: none; white-space: nowrap;
+}
+.dn-row:hover { background: var(--panel-2); }
+.dn-row > .dn-ic { color: var(--muted); }
+.dn-row.sel { background: var(--accent-soft); }
+/* the open item: bold with an accent bar (UI-19) */
+.dn-row.on { font-weight: 600; background: var(--accent-soft); box-shadow: inset 3px 0 0 var(--accent); }
+/* the open item while another row is selected: bar and bold only, the selected row has the fill */
+.dn-row.on.away { background: transparent; }
+.dn-row.on.away:hover { background: var(--panel-2); }
+.dn-row.on > .dn-ic, .dn-row.on .dn-no, .dn-row.on .dn-tw { color: var(--accent); }
+/* shown in a tile that is not focused: a thin bar only; the focused tile's row keeps the full mark */
+.dn-row.on.shown { font-weight: inherit; background: transparent; box-shadow: inset 2px 0 0 var(--accent-soft); }
+.dn-row.on.shown:hover { background: var(--panel-2); }
+.dn-row.holds > .dn-ic { color: var(--accent); }
+/* the open item kept although a filter would hide it (UI-4 A) */
+.dn-row.outf .dn-name { font-style: italic; opacity: 0.7; }
+/* exception tone: a view in a folder with a view preset that does not follow it */
+.dn-row.xc:not(.on) .dn-name { color: var(--exc); }
+.dn-row.drop { background: var(--accent-soft); box-shadow: inset 0 0 0 1px var(--accent); }
+.dn-tw {
+  width: 14px; height: 16px; display: inline-grid; place-items: center; color: var(--muted); flex: none;
+  margin-right: -2px; border-radius: 3px;
+}
+.dn-tw:hover { background: var(--border); color: var(--text); }
+.dn-tw.leaf { visibility: hidden; }
+.dn-no { font-variant-numeric: tabular-nums; flex: none; min-width: 10px; }
+.dn-name { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.dn-datum { margin-left: auto; color: var(--muted); font-size: 11px; font-weight: 400; flex: 0 1 auto; min-width: 0; max-width: 50%; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dn-adot { width: 5px; height: 5px; border-radius: 50%; background: var(--accent); flex: none; display: inline-block; }
+/* S7: the linked view's row while the tiles' settings differ from it */
+.dn-wdot { width: 6px; height: 6px; border-radius: 50%; background: #c27803; flex: none; display: inline-block; }
+.dn-rename {
+  flex: 1; min-width: 0; height: 20px; border: 1px solid var(--accent); border-radius: 4px; padding: 0 6px;
+  font: inherit; font-size: 12px; font-weight: 400; outline: 0;
+}
+/* the ▸ chip on model rows that open an editing context */
+.dn-enter {
+  width: 18px; height: 18px; display: inline-grid; place-items: center; border: 1px solid var(--border); border-radius: 4px;
+  background: var(--panel); color: var(--muted); cursor: pointer; padding: 0; flex: none;
+}
+.dn-enter:hover { border-color: var(--accent); color: var(--accent); }
+/* options expander: hidden until hover, muted while the item carries options, accent while open.
+   Hidden by opacity, never visibility: a hidden button must still take the click that lands on
+   it (a click with no hover before it, from touch or a pen), or the row takes the first click. */
+.dn-optb {
+  width: 22px; height: 20px; display: inline-grid; place-items: center; border: 0; border-radius: 4px; background: transparent;
+  color: var(--muted); cursor: pointer; padding: 0; flex: none; margin-left: 2px; opacity: 0;
+}
+.dn-row:hover .dn-optb, .dn-row.sel .dn-optb, .dn-row.on .dn-optb, .dn-optb.on, .dn-optb:focus-visible { opacity: 1; }
+.dn-optb.set { color: #9aa1ad; }
+.dn-optb:hover { background: var(--panel-2); color: var(--text); }
+.dn-optb.on { color: var(--accent); background: var(--accent-soft); }
+.dn-empty { padding: 4px 6px; color: var(--muted); font-size: 12px; }
+.dn-hidden-line { display: flex; align-items: center; gap: 8px; padding: 8px 10px; color: var(--muted); font-size: 11.5px; }
+.dn-link { border: 0; background: transparent; color: var(--accent); font-size: 12px; cursor: pointer; padding: 0 2px; font-weight: 600; }
+
+/* branch lines: placed in the indent area, never take clicks */
+.dn-ln { position: absolute; width: 1px; box-sizing: border-box; border-left: 1px solid var(--line); pointer-events: none; }
+.dn-ln.lnv { top: 0; bottom: 0; }
+.dn-ln.lns { top: 20px; bottom: 0; }
+.dn-ln.lne { top: 0; height: 13px; border-bottom: 1px solid var(--line); border-bottom-left-radius: 4px; }
+
+/* options blocks under a view or folder row */
+.dn-opts { position: relative; background: var(--row-sub); }
+.dn-srow { position: relative; display: flex; align-items: center; gap: 6px; height: 24px; padding-right: 6px; }
+.dn-sl { flex: none; color: var(--muted); font-size: 12px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.dn-vc {
+  flex: 1; min-width: 0; max-width: 300px; display: flex; align-items: center; gap: 5px; height: 20px; padding: 0 4px 0 6px;
+  border: 1px solid transparent; border-radius: 4px; font-size: 12px; cursor: pointer; background: transparent; color: var(--text);
+  text-align: left;
+}
+.dn-vc:hover { border-color: var(--border); background: var(--panel); }
+.dn-vc.open { border-color: var(--accent); background: var(--panel); }
+.dn-vc.ro { cursor: default; color: var(--muted); }
+.dn-vin { cursor: text; max-width: 130px; font-family: inherit; }
+.dn-vin:focus { outline: none; border-color: var(--accent); background: var(--panel); }
+.dn-vin::placeholder { color: var(--muted); }
+.dn-vc.ro:hover { border-color: transparent; background: transparent; }
+.dn-vc > .dn-ic { color: var(--accent); }
+.dn-vt { flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dn-vt.nm { flex: none; max-width: 100%; }
+.dn-vt.mut { color: var(--muted); }
+.dn-vn { color: var(--muted); font-size: 11px; flex: 0 1 auto; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+/* An inheriting view's preset cell names the preset and its folder ("from
+   Working plans"). When both do not fit on one line the folder wraps onto a
+   second line instead of being cut, so both stay readable at the default
+   rail width; it ellipsizes only when it is wider than the whole cell. */
+.dn-vc:has(> .dn-vn) { flex-wrap: wrap; row-gap: 0; height: auto; min-height: 20px; padding-top: 1px; padding-bottom: 1px; }
+.dn-srow:has(.dn-vc > .dn-vn) { height: auto; min-height: 24px; }
+.dn-vc > .dn-vn { max-width: 100%; }
+.dn-use { margin-left: auto; color: var(--accent); font-size: 11.5px; white-space: nowrap; }
+.dn-cv { margin-left: auto; color: var(--muted); opacity: 0; display: inline-grid; flex: none; }
+.dn-vc:hover .dn-cv, .dn-vc.open .dn-cv { opacity: 1; }
+.dn-use + .dn-cv { margin-left: 0; opacity: 1; color: var(--accent); }
+.dn-pend {
+  display: flex; flex-direction: column; gap: 4px; margin: 2px 6px 4px; padding: 5px 4px 4px 8px;
+  background: var(--accent-soft); border-radius: 5px; font-size: 11.5px; color: #1d4ed8;
+}
+.dn-pend .pa { display: flex; justify-content: flex-end; gap: 4px; }
+
+/* popovers and menus: above the floating palettes (.float-palette, 60) so a
+   palette never covers a tile or navigator menu; the menu bar dropdowns (70)
+   and modal backdrops (200) stay above. */
+.dn-pop {
+  position: fixed; z-index: 65; min-width: 160px; max-height: 60vh; overflow: auto; background: var(--panel);
+  border: 1px solid var(--border); border-radius: 7px; box-shadow: 0 10px 28px rgba(16, 24, 40, 0.18); padding: 4px; font-size: 12.5px;
+}
+.dn-mi {
+  display: flex; align-items: center; gap: 6px; width: 100%; height: 26px; padding: 0 8px 0 4px; border: 0; border-radius: 5px;
+  background: transparent; color: var(--text); cursor: pointer; white-space: nowrap; font-size: 12.5px; text-align: left;
+}
+.dn-mi:hover:not([disabled]) { background: var(--panel-2); }
+.dn-mi.on { color: var(--accent); font-weight: 600; }
+.dn-mi.danger { color: var(--danger); }
+.dn-mi[disabled] { opacity: 0.45; cursor: default; }
+.dn-mi > .dn-ic { color: var(--muted); }
+.dn-mi .ck { width: 14px; display: inline-flex; flex: none; }
+.dn-mi .dn-name { flex: 1; }
+.dn-sep { height: 1px; background: var(--border); margin: 4px 2px; }
+.dn-pop-h { font-size: 10.5px; letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); padding: 6px 8px 2px; }
+.dn-confirm { padding: 6px 8px 4px; max-width: 280px; font-size: 12px; white-space: normal; line-height: 1.4; }
+.dn-confirm b { font-weight: 600; }
+.dn-confirm .pa { display: flex; justify-content: flex-end; gap: 6px; margin-top: 8px; }
+
+/* S4b: the style toggle (Tabs / Tree) and the Tree style's lens button */
+.dn-sty { display: inline-flex; gap: 2px; padding: 2px; background: var(--panel-2); border-radius: 6px; flex: none; }
+.dn-sty button {
+  width: 28px; height: 22px; padding: 0; border: 0; border-radius: 4px; background: transparent; color: var(--muted);
+  cursor: pointer; display: inline-grid; place-items: center;
+}
+.dn-sty button:hover { color: var(--text); }
+.dn-sty button.on { background: var(--panel); color: var(--accent); box-shadow: 0 1px 2px rgba(16, 24, 40, 0.1); }
+.dn-lens {
+  flex: 1; min-width: 0; height: 28px; display: flex; align-items: center; gap: 6px; padding: 0 8px;
+  border: 1px solid var(--border); border-radius: 6px; background: var(--panel); color: var(--text);
+  font-size: 12.5px; font-weight: 600; cursor: pointer;
+}
+.dn-lens .dn-name { flex: 1; text-align: left; }
+.dn-lens > .dn-ic { color: var(--muted); }
+.dn-lens:hover, .dn-lens.on { border-color: var(--accent); }
+.dn-act .dn-srch { flex: 1; margin: 0; min-width: 0; }
+.dn-btn.icon { width: 28px; padding: 0; justify-content: center; }
+
+/* Tree roots read apart from what they hold (K-34 refinement) */
+.dn-row.root { font-weight: 600; }
+.dn-row.root > .dn-ic { color: var(--text); }
+/* on a locked layer: listed, not selectable from here (UI-97) */
+.dn-row.lk .dn-name { color: var(--muted); }
+
+/* Purge ticks (Unused lens) */
+.dn-pk {
+  width: 13px; height: 13px; border: 1px solid #b9c0cc; border-radius: 3px; display: inline-grid; place-items: center;
+  flex: none; background: var(--panel); color: #fff; cursor: pointer;
+}
+.dn-pk.on { background: var(--accent); border-color: var(--accent); }
+.dn-pk:hover { border-color: var(--accent); }
+
+/* the eye column (Model lenses) */
+.dn-cell {
+  width: 22px; height: 20px; flex: none; display: inline-grid; place-items: center; margin-left: 2px; padding: 0;
+  border: 0; border-radius: 4px; background: transparent; color: var(--muted); position: relative;
+}
+.dn-cell.tg { cursor: pointer; }
+.dn-cell.tg:hover { background: var(--panel); box-shadow: inset 0 0 0 1px var(--border); }
+.dn-cell.on { color: var(--text); }
+.dn-cell.off { opacity: 0.35; }
+.dn-cell.mixed { opacity: 0.7; }
+.dn-cell.mixed::after {
+  content: ''; position: absolute; bottom: 2px; right: 3px; width: 4px; height: 4px; border-radius: 50%; background: currentColor;
+}
+/* Purge confirm: its own line inside the Unused toolbar row (round 9), so it covers neither the header nor the rows */
+.dn-purge { flex: 1 0 100%; display: flex; align-items: center; justify-content: flex-end; gap: 8px; min-height: 24px; font-size: 12px; }
+.dn-purge .dn-name { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.dn-purge .dn-empty-inline { color: var(--muted); }
+
+/* Properties rail rows whose select shows a long value (sheet template, sheet
+   group, line up with): label on its own line, the select takes the full rail
+   width, so neither is cut off in the 220 px rail. */
+.settings-field.rail-stack { flex-direction: column; align-items: stretch; gap: 2px; }
+.settings-field.rail-stack > select,
+.settings-field.rail-stack > input { flex: 0 0 auto; width: 100%; box-sizing: border-box; }
+/* Where an empty rail field's value comes from ("(from group)"), and the
+   working copy's changed dot before a label. */
+.settings-field .rail-from { font-size: 0.9em; opacity: 0.85; }
+.settings-field > span > .vt-wdot { margin-right: 4px; vertical-align: middle; }

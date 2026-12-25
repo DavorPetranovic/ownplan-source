@@ -1,0 +1,23 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "robust/coincident/overlapping-pieces~scale0.001",
+  "tier": "s",
+  "tags": ["robust","cat:coincident","probe:acceptsOverlappingPieces","app-shape","metamorphic:scale"],
+  "source": {"kind":"generator","model":"robust:polygon-boolean-2d","generator":"lab/robust/polygon-boolean-2d.ts","params":{"base":"robust/coincident/overlapping-pieces","transform":{"kind":"scale","s":0.001}}},
+  "expect": "ok",
+  "requires": ["acceptsOverlappingPieces"],
+  "truths": {"area":{"union":1.625,"intersection":0.625,"difference":0.875,"xor":1}},
+  "tolerance": {},
+  "knownDefect": {},
+  "metamorphic": {"base":"robust/coincident/overlapping-pieces","transform":{"kind":"scale","s":0.001}},
+  "input": {
+    "subject": [
+      {"outer":[[0,0],[1,0],[1,1],[0,1]],"holes":[]},
+      {"outer":[[0.5,0],[1.5,0],[1.5,1],[0.5,1]],"holes":[]}
+    ],
+    "clip": [
+      {"outer":[[0.25,0.25],[1.75,0.25],[1.75,0.75],[0.25,0.75]],"holes":[]}
+    ]
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "fixture": 1,
+  "port": "terrain-tin-cdt@1",
+  "id": "robust/near-zero/sliver-site~scale1000",
+  "tier": "s",
+  "tags": ["robust","cat:near-zero","exterior:drop","long-thin","metamorphic:scale"],
+  "source": {"kind":"generator","model":"robust:terrain-tin-cdt","generator":"lab/robust/terrain-tin-cdt.ts","params":{"base":"robust/near-zero/sliver-site","transform":{"kind":"scale","s":1000}}},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":100000000000},
+  "tolerance": {},
+  "knownDefect": {},
+  "metamorphic": {"base":"robust/near-zero/sliver-site","transform":{"kind":"scale","s":1000}},
+  "input": {
+    "points": [
+      [0,0],
+      [100000000,0],
+      [100000000,1000],
+      [0,1000],
+      [10000000,500],
+      [20000000,500],
+      [30000000,500],
+      [40000000,500],
+      [50000000,500],
+      [60000000,500],
+      [70000000,500],
+      [80000000,500],
+      [90000000,500]
+    ],
+    "edges": [
+      [0,1],
+      [1,2],
+      [2,3],
+      [3,0]
+    ],
+    "delaunay": true,
+    "exterior": "drop"
+  }
+}

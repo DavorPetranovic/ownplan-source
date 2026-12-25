@@ -1,0 +1,44 @@
+{
+  "fixture": 1,
+  "port": "terrain-tin-cdt@1",
+  "id": "robust/crossing/fuzz-region-pass-c0d7-0",
+  "tier": "s",
+  "tags": ["robust","cat:crossing","exterior:keep","app-path","invalid-input","probe:resolvesCrossings"],
+  "source": {"kind":"generator","model":"robust:terrain-tin-cdt","generator":"lab/robust/terrain-tin-cdt.ts","seed":49367,"params":{"index":6,"offset":[300000000,6250000000],"call":"region-pass 0"}},
+  "expect": "may-fail",
+  "requires": [],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {"cdt2d@1.0.0":"BUILD-LOG M3 F1: ok answer to crossing constraints with a constraint missing (the surface ignores a break-line)"},
+  "input": {
+    "points": [
+      [300006472.19221246,6250007918.813519],
+      [300018185.2165566,6250007115.887644],
+      [300014974.4395877,6250012318.981897],
+      [300017704.11146575,6250007661.257133],
+      [300017536.5462855,6250008167.063914],
+      [300016313.06275475,6250010149.730474],
+      [300014387.02132076,6250009835.233328],
+      [300013097.891666,6250007464.622921],
+      [300017443.5293918,6250007166.730176],
+      [300015915.41569686,6250010794.121269],
+      [300013926.22181433,6250011655.245209],
+      [300011668.72380537,6250008424.260558],
+      [300013787.84994996,6250007417.326395],
+      [300016096.2818709,6250007259.08377],
+      [300016759.379925,6250009426.469306]
+    ],
+    "edges": [
+      [3,4],
+      [5,6],
+      [6,7],
+      [8,3],
+      [9,10],
+      [10,11],
+      [11,12],
+      [13,14]
+    ],
+    "delaunay": true,
+    "exterior": "keep"
+  }
+}

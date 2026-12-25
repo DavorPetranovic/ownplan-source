@@ -1,0 +1,21 @@
+{
+  "fixture": 1,
+  "port": "polygon-boolean-2d@1",
+  "id": "real/stress-medium/wall-enclosure-unionPieces/36c7e565",
+  "tier": "s",
+  "tags": ["real","synthetic","callsite:src/core/wall/enclosure.ts#unionPieces","op:union"],
+  "source": {"kind":"model","model":"stress-medium","file":"scripts/examples/block-fixtures.ts","generator":"scripts/examples/block-fixtures.ts","seed":1,"site":"src/core/wall/enclosure.ts#unionPieces","op":"union"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "subject": [
+      {"outer":[[-9850,-13800],[-9750,-13800],[-9750,25750],[29750,25750],[29750,-13800],[29850,-13800],[29850,25850],[-9850,25850]],"holes":[]}
+    ],
+    "clip": [
+      {"outer":[[-9750,19900],[29750,19900],[29750,20100],[-9750,20100]],"holes":[]}
+    ]
+  }
+}

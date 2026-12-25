@@ -1,0 +1,18 @@
+{
+  "fixture": 1,
+  "port": "polygon-triangulation-2d@1",
+  "id": "harvest/harvest-revolve/mesh-revolve-revolveOutline/6962ca3c",
+  "tier": "s",
+  "tags": ["harvest","callsite:src/core/mesh/revolve.ts#revolveOutline"],
+  "source": {"kind":"harvest","model":"harvest:revolve","file":"tests/revolve.test.ts","site":"src/core/mesh/revolve.ts#revolveOutline"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "rings": [
+      [[100,100],[300,100],[300,300],[100,300]]
+    ]
+  }
+}

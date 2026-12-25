@@ -1,0 +1,19 @@
+{
+  "fixture": 1,
+  "port": "mesh-boolean-3d@1",
+  "id": "robust/survey/crossing-walls-union~survey-6.25e6",
+  "tier": "s",
+  "tags": ["robust","cat:survey","op:union","metamorphic:translate"],
+  "source": {"kind":"generator","model":"robust:mesh-boolean-3d","generator":"lab/robust/mesh-boolean-3d.ts","params":{"base":"robust/crossing/crossing-walls-union","copy":"survey-6.25e6"}},
+  "expect": "ok",
+  "requires": ["welds"],
+  "truths": {"volume":7080000000},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "target": {"positions":{"$f32":"AHySSCjDvkoAAAAAAHySSLjEvkoAAAAAAGqVSLjEvkoAAAAAAGqVSCjDvkoAAAAAAHySSCjDvkoAgDtFAGqVSCjDvkoAgDtFAGqVSLjEvkoAgDtFAHySSLjEvkoAgDtFAHySSCjDvkoAAAAAAGqVSCjDvkoAAAAAAGqVSCjDvkoAgDtFAHySSCjDvkoAgDtFAHySSLjEvkoAAAAAAHySSLjEvkoAgDtFAGqVSLjEvkoAgDtFAGqVSLjEvkoAAAAAAHySSCjDvkoAAAAAAHySSCjDvkoAgDtFAHySSLjEvkoAgDtFAHySSLjEvkoAAAAAAGqVSCjDvkoAAAAAAGqVSLjEvkoAAAAAAGqVSLjEvkoAgDtFAGqVSCjDvkoAgDtF"},"indices":{"$u32":"AAAAAAEAAAACAAAAAAAAAAIAAAADAAAABAAAAAUAAAAGAAAABAAAAAYAAAAHAAAACAAAAAkAAAAKAAAACAAAAAoAAAALAAAADAAAAA0AAAAOAAAADAAAAA4AAAAPAAAAEAAAABEAAAASAAAAEAAAABIAAAATAAAAFAAAABUAAAAWAAAAFAAAABYAAAAXAAAA"}},
+    "ops": [
+      {"op":"union","mesh":{"positions":{"$f32":"gOaTSCC8vkoAAAAAgOaTSADrvkoAAAAAgP+TSADrvkoAAAAAgP+TSCC8vkoAAAAAgOaTSCC8vkoAgDtFgP+TSCC8vkoAgDtFgP+TSADrvkoAgDtFgOaTSADrvkoAgDtFgOaTSCC8vkoAAAAAgP+TSCC8vkoAAAAAgP+TSCC8vkoAgDtFgOaTSCC8vkoAgDtFgOaTSADrvkoAAAAAgOaTSADrvkoAgDtFgP+TSADrvkoAgDtFgP+TSADrvkoAAAAAgOaTSCC8vkoAAAAAgOaTSCC8vkoAgDtFgOaTSADrvkoAgDtFgOaTSADrvkoAAAAAgP+TSCC8vkoAAAAAgP+TSADrvkoAAAAAgP+TSADrvkoAgDtFgP+TSCC8vkoAgDtF"},"indices":{"$u32":"AAAAAAEAAAACAAAAAAAAAAIAAAADAAAABAAAAAUAAAAGAAAABAAAAAYAAAAHAAAACAAAAAkAAAAKAAAACAAAAAoAAAALAAAADAAAAA0AAAAOAAAADAAAAA4AAAAPAAAAEAAAABEAAAASAAAAEAAAABIAAAATAAAAFAAAABUAAAAWAAAAFAAAABYAAAAXAAAA"}}}
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "version": 5,
+  "edges": {},
+  "profiles": {
+    "outer_profile": {
+      "id": "outer_profile",
+      "name": "Outer Wall Face",
+      "type": "closedProfile",
+      "edgeIds": []
+    },
+    "inner_profile": {
+      "id": "inner_profile",
+      "name": "Inner Wall Face",
+      "type": "closedProfile",
+      "edgeIds": []
+    }
+  },
+  "parameters": {
+    "param_ext_wall_thickness": {
+      "id": "param_ext_wall_thickness",
+      "name": "External Wall Thickness",
+      "value": 300,
+      "unit": "mm"
+    },
+    "param_wall_height": {
+      "id": "param_wall_height",
+      "name": "Ground Floor Wall Height",
+      "value": 3000,
+      "unit": "mm"
+    }
+  },
+  "links": {},
+  "extrusions": {
+    "extrusion_001": {
+      "id": "extrusion_001",
+      "name": "External Wall Volume",
+      "type": "extrudeRegion",
+      "outerProfileId": "outer_profile",
+      "holeProfileIds": [
+        "inner_profile"
+      ],
+      "height": 3000,
+      "heightParameterId": "param_wall_height"
+    }
+  },
+  "groups": {},
+  "layers": {},
+  "references": {},
+  "terrains": {}
+}

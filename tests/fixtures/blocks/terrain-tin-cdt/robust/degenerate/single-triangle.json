@@ -1,0 +1,27 @@
+{
+  "fixture": 1,
+  "port": "terrain-tin-cdt@1",
+  "id": "robust/degenerate/single-triangle",
+  "tier": "s",
+  "tags": ["robust","cat:degenerate","exterior:drop"],
+  "source": {"kind":"hand","model":"robust:terrain-tin-cdt","generator":"lab/robust/terrain-tin-cdt.ts"},
+  "expect": "ok",
+  "requires": [],
+  "truths": {"area":50000000,"triangles":1},
+  "tolerance": {},
+  "knownDefect": {},
+  "input": {
+    "points": [
+      [0,0],
+      [10000,0],
+      [5000,10000]
+    ],
+    "edges": [
+      [0,1],
+      [1,2],
+      [2,0]
+    ],
+    "delaunay": true,
+    "exterior": "drop"
+  }
+}
