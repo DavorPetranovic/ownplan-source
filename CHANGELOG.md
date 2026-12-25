@@ -2,12 +2,14 @@
 
 ## v0.1.0-alpha.1 · Early alpha
 
-Start with one edit. Change the pitch of a roof and watch its plan labels and 3D profile change together. The [quick start](README.md#run-locally) and [captioned walkthrough](docs/media/roof-pitch.mp4) show the same steps.
+[Explore Farnsworth House](https://app.ownplan.org/) in Ownplan. Walk up the terrace steps in 3D, then find them on the floor plan and in Section C. The [45-second walkthrough](docs/media/farnsworth-house.mp4) follows the house from the lawn to the living room and shows how the model appears on the drawing sheets.
+
+The hosted demo is view-only. To edit and save a project, [run Ownplan locally](README.md#run-locally) and open the separate house and survey included with the alpha.
 
 ### What's included
 
 - A local CAD and BIM editor with linked plans, 3D models, elevations, sections and drawing sheets.
-- A fictional [house and survey](examples/demo.json), plus built-in roof, stair and sheet examples.
+- A fictional [house and survey](examples/demo.json), plus stair and drawing sheet examples.
 - DXF, PDF and image references, PDF and SVG output, and optional [self-hosted storage](docs/hosting.md).
 - The version in **Help → About This Build**, including when you use the source ZIP.
 

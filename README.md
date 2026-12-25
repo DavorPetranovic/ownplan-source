@@ -2,9 +2,21 @@
 
 Ownplan is a browser-based CAD and BIM editor. Draw a plan, change a dimension and see the model update. Place plans, sections, elevations and schedules on sheets for printing.
 
-**Early alpha · v0.1.0-alpha.1** · [Watch a 22-second roof edit](docs/media/roof-pitch.mp4) · [Release notes](CHANGELOG.md) · [Report a bug](https://github.com/DavorPetranovic/ownplan-source/issues/new/choose)
+**Early alpha · v0.1.0-alpha.1** · [Explore the demo house](https://app.ownplan.org/) · [Watch the 45-second walkthrough](docs/media/farnsworth-house.mp4) · [Release notes](CHANGELOG.md) · [Report a bug](https://github.com/DavorPetranovic/ownplan-source/issues/new/choose)
 
-![A roof plan with pitch labels above the same L-shaped building in 3D](docs/media/roof-plan.jpg)
+[![Farnsworth House in Ownplan’s 3D editor, looking up the terrace steps towards the glass entrance](docs/media/farnsworth-terrace.jpg)](https://app.ownplan.org/)
+
+## Explore Farnsworth House
+
+[Open the live demo](https://app.ownplan.org/) in a desktop browser and choose **See the demo** if the welcome panel appears. You can explore the house without an account.
+
+1. In **Views → 3D**, open **Lower terrace to the steps**. Follow the two flights of steps from the lawn to the entrance.
+2. Switch to **Living area to the river** to look back out through the glass walls.
+3. In **Sheets**, open **A101 Plan** to trace the route from the terrace into the house. Open **A301 Sections** and look at **Section C** to see how the steps connect the two levels.
+
+![Sheet A301 in Ownplan showing three sections through Farnsworth House, with the terrace steps in Section C](docs/media/farnsworth-sections.jpg)
+
+The hosted house is view-only. The [local example](#open-the-local-example) is a separate, editable house and survey included with the source.
 
 Start with the examples or a copy of a project. Keep backups and check dimensions, drawings and exports independently. File formats and tools can change during the alpha.
 
@@ -23,19 +35,13 @@ npm run dev
 
 Keep the terminal open and use the URL Vite prints, usually [localhost:5173](http://localhost:5173/). Close the welcome panel if it appears. A fresh checkout starts empty. The editor works locally without an account, API keys or a plant library.
 
-### Change a roof in under a minute
+### Open the local example
 
-1. Append `?demo=roofplan` to the local URL, or [open the roof example on port 5173](http://localhost:5173/?demo=roofplan).
-2. Click the roof in the lower 3D view. In the left panel, change **Pitch** from **25°** to **45°** and press **Enter**.
-3. Check the new pitch labels in the plan and the higher ridge below. Try **Undo**, then **Redo**.
+1. Click **Load** and select [examples/demo.json](examples/demo.json) from the extracted folder.
+2. Switch between **Model** and **Reference** to compare the fictional house with its site survey.
+3. Make an edit, click **Save**, then reload the page to reopen your work.
 
-Use `?demo=stairs` for four stair layouts or `?demo=sheets` for a drawing sheet. These links create fresh examples whenever you reload. Remove the query string to reopen your latest local save.
-
-![Four stair configurations drawn in plan and shown in 3D](docs/media/stairs.jpg)
-
-## Try the example house
-
-Open the local URL without a query string. Click **Load** and select [examples/demo.json](examples/demo.json). Open the **Model** and **Reference** spaces to compare the fictional house and survey. Make an edit, click **Save**, then reload the page to check that it persists.
+For more examples, append `?demo=stairs` to the local URL for [four stair layouts](docs/media/stairs.jpg) or `?demo=sheets` for a drawing sheet. These examples start fresh on every reload. Remove the query string to reopen your latest local save.
 
 Local saves go into `dev-saves/`. The dev server restores the newest version and keeps earlier saves. Keep the server on your own machine. Its local file and save APIs have no account checks. Press **Ctrl+C** in the terminal to stop it.
 
