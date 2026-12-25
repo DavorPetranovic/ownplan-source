@@ -23,6 +23,8 @@ import { plantPacksPlugin } from './scripts/vegetation/packsPlugin';
 // server started from elsewhere would otherwise report the wrong checkout).
 const REPO_ROOT = fileURLToPath(new URL('.', import.meta.url));
 const git = (args: string): string => {
+  // An extracted source ZIP may sit inside another repository. Do not bundle that project's history.
+  if (!fs.existsSync(path.join(REPO_ROOT, '.git'))) return '';
   try {
     return execSync(`git ${args}`, {
       cwd: REPO_ROOT,
@@ -40,6 +42,7 @@ const buildInfo = (mode: string) => {
   const branch =
     process.env.WORKERS_CI_BRANCH ?? process.env.CF_PAGES_BRANCH ?? git('branch --show-current');
   return {
+    version: JSON.parse(fs.readFileSync(path.join(REPO_ROOT, 'package.json'), 'utf8')).version as string,
     sha,
     branch: branch || 'unknown',
     subject: git('log -1 --format="%s"'),

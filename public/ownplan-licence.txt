@@ -1,6 +1,6 @@
 Ownplan Source Available Licence 1.0
 
-Copyright (c) 2026 Ownplan contributors
+Copyright (c) 2026 Davor Petranovic and Ownplan contributors
 
 1. Scope
 
@@ -24,6 +24,9 @@ obtain a separate paid commercial licence before starting or continuing
 use. Either threshold alone is enough. This licence sets no price or
 royalty rate and grants no right to use the Software above the limits
 simply by offering payment.
+
+Davor Petranovic offers separate commercial licences for Ownplan.
+Contact hello@ownplan.org for pricing and terms.
 
 For work done as an employee or contractor for an organisation, apply the
 limits to that organisation's group. A personal account, a small office
@@ -51,8 +54,18 @@ copyright holder gives you worldwide, non-exclusive, royalty-free permission
 to use, run, copy, study and modify the Software, and to share original or
 modified copies under section 4. Commercial work is permitted within these
 limits. These conditions apply whether you run the Software locally or
-access it as a hosted application. A hosting provider and organisations
-using the hosted application must each qualify or have a separate licence.
+access it as a hosted application.
+
+Anyone operating or offering Ownplan as a service and each organisation
+using that service must independently qualify or hold a separate licence.
+An infrastructure provider may store, run, transmit and copy the Software
+solely on behalf of a qualifying or separately licensed customer without
+itself meeting section 2 or separately supplying source under section 4. This
+exception only covers general infrastructure such as computing, storage
+and network delivery. It does not cover offering or managing Ownplan as
+an application, or using the Software for the provider's own purposes.
+The customer remains responsible for compliance, including section 4
+when distributing the Software through the provider.
 
 4. Sharing the Software
 

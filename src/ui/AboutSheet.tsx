@@ -68,6 +68,10 @@ export const AboutSheet = () => {
         <div className="about-section">
           <div className="shortcuts-group-title">Running build</div>
           <div className="about-row">
+            <span className="about-key">Version</span>
+            <span className="about-val">{info.version}</span>
+          </div>
+          <div className="about-row">
             <span className="about-key">Commit</span>
             <span className="about-val">
               <kbd className="shortcuts-kbd">{info.sha}</kbd>

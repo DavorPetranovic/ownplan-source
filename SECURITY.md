@@ -2,7 +2,7 @@
 
 ## Report a vulnerability
 
-On the repository’s **Security** tab, choose **Report a vulnerability** to contact the maintainers privately. If the button is unavailable, open an issue asking for a private reporting channel. Leave technical details and attachments out of that issue.
+On the repository’s **Security** tab, choose **Report a vulnerability** to contact the maintainers privately. If the button is unavailable, email [hello@ownplan.org](mailto:hello@ownplan.org) with the subject **Ownplan security report** and a short description. Ask for a secure channel before sending sensitive details. Keep security reports out of public issues and pull requests.
 
 In the private report, include the commit, affected component, prerequisites, what you observed and the impact. Use a minimal example on your own installation. Remove real project data, passwords, API keys, session cookies and account identifiers. Please allow time to investigate before publishing details.
 

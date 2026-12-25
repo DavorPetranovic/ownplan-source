@@ -2,6 +2,8 @@
 
 /** Build identity injected by vite.config.ts `define` (Help ▸ About This Build…). */
 declare const __BUILD_INFO__: {
+  /** Also available in a source archive without a Git checkout. */
+  version: string;
   /** Short commit hash the bundle was built from ('unknown' outside a checkout). */
   sha: string;
   branch: string;

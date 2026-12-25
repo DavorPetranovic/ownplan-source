@@ -89,6 +89,8 @@ describe('2. Esc on a dialog is used up there', () => {
     try {
       const { container } = render(<AboutSheet />);
       act(() => { window.dispatchEvent(new Event(ABOUT_EVENT)); });
+      const pkg = JSON.parse(readFileSync(join(ROOT, 'package.json'), 'utf8'));
+      expect(screen.getByText(pkg.version)).toBeInTheDocument();
       expect(Array.from(container.querySelectorAll('a'), (a) => a.getAttribute('href'))).toEqual([
         '/ownplan-licence.txt', '/third-party-notices.txt', 'https://example.org/source.zip',
       ]);

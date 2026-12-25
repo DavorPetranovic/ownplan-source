@@ -36,4 +36,14 @@ The leak check inspects staged files and prints paths only. Review fixture conte
 
 Explain the user-visible effect, link related issues and list the checks you ran. Mention migration, performance or hosting effects. Include only material you have permission to share under the [project licence](LICENSE). Keep third-party attribution with any vendored work. Follow the [code of conduct](CODE_OF_CONDUCT.md).
 
-Authors retain copyright in their contributions. Before merging a contribution into a version offered under separate commercial terms, maintainers need permission from the relevant rights holders for that use. Identify any employer or third-party rights that need to be addressed.
+## Permission to include a contribution
+
+You keep copyright in your work. Ownplan offers a source-available edition and separate commercial licences. For code, documentation or artwork to be merged, each author or authorised rights holder must explicitly agree to both uses. Reporting a problem or suggesting a feature requires no grant.
+
+If you have authority to grant the rights, include the following statement in your pull request or in a comment on it. Confirm it against the final revision after material changes.
+
+> I have the right to submit my original contribution in this pull request. I license it under the Ownplan Source Available Licence 1.0. I also grant Davor Petranovic a worldwide, perpetual, irrevocable, non-exclusive, royalty-free copyright licence to use, reproduce, modify, distribute and sublicense this contribution as part of Ownplan and its derivatives, including under separate commercial terms.
+
+Identify any third-party material and its terms separately. If an employer or another person controls rights, obtain their permission first. Contact [hello@ownplan.org](mailto:hello@ownplan.org) privately for questions about authority. Keep contracts, addresses and signatures out of the public thread.
+
+Maintainers should verify grants from all relevant parties, record the pull request, revision and permission links, and review third-party terms before merging. Hold the change if authority is unclear. A checked box alone does not supply the grant.
