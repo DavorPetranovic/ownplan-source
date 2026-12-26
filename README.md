@@ -1,8 +1,12 @@
 # Ownplan · Alpha 1
 
-Ownplan is a browser-based CAD and BIM editor. Draw a plan, change a dimension and see the model update. Place plans, sections, elevations and schedules on sheets for printing.
+Ownplan is a source-available CAD and BIM editor that runs in your browser. Draw a plan, change a dimension and see the model update. Place plans, sections, elevations and schedules on sheets for printing.
 
 **Early alpha · v0.1.0-alpha.1** · [Explore the demo house](https://app.ownplan.org/) · [Watch the 45-second walkthrough](docs/media/farnsworth-house.mp4) · [Release notes](CHANGELOG.md) · [Report a bug](https://github.com/DavorPetranovic/ownplan-source/issues/new/choose)
+
+**Free for personal use and small and medium-sized businesses**\*
+
+\* Businesses and organisations qualify if their whole group has fewer than 100 staff and less than USD 10 million in gross revenue over the past 12 months. At either limit, a separate paid licence is required. [Licence terms](LICENSE) · [Questions](mailto:hello@ownplan.org)
 
 [![Farnsworth House in Ownplan’s 3D editor, looking up the terrace steps towards the glass entrance](docs/media/farnsworth-terrace.jpg)](https://app.ownplan.org/)
 
@@ -19,10 +23,6 @@ Ownplan is a browser-based CAD and BIM editor. Draw a plan, change a dimension a
 The hosted house is view-only. The [local example](#open-the-local-example) is a separate, editable house and survey included with the source.
 
 Start with the examples or a copy of a project. Keep backups and check dimensions, drawings and exports independently. File formats and tools can change during the alpha.
-
-**Ownplan is source-available.** Personal use is free. For business or organisational use, the whole group must have **less than USD 10 million in revenue and fewer than 100 staff** to qualify for free use. Reaching either limit requires a paid licence. [Read the terms](LICENSE) before using or distributing the software.
-
-**Contact us for commercial pricing** at [hello@ownplan.org](mailto:hello@ownplan.org).
 
 ## Run locally
 

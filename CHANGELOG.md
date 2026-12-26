@@ -23,4 +23,6 @@ Use sample geometry or copies of your work. Keep independent backups before tryi
 
 The most useful reports include the shortest steps to reproduce a drawing, display, save or export problem. Share invented geometry only. See [contributing](CONTRIBUTING.md) and [private security reporting](SECURITY.md).
 
-Ownplan is [source-available](LICENSE). Personal use is free. A business or organisation needs a paid licence when its group reaches either USD 10 million in gross revenue or 100 staff. Contact [hello@ownplan.org](mailto:hello@ownplan.org) for commercial pricing.
+**Free for personal use and small and medium-sized businesses**\*
+
+\* Businesses and organisations qualify if their whole group has fewer than 100 staff and less than USD 10 million in gross revenue over the past 12 months. At either limit, a separate paid licence is required. [Source-available licence](LICENSE) · [Questions](mailto:hello@ownplan.org)

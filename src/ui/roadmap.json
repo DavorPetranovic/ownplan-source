@@ -124,8 +124,8 @@
       "id": "OS-2",
       "lane": "open",
       "level": 2,
-      "title": "Choose a licence",
-      "body": "Ownplan is source-available. A group needs a paid licence at USD 10 million in revenue or 100 staff. Shared versions must include corresponding source under the same terms.",
+      "title": "Free use and licensing",
+      "body": "Personal use is free. Businesses and organisations qualify if their whole group has fewer than 100 staff and less than USD 10 million in gross revenue over the past 12 months. Shared versions must include the source and the same licence.",
       "start": "2026-12-01",
       "end": "2026-12-05",
       "status": "done",
@@ -160,22 +160,24 @@
       "lane": "open",
       "level": 3,
       "title": "Public CI",
-      "body": "Run read-only checks on GitHub-hosted runners. Verify the first run in the public repository.",
+      "body": "The public repository passed its build, tests and licence checks on GitHub-hosted runners.",
       "start": "2026-12-12",
       "end": "2026-12-12",
-      "status": "active",
-      "dependsOn": ["OS-1"]
+      "status": "done",
+      "dependsOn": ["OS-1"],
+      "doneOn": "2026-12-25"
     },
     {
       "id": "OS-6",
       "lane": "open",
       "level": 1,
-      "title": "Publish the source",
-      "body": "Publish the source repository under the Ownplan Source Available Licence after reviewing the terms and verifying the release build.",
+      "title": "Publish Alpha 1",
+      "body": "Ownplan Alpha 1 is available on GitHub under the Ownplan Source Available Licence.",
       "start": "2026-12-15",
       "end": "2026-12-15",
-      "status": "planned",
-      "dependsOn": ["OS-3", "OS-4", "OS-5"]
+      "status": "done",
+      "dependsOn": ["OS-3", "OS-4", "OS-5"],
+      "doneOn": "2026-12-25"
     },
     {
       "id": "TTS-REVIEW-1",

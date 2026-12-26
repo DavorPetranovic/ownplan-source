@@ -140,6 +140,10 @@ describe('the welcome window', () => {
     render(<WelcomeOverlay />);
     expect(button()).toBe('Start drawing');
     act(() => void beginOpening('demo'));
+    expect(screen.getByText('Free for personal use and small and medium-sized businesses*')).toBeTruthy();
+    const terms = screen.getByRole('link', { name: 'Licence terms' });
+    expect(terms.getAttribute('href')).toBe('https://github.com/DavorPetranovic/ownplan-source/blob/main/LICENSE');
+    expect(terms.parentElement?.textContent).toContain('fewer than 100 staff and less than USD 10 million in gross revenue over the past 12 months');
     expect(button()).toBe('See the demo');
     expect(screen.queryByText(/start drawing on the empty project/)).toBeNull();
     // What goes on behind it is told in it.
