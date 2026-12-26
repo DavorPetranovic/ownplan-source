@@ -31,9 +31,10 @@ import {
 import { N8AOPostPass } from 'n8ao';
 import type { Effects3D } from '@core/index';
 import type { Quality3D } from '@state/realLight';
+import type { PreviewMode } from './adaptiveScale';
 import { FirstFrames } from './firstFrames';
 import { programGateOf } from './programGate';
-import { drawnSize, MOVING_SCALE, renderScaleOf } from './renderScale';
+import { drawnSize, renderScaleOf } from './renderScale';
 import { finiteGlow } from './finiteGlow';
 import { SsrReflectPass } from './ssrReflectPass';
 import { useMovingScale } from './useMovingScale';
@@ -89,6 +90,7 @@ interface Composer3DProps {
   /** Realistic light is on. */
   daylight: boolean;
   quality: Quality3D;
+  preview: PreviewMode;
   /** Called with true once the composer draws the frame, false when it stops. */
   onLive: (live: boolean) => void;
 }
@@ -109,7 +111,7 @@ const sizeBuffers = (composer: EffectComposer, w: number, h: number): void => {
 /** Glow starts this far above white, measured after exposure. */
 const GLOW_FROM = 1.6;
 
-const Composer3D = ({ mode, bloom, daylight, quality, onLive }: Composer3DProps) => {
+const Composer3D = ({ mode, bloom, daylight, quality, preview, onLive }: Composer3DProps) => {
   const gl = useThree((s) => s.gl);
   const scene = useThree((s) => s.scene);
   const camera = useThree((s) => s.camera);
@@ -120,15 +122,16 @@ const Composer3D = ({ mode, bloom, daylight, quality, onLive }: Composer3DProps)
   const glows = bloom > 0;
   const both = useMemo<{ still: Built; moving: Built | null }>(() => {
     const build = (samples: number): Built => {
+      const simplify = preview === 'adaptive' && samples === 0;
       const composer = new EffectComposer(gl, { frameBufferType: THREE.HalfFloatType, multisampling: samples });
       composer.autoRenderToScreen = true;
       composer.addPass(new RenderPass(scene, camera));
       const ao = mode === 'off' ? null : new N8AOPostPass(scene, camera, 1, 1);
       if (ao) {
-        configureAo(ao, daylight, quality);
+        configureAo(ao, daylight, simplify ? 'laptop' : quality);
         composer.addPass(ao);
       }
-      const ssr = mode === 'ao-ssr' ? new SsrReflectPass(scene, camera) : null;
+      const ssr = mode === 'ao-ssr' && !simplify ? new SsrReflectPass(scene, camera) : null;
       if (ssr) composer.addPass(ssr);
       const tone = new ToneMappingEffect({ mode: toneModeOf(gl.toneMapping) });
       const glow = glows ? finiteGlow(new BloomEffect({ mipmapBlur: true, luminanceThreshold: GLOW_FROM, luminanceSmoothing: 0.2, radius: 0.7 })) : null;
@@ -137,8 +140,8 @@ const Composer3D = ({ mode, bloom, daylight, quality, onLive }: Composer3DProps)
       return { composer, ao, ssr, tone, glow };
     };
     // Two sets of buffers where a moving picture has fewer pixels: sizing one set anew takes half a second on a small machine.
-    return { still: build(SAMPLES), moving: MOVING_SCALE[quality] < 1 ? build(0) : null };
-  }, [gl, scene, camera, mode, glows, daylight, quality]);
+    return { still: build(SAMPLES), moving: preview !== 'full' ? build(0) : null };
+  }, [gl, scene, camera, mode, glows, daylight, quality, preview]);
 
   useEffect(() => {
     both.still.composer.setSize(size.width, size.height, false);
@@ -167,7 +170,7 @@ const Composer3D = ({ mode, bloom, daylight, quality, onLive }: Composer3DProps)
     };
   }, [both, mode, gl]);
 
-  useMovingScale(quality);
+  useMovingScale(quality, preview);
 
   // A picture for a sheet has no gate: it is drawn when everything is there.
   const first = useRef<FirstFrames | null>(null);

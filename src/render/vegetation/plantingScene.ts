@@ -13,7 +13,7 @@ import { bakeGrassField, FIELD_REACH_MM, type GrassField } from './engine/ground
 import { createGround, type Ground } from './engine/ground/ground';
 import { createGrassLod, createGrassLook, type GrassLod } from './engine/ground/look';
 import type { Polygon } from './engine/ground/polygon';
-import { renderScaleOf } from '../scene3d/renderScale';
+import { renderScaleOf, underPressure } from '../scene3d/renderScale';
 import { setLift } from './engine/materials/lift';
 import { PutAway } from './engine/putAway';
 import { ENGINE_FLAGS } from './engine/gpu/draw';
@@ -96,7 +96,7 @@ const SKIN_PAD = 2000;
 const same = <T>(a: readonly T[], b: readonly T[]): boolean => a.length === b.length && a.every((v, i) => v === b[i]);
 
 /**
- * Share of the short blades while the camera moves on a small machine; the rest
+ * Share of the short blades during navigation; the rest
  * stand wider, so a lawn keeps its cover. Tufts, seed heads and flowers all stay.
  */
 const MOVING_BLADES = 0.3;
@@ -462,11 +462,12 @@ export class PlantingScene {
   update(camera: THREE.PerspectiveCamera, light: LightState, timeS: number, daylight = true): boolean {
     setLift(daylight ? 1 : PLAIN_LIFT);
     const px = this.pictureHeight();
-    // Fewer pixels than the canvas has: the camera moves on a small machine (scene3d/renderScale.ts).
+    // Fewer pixels than the canvas has: the view is being manipulated (scene3d/renderScale.ts).
     const scale = renderScaleOf(this.renderer);
     const moving = scale < 1;
     this.engine.setViewQuality(this.still ? STILL_QUALITY : moving ? MOVING_QUALITY : null);
-    for (const d of this.areas.values()) d.grass?.setDensity(moving ? MOVING_BLADES : 1, 1 / scale);
+    const blades = underPressure(this.renderer) ? MOVING_BLADES * 0.5 : MOVING_BLADES;
+    for (const d of this.areas.values()) d.grass?.setDensity(moving ? blades : 1, 1 / scale);
     this.engine.update(camera, px, light, timeS);
     const recast = this.aimCasters(light);
     for (const d of this.areas.values()) d.grass?.update(camera, px, light, timeS);

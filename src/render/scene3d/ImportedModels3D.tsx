@@ -28,7 +28,7 @@
  * moves (throttled) and when a simplified level arrives from the worker.
  */
 
-import { useEffect, useLayoutEffect, useMemo, useReducer, useRef, useState } from 'react';
+import { useCallback, useEffect, useLayoutEffect, useMemo, useReducer, useRef, useState } from 'react';
 import * as THREE from 'three';
 import { useFrame, useThree, type ThreeEvent } from '@react-three/fiber';
 import { toCreasedNormals } from 'three/examples/jsm/utils/BufferGeometryUtils.js';
@@ -61,6 +61,7 @@ import { SolidMesh, buildEdgePoints, type SolidBody } from './SolidMesh';
 import { TINT_ORDER, tintMaterialProps } from './batchMaterials';
 import { TINT_USER_DATA } from './SolidBatchLayer';
 import { setGhostRaycast, useGhostOthers } from './ghostOthers';
+import { underPressure } from './renderScale';
 import { pageLodBudget, planLod, sharedImportedLod, type ImportedLodStore, type LodLevel, type LodPlan } from './importedLod';
 import { useTextureLease } from './useTextureLease';
 import { partFinish, partFinishKey, partMaps, type Emissive, type PartFinish } from './importedFinish';
@@ -162,11 +163,15 @@ if (import.meta.env.DEV && typeof window !== 'undefined')
  * placements change, when a simplified level arrives, and (throttled) when the
  * camera moves.
  */
-const useLodLevels = (placements: Placement[], selectedId: string | null): Map<string, LodLevel> | null => {
+const useLodLevels = (placements: Placement[], isSelected: (id: string) => boolean): Map<string, LodLevel> | null => {
   const lod = sharedImportedLod();
   const camera = useThree((s) => s.camera);
   const total = useMemo(() => placements.reduce((a, p) => a + p.tris, 0), [placements]);
   const over = total > LOD_BUDGET.full;
+  const gl = useThree((s) => s.gl);
+  // Only reprioritise imports already using LOD. Starting a simplification
+  // job for a smaller model on the first drag would slow that drag down.
+  const [reduced, setReduced] = useState(false);
   // Bumped when the camera moved (throttled) or a simplified level arrived: the plan runs again.
   const [tick, bump] = useReducer((x: number) => x + 1, 0);
   const last = useRef({ at: -Infinity, matrix: new THREE.Matrix4(), timer: 0 as ReturnType<typeof setTimeout> | 0, levels: null as Map<string, LodLevel> | null });
@@ -190,10 +195,10 @@ const useLodLevels = (placements: Placement[], selectedId: string | null): Map<s
           tris: x.tris,
           simpleTris: simple ? lod.simplifiedTris(x.parts) : null,
           dist: eye.distanceTo(new THREE.Vector3(...x.position)),
-          forceFull: x.id === selectedId,
+          forceFull: isSelected(x.id),
         };
       }),
-      LOD_BUDGET,
+      reduced ? { ...LOD_BUDGET, full: LOD_BUDGET.full / 2 } : LOD_BUDGET,
     );
     Object.assign(lodSeen, { total: p.total, full: p.full, simplified: p.simplified, box: p.box, plans: lodSeen.plans + 1 });
     // An equal plan keeps the old map, so the drawing below is not rebuilt.
@@ -201,12 +206,17 @@ const useLodLevels = (placements: Placement[], selectedId: string | null): Map<s
     return l.levels;
     // `tick` re-plans for a camera move or a simplified level.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [placements, selectedId, over, camera, lod, tick]);
+  }, [placements, isSelected, over, camera, lod, tick, reduced]);
   useEffect(() => lod.subscribe(bump), [lod]);
   useEffect(() => () => void (last.current.timer && clearTimeout(last.current.timer)), []);
   useFrame(() => {
     const l = last.current;
-    if (!over || !camera || l.matrix.equals(camera.matrixWorld)) return;
+    if (!over) return;
+    if (reduced !== underPressure(gl)) {
+      setReduced(!reduced);
+      return;
+    }
+    if (!camera || l.matrix.equals(camera.matrixWorld)) return;
     const wait = l.at + LOD_THROTTLE_MS - performance.now();
     if (wait <= 0) bump();
     else if (!l.timer)
@@ -486,7 +496,7 @@ export const ImportedModels3D = () => {
   const model = useStore((s) => s.model);
   const selectedId = useStore((s) => s.selectedImportedModelId);
   const multiSelection = useStore((s) => s.multiSelection);
-  const isSelected = (id: string): boolean => id === selectedId || isMultiSelected(multiSelection, 'importedModel', id);
+  const isSelected = useCallback((id: string): boolean => id === selectedId || isMultiSelected(multiSelection, 'importedModel', id), [selectedId, multiSelection]);
   // One click-time pick per model, stable across renders (the batched outline compares it).
   const [picks] = useState(() => new Map<string, () => PickCandidate | null>());
   const pickOf = (id: string) => {
@@ -530,7 +540,7 @@ export const ImportedModels3D = () => {
     }
     return out;
   }, [model, reno, hiddenLayerIds]);
-  const levels = useLodLevels(placements, selectedId);
+  const levels = useLodLevels(placements, isSelected);
 
   // One texture pass over everything this tile draws: the full-detail parts and the LOD classes.
   const { items, classes } = useMemo(() => {
@@ -560,7 +570,7 @@ export const ImportedModels3D = () => {
       const position: [number, number, number] = [im.position[0], im.position[1], baseZ];
       const rotation: [number, number, number] = [0, 0, im.rotation];
       const edgePoints = unionEdgePoints(importedOutlineMesh(model, im), smoothAngle3d);
-      const force = im.id === selectedId;
+      const force = isSelected(im.id);
       const parts = importedOrientedParts(model, im);
       // The union outline rides on one opaque part (a translucent part's faces sort late).
       const outlinePart = Math.max(0, parts.findIndex((p) => !isTranslucentPart(p)));
@@ -610,7 +620,7 @@ export const ImportedModels3D = () => {
     return { items, classes };
     // `texTick` re-runs the pass when a texture level this tile should draw changed or arrived.
     // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [model, reno, hiddenLayerIds, smoothAngle3d, levels, placements, selectedId, lease, texTick]);
+  }, [model, reno, hiddenLayerIds, smoothAngle3d, levels, placements, isSelected, lease, texTick]);
   useEffect(() => invalidate(), [items, classes, invalidate]);
 
   return (

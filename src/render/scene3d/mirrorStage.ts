@@ -37,7 +37,7 @@ import { WaterSight } from './waterSight';
 import { cropProjection, mirrorPixels, standBehind } from './mirrorCamera';
 import { MAX_MIRRORS, MirrorMaterials, WATER_OPACITY } from './mirrorMaterial';
 import { drawnRoughness, isCloth, type Finish } from './realGloss';
-import { drawnSize, renderScaleOf } from './renderScale';
+import { drawnSize, renderScaleOf, underPressure } from './renderScale';
 
 export interface MirrorQuality {
   /** Planes of glass mirrored at once (water has one of its own). */
@@ -300,8 +300,9 @@ export class MirrorStage {
     // Only where two waters want the one mirror does it count how much of each shows.
     const rivals = shown.filter((p) => p.kind === 'water').length > 1;
     const candidates = shown.length ? mirrorCandidates(shown, position, viewProjection, rivals ? (p, places, worth) => this.sight.share(p.id, places, worth) : undefined) : [];
-    const glass = this.glass.slice(0, this.quality.glass);
-    if (this.quality.glass < 2) Object.assign(this.glass[1], emptySlot());
+    const limit = underPressure(gl) ? Math.min(1, this.quality.glass) : this.quality.glass;
+    const glass = this.glass.slice(0, limit);
+    if (limit < 2) Object.assign(this.glass[1], emptySlot());
     const glassBusy = stepSlots(glass, candidates.filter((c) => c.plane.kind === 'glass'), dt);
     const waters = candidates.filter((c) => c.plane.kind === 'water');
     // Water that went behind a wall keeps its mirror, undrawn, until another wants it: it comes out again as it went in.

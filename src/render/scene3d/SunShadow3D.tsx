@@ -23,7 +23,7 @@ import { LAMP_REACH_OF, createLampLight } from './lampLight';
 import { installLampLights, lampKneeAt } from './lampShader';
 import { lightUnderway } from './lightUnderway';
 import { programGateOf } from './programGate';
-import { MotionWatch } from './renderScale';
+import { MotionWatch, underPressure } from './renderScale';
 import { RoomLight, lookKey, roomExposure, roomRows, type RoomStats, type RoomSun } from './roomLight';
 import { createSkyOpen } from './skyOpen';
 import { eyeUpClose, farEyeNear, isFarEye } from './farEye';
@@ -355,6 +355,8 @@ export const SunShadow3D = ({ shadows, quality, exposure, studio, rooms: lit, on
     const whole = wholeBall(scan.all);
     const ball = viewBall(eyeUpClose(cam, target), target, scan.built, whole);
     const place = (light: THREE.DirectionalLight, b: ShadowBall, which: 'near' | 'far') => {
+      // Keep the last complete map. Its key stays dirty until the settled frame.
+      if (underPressure(gl) && drawn.current[which] && light.shadow.map) return;
       const fit = fitSun(dir, b, light.shadow.mapSize.x, scan.all);
       const key = `${scan.key}|${light.shadow.mapSize.x}|${fitKey(fit)}`;
       if (key === drawn.current[which]) return;
