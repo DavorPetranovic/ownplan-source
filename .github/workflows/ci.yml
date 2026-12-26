@@ -54,14 +54,8 @@ jobs:
         if: steps.scope.outputs.docs != 'true'
       - run: npm run typecheck
         if: steps.scope.outputs.docs != 'true'
-      # Measure the glass edit time without other test workers competing for CPU.
-      # Both invocations are required, with the same assertions and time limits.
-      - name: Run the rendering benchmark and remaining tests
+      - run: npm test
         if: steps.scope.outputs.docs != 'true'
-        run: |
-          measured=tests/mirrorSheets.test.ts
-          npm test -- "$measured"
-          npm test -- --exclude "$measured"
       - run: npm run build
         if: steps.scope.outputs.docs != 'true'
       - run: npm run notices:check
