@@ -177,26 +177,44 @@ describe('single sheets and closed panes', () => {
     expect([...sheetVertices(at, two.index, null, undefined, { start: 0, count: 6 })]).toEqual([1, 1, 1, 1, 0, 0, 0, 0]);
   });
 
-  it('cost little however many open bodies there are, and an edit costs one of them', { retry: 3 }, () => {
+  // The same workload runs in CI and in the opt-in, single-worker timing check.
+  const benchmark = process.env.OWNPLAN_BENCHMARK === '1';
+
+  it('reuses the other 299 results after editing one element of a glass batch', () => {
     const many = Array.from({ length: 300 }, (_, i) => bowl(45, [(i % 20) * 120, Math.floor(i / 20) * 120, 0], 24, 12));
     const g = mergeGeometries(many).toNonIndexed();
     const position = g.getAttribute('position') as THREE.BufferAttribute;
     const own = position.count / many.length;
     const slots = new THREE.BufferAttribute(new Float32Array(position.count).map((_, i) => Math.floor(i / own)), 1);
-    const time = (run: () => Float32Array) => {
+    const time = (batch: THREE.BufferAttribute | null, misses?: number) => {
+      const work = { elements: 0, cacheMisses: 0, translations: 0 };
       const t0 = performance.now();
-      expect(Math.min(...[0, 1, 2].map((k) => run()[k * own]))).toBe(1);
-      return performance.now() - t0;
+      const result = sheetVertices(position, null, batch, undefined, undefined, work);
+      const ms = performance.now() - t0;
+      expect(result.every((v) => v === 1)).toBe(true);
+      if (misses !== undefined) expect(work).toMatchObject({ elements: 300, cacheMisses: misses });
+      return ms;
     };
-    // The search in pairs took two minutes for these; a busy PC gets a wide margin.
-    expect(time(() => sheetVertices(position, null))).toBeLessThan(15000);
-    const first = time(() => sheetVertices(position, null, slots));
-    expect(first).toBeLessThan(15000);
-    for (let i = 0; i < own; i++) position.setZ(i, position.getZ(i) + 10);
-    expect(time(() => sheetVertices(position, null, slots))).toBeLessThan(Math.max(50, first / 2));
+    const initial = time(null);
+    const first = time(slots);
+    const edit = () => {
+      for (let i = 0; i < own; i++) position.setZ(i, position.getZ(i) + 10);
+      return time(slots, 1);
+    };
+    const changed = edit();
+    // A repeated read should have zero misses. Preserve the original three-call budget.
+    const repeated = [time(slots, 0), time(slots, 0)];
+    if (benchmark) {
+      const times = [changed, ...Array.from({ length: 29 }, edit)].sort((a, b) => a - b);
+      const threeCalls = changed + repeated[0] + repeated[1];
+      console.info('Glass batch (ms)', { initial, first, threeCalls, median: times[14], p95: times[28] });
+      expect(initial).toBeLessThan(15000);
+      expect(first).toBeLessThan(15000);
+      expect(threeCalls).toBeLessThan(Math.max(50, first / 2));
+    }
   });
 
-  it('cost per pane no more for many panes of two loose faces in one plane than for few', { retry: 3 }, () => {
+  it('recognises 4,000 translated double panes and rechecks a deformed pane', () => {
     const facade = (count: number) => {
       const parts = Array.from({ length: count }, (_, i) => {
         const [x, z] = [(i % 100) * 1250, Math.floor(i / 100) * 1250];
@@ -219,23 +237,62 @@ describe('single sheets and closed panes', () => {
       });
       return Math.min(...runs);
     };
-    time(500);
-    const few = time(500);
-    // Eight times the panes: 64 times as long when every pane is held against every other, 8 when not.
-    const many = time(4000);
-    expect(many).toBeLessThan(20 * few);
+    if (benchmark) time(500);
+    const few = benchmark ? time(500) : 0;
+    const many = benchmark ? time(4000) : 0;
     // Dragged along they are known again, as long as nothing in them changes.
     const p = facade(4000);
     sheetVertices(p, null);
     const steps = [1, 2, 3].map(() => {
       for (let i = 0; i < p.count; i++) p.setXYZ(i, p.getX(i) + 333.3, p.getY(i) - 71.7, p.getZ(i));
+      const work = { elements: 0, cacheMisses: 0, translations: 0 };
       const t0 = performance.now();
-      expect(Math.max(...sheetVertices(p, null).subarray(0, 100))).toBe(0);
-      return performance.now() - t0;
+      const result = sheetVertices(p, null, null, undefined, undefined, work);
+      const ms = performance.now() - t0;
+      expect(work.translations).toBe(1);
+      expect(result.every((v) => v === 0)).toBe(true);
+      return ms;
     });
-    expect(Math.min(...steps)).toBeLessThan(many / 2);
+    if (benchmark) {
+      console.info('Double panes (ms)', { few, many, steps });
+      expect(many).toBeLessThan(20 * few);
+      expect(Math.min(...steps)).toBeLessThan(many / 2);
+    }
     for (let i = 0; i < 6; i++) p.setY(i, p.getY(i) + 900);
     expect([...sheetVertices(p, null).subarray(0, 18)]).toEqual([1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 0, 0, 0, 0, 0, 0]);
+  });
+
+  it('respects offset arrays, partial draw ranges, empty ranges and interleaved attributes', () => {
+    const plane = sheet(2000, 2000, [0, 0, 0]).toNonIndexed().getAttribute('position');
+    const store = new Float32Array(50);
+    store.set(plane.array, 12);
+    const p = new THREE.BufferAttribute(store.subarray(3, 30), 3);
+    expect([...sheetVertices(p, null, null, undefined, { start: 3, count: 6 })]).toEqual([0, 0, 0, 1, 1, 1, 1, 1, 1]);
+    expect(sheetVertices(p, null, null, undefined, { start: 9, count: 0 }).some(Boolean)).toBe(false);
+    const data = new THREE.InterleavedBuffer(new Float32Array(6 * 4), 4);
+    const attr = new THREE.InterleavedBufferAttribute(data, 3, 1);
+    for (let i = 0; i < 6; i++) attr.setXYZ(i, plane.getX(i), plane.getY(i), plane.getZ(i));
+    expect([...sheetVertices(attr, null)]).toEqual([1, 1, 1, 1, 1, 1]);
+  });
+
+  it('rechecks changed slot assignments and same-size replacement positions', () => {
+    const g = mergeGeometries([sheet(1000, 1000, [0, 0, 0]), sheet(1000, 1000, [0, 8, 0], Math.PI)]).toNonIndexed();
+    const slots = new THREE.BufferAttribute(new Float32Array(12), 1);
+    const mesh = new THREE.Mesh(g.setAttribute('batchSlot', slots));
+    const check = (value: number) => {
+      markSheets(mesh);
+      expect(g.getAttribute(SHEET_ATTRIBUTE).array.every((v) => v === value)).toBe(true);
+    };
+    check(0);
+    slots.array.fill(1, 6);
+    slots.needsUpdate = true;
+    check(1);
+    g.deleteAttribute('batchSlot');
+    check(0);
+    const p = g.getAttribute('position').clone();
+    for (let i = 0; i < 6; i++) p.setY(i, 900);
+    g.setAttribute('position', p);
+    check(1);
   });
 
   it('write the answer once, and again when the faces change', () => {

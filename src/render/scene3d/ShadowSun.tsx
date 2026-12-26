@@ -24,6 +24,7 @@ import * as THREE from 'three';
 import { useDisplayPrefs } from '@state/displayPrefs';
 import { PLAIN_SUN } from '@state/sunLight';
 import { useStore } from '@state/store';
+import { underPressure } from './renderScale';
 import { sceneMeshBox } from './sceneBox';
 import { DEFAULT_SHADOW_BUDGET, ShadowBudgetMonitor, meterShadowPass, type ShadowSample } from './shadowBudget';
 
@@ -72,6 +73,8 @@ export const ShadowSun = ({ castShadow, intensity = 1.1 }: { castShadow: boolean
   useFrame(({ scene }) => {
     const light = lightRef.current;
     if (!light) return;
+    light.shadow.autoUpdate = !(castShadow && underPressure(gl) && light.shadow.map);
+    if (!light.shadow.autoUpdate) return;
     if (!castShadow) {
       // Without a shadow the light's place does not show: a directional light
       // shades by its direction alone, which is SUN_DIR wherever the scene

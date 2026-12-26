@@ -6,27 +6,50 @@
 import { useEffect, useMemo } from 'react';
 import { useFrame, useThree } from '@react-three/fiber';
 import type { Quality3D } from '@state/realLight';
-import { MotionWatch, MOVING_SCALE, SETTLE_MS, setRenderScale } from './renderScale';
+import { useStore } from '@state/store';
+import { AdaptiveScale, type PreviewMode } from './adaptiveScale';
+import { MotionWatch, MOVING_SCALE, SETTLE_MS, renderScaleOf, setRenderScale } from './renderScale';
 
-export const useMovingScale = (quality: Quality3D): void => {
+export const useMovingScale = (quality: Quality3D, preview: PreviewMode): void => {
+  const adaptive = preview === 'adaptive';
   const gl = useThree((s) => s.gl);
   const invalidate = useThree((s) => s.invalidate);
-  const motion = useMemo(() => ({ watch: new MotionWatch(), timer: 0 }), []);
+  const motion = useMemo(() => ({
+    watch: new MotionWatch(), controller: new AdaptiveScale(quality),
+    model: useStore.getState().model, timer: 0, frame: 0,
+  }), [gl, quality, preview]);
   useFrame(({ camera }) => {
     const share = MOVING_SCALE[quality];
-    if (share === 1) {
+    if (preview === 'full') {
       setRenderScale(gl, 1);
       return;
     }
     camera.updateMatrixWorld();
-    const moving = motion.watch.moving(camera, performance.now());
-    setRenderScale(gl, moving ? share : 1);
+    const now = performance.now();
+    const model = useStore.getState().model;
+    const moving = motion.watch.moving(camera, now, adaptive && model !== motion.model);
+    motion.model = model;
     window.clearTimeout(motion.timer);
-    if (moving) motion.timer = window.setTimeout(invalidate, SETTLE_MS + 10);
+    if (!moving) {
+      motion.controller.rest();
+      setRenderScale(gl, 1);
+      return;
+    }
+    setRenderScale(gl, adaptive ? motion.controller.scale : share, adaptive);
+    // A demand canvas may go idle after this frame. Sample the next browser
+    // tick independently of how soon the next pointer event arrives.
+    if (adaptive && !motion.frame) {
+      motion.frame = requestAnimationFrame(() => {
+        motion.frame = 0;
+        if (!document.hidden && renderScaleOf(gl) < 1) motion.controller.sample(performance.now() - now);
+      });
+    }
+    motion.timer = window.setTimeout(invalidate, SETTLE_MS + 10);
   }, -0.5);
   useEffect(
     () => () => {
       window.clearTimeout(motion.timer);
+      cancelAnimationFrame(motion.frame);
       setRenderScale(gl, 1);
     },
     [gl, motion],

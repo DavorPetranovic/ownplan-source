@@ -1,7 +1,7 @@
 /**
  * Share of a 3D canvas' pixels, along each side, that the picture is drawn with
- * before it is spread over the whole canvas. Laptop quality draws fewer while the
- * camera moves and all of them at rest; every frame is complete either way.
+ * before it is spread over the whole canvas. Automatic adapts during navigation and edits.
+ * Laptop uses a fixed reduction. All profiles use every pixel at rest.
  *
  * The canvas itself keeps its size, so nothing blinks when the share changes.
  * Whoever makes targets or chooses detail by pixels asks here for the size that
@@ -15,10 +15,16 @@ export const MOVING_SCALE: Record<Quality3D, number> = { high: 1, laptop: 0.55 }
 
 const scales = new WeakMap<THREE.WebGLRenderer, number>();
 const size = new THREE.Vector2();
+const reducedDetail = new WeakSet<THREE.WebGLRenderer>();
+
+/** Reuse shadows and simplify distant objects only on constrained Automatic frames. */
+export const underPressure = (gl: THREE.WebGLRenderer): boolean => reducedDetail.has(gl);
 
 export const renderScaleOf = (gl: THREE.WebGLRenderer): number => scales.get(gl) ?? 1;
 
-export const setRenderScale = (gl: THREE.WebGLRenderer, scale: number): void => {
+export const setRenderScale = (gl: THREE.WebGLRenderer, scale: number, adaptive = false): void => {
+  if (adaptive && scale <= 0.68) reducedDetail.add(gl);
+  else reducedDetail.delete(gl);
   if (scale === 1) scales.delete(gl);
   else scales.set(gl, scale);
 };
@@ -50,7 +56,8 @@ export class MotionWatch {
   private last = -Infinity;
 
   /** True from the first frame that shows another view until `SETTLE_MS` after the last one. */
-  moving(camera: THREE.Camera, now: number): boolean {
+  moving(camera: THREE.Camera, now: number, editing = false): boolean {
+    if (editing) this.last = now;
     if (differs(this.view, camera.matrixWorld) || differs(this.projection, camera.projectionMatrix)) {
       // The first picture of a canvas is a still one.
       if (this.known) this.last = now;

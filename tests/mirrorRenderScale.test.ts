@@ -19,7 +19,7 @@ describe('pixels of a moving picture', () => {
     expect(drawnSize(a).toArray()).toEqual([1, 1]);
   });
 
-  it('are fewer on a laptop only', () => {
+  it('keep the fixed High and Laptop overrides', () => {
     expect(MOVING_SCALE.high).toBe(1);
     expect(MOVING_SCALE.laptop).toBeLessThan(1);
   });

@@ -505,14 +505,22 @@ const SAME_WAY = 0.1;
 /** Large elements judged last, the latest at the end. */
 const large: { p: Float32Array; answer: Answer }[] = [];
 
+/** Optional diagnostic counts for a batch edit. */
+export interface SheetWork {
+  elements: number;
+  cacheMisses: number;
+  translations: number;
+}
+
 /** `judge`, but for a large element that went somewhere else as it was the answer of before: a drag asks at every step. */
-const judgeMoved = (p: Corners): Answer => {
+const judgeMoved = (p: Corners, work?: SheetWork): Answer => {
   if (p.length < 9 * LARGE) return judge(p);
   const old = large.findIndex((l) => {
     if (l.p.length !== p.length) return false;
     for (let i = 3; i < p.length; i++) if (Math.abs(p[i] - l.p[i] - (p[i % 3] - l.p[i % 3])) > SAME_WAY) return false;
     return true;
   });
+  if (work && old >= 0) work.translations++;
   // The corners first seen stay: from step to step small errors would add up.
   const entry = old < 0 ? { p: new Float32Array(p), answer: judge(p) } : large.splice(old, 1)[0];
   large.push(entry);
@@ -530,41 +538,68 @@ const words = new Int32Array(bits.buffer);
  * is room for.
  */
 export const sheetVertices = (
-  position: THREE.BufferAttribute,
+  position: THREE.BufferAttribute | THREE.InterleavedBufferAttribute,
   index: THREE.BufferAttribute | null,
-  elementOf: THREE.BufferAttribute | null = null,
+  elementOf: THREE.BufferAttribute | THREE.InterleavedBufferAttribute | null = null,
   world?: THREE.Matrix4,
   range: { start: number; count: number } = { start: 0, count: Infinity },
+  work?: SheetWork,
 ): Float32Array => {
   const out = new Float32Array(position.count);
   const triangles = Math.floor(Math.min((index ? index.count : position.count) - range.start, range.count) / 3);
+  if (triangles <= 0) return out;
   const vertex = (i: number): number => (index ? index.getX(range.start + i) : range.start + i);
   // Moved, glass stays what it is.
   const form = world ? Array.from(world.elements.slice(0, 11), (v) => v.toPrecision(6)).join() : '';
 
+  // Non-indexed batches usually store one element's triangles together.
+  // Their Float32 position words can be read directly in drawing order.
+  const array = position.array;
+  const packed = !index && position.itemSize === 3 && !position.normalized &&
+    array instanceof Float32Array && position.getX === THREE.BufferAttribute.prototype.getX &&
+    position.getY === THREE.BufferAttribute.prototype.getY && position.getZ === THREE.BufferAttribute.prototype.getZ
+    ? new Int32Array(array.buffer, array.byteOffset, array.length) : null;
   const judged = (count: number, triangle: (i: number) => number): void => {
     let a = SEED_A;
     let b = SEED_B;
-    for (let t = 0; t < count; t++) {
-      for (let k = 0; k < 3; k++) {
-        const v = vertex(3 * triangle(t) + k);
-        bits[0] = position.getX(v);
-        bits[1] = position.getY(v);
-        bits[2] = position.getZ(v);
-        a = stirA(stirA(stirA(a, words[0]), words[1]), words[2]);
-        b = stirB(stirB(stirB(b, words[0]), words[1]), words[2]);
+    // Both callers supply increasing triangle indices, so the ends identify an uninterrupted run.
+    if (work) work.elements++;
+    const first = triangle(0);
+    const contiguous = triangle(count - 1) === first + count - 1;
+    const begin = range.start + 3 * first;
+    if (packed && contiguous) {
+      const end = 3 * begin + 9 * count;
+      for (let i = 3 * begin; i < end; i++) {
+        a = stirA(a, packed[i]);
+        b = stirB(b, packed[i]);
+      }
+    } else {
+      for (let t = 0; t < count; t++) {
+        for (let k = 0; k < 3; k++) {
+          const v = vertex(3 * triangle(t) + k);
+          bits[0] = position.getX(v);
+          bits[1] = position.getY(v);
+          bits[2] = position.getZ(v);
+          a = stirA(stirA(stirA(a, words[0]), words[1]), words[2]);
+          b = stirB(stirB(stirB(b, words[0]), words[1]), words[2]);
+        }
       }
     }
     const answer = answerFor(`${count}|${a}|${b}|${form}`, () => {
+      if (work) work.cacheMisses++;
       const p = new Float64Array(9 * count);
       for (let i = 0; i < 3 * count; i++) {
         corner.fromBufferAttribute(position, vertex(3 * triangle(Math.floor(i / 3)) + (i % 3)));
         if (world) corner.applyMatrix4(world);
         corner.toArray(p, 3 * i);
       }
-      return judgeMoved(p);
+      return judgeMoved(p, work);
     });
     if (answer === 0) return;
+    if (answer === 1 && !index && contiguous) {
+      out.fill(1, begin, begin + 3 * count);
+      return;
+    }
     for (let t = 0; t < count; t++) if (answer === 1 || answer[t]) for (let k = 0; k < 3; k++) out[vertex(3 * triangle(t) + k)] = 1;
   };
 
@@ -583,17 +618,25 @@ export const sheetVertices = (
   return out;
 };
 
-const marked = new WeakMap<THREE.BufferGeometry, string>();
+type Attribute = THREE.BufferAttribute | THREE.InterleavedBufferAttribute;
+const revision = (a?: Attribute): number => !a ? -1 : 'data' in a ? a.data.version : a.version;
+const marked = new WeakMap<THREE.BufferGeometry, {
+  key: string;
+  position: Attribute;
+  index: THREE.BufferAttribute | null;
+  slots?: Attribute;
+}>();
 
 /** Writes the answer on the geometry of `mesh`, anew only when its faces have changed. */
 export const markSheets = (mesh: THREE.Mesh): void => {
   const g = mesh.geometry;
-  const position = g.getAttribute('position') as THREE.BufferAttribute | undefined;
+  const position = g.getAttribute('position');
   if (!position) return;
-  const key = `${position.count}|${position.version}|${g.index?.version ?? ''}|${g.drawRange.start}|${g.drawRange.count}`;
-  if (marked.get(g) === key) return;
-  marked.set(g, key);
-  const slots = g.getAttribute('batchSlot') as THREE.BufferAttribute | undefined;
+  const slots = g.getAttribute('batchSlot');
+  const key = `${position.count}|${revision(position)}|${g.index?.version ?? ''}|${revision(slots)}|${g.drawRange.start}|${g.drawRange.count}`;
+  const last = marked.get(g);
+  if (last?.key === key && last.position === position && last.index === g.index && last.slots === slots && g.hasAttribute(SHEET_ATTRIBUTE)) return;
+  marked.set(g, { key, position, index: g.index, slots });
   const sheets = sheetVertices(position, g.index, slots ?? null, mesh.matrixWorld, g.drawRange);
   const was = g.getAttribute(SHEET_ATTRIBUTE) as THREE.BufferAttribute | undefined;
   if (was?.count !== sheets.length) {

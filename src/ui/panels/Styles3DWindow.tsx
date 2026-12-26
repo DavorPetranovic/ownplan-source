@@ -225,9 +225,9 @@ export const Styles3DWindow = ({ onClose }: { onClose: () => void }) => {
 
           {!preset && (
             <label className="settings-field">
-              <span title="How much this computer draws in realistic views, whatever their style asks for">Quality</span>
+              <span title="Automatic adjusts detail while you navigate or edit. Pause to see full resolution.">Quality</span>
               <select value={quality} onChange={(e) => setQuality(e.target.value as QualityChoice3D)}>
-                <option value="auto">Automatic ({qualityOfGpu(gpu) === 'high' ? 'High' : 'Laptop'})</option>
+                <option value="auto">Automatic ({qualityOfGpu(gpu) === 'high' ? 'High' : 'Laptop'} at rest)</option>
                 <option value="high">High</option>
                 <option value="laptop">Laptop</option>
               </select>

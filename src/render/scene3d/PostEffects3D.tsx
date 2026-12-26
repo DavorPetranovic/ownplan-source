@@ -14,13 +14,13 @@
  */
 import { Suspense, lazy, useEffect, useState, type ReactNode } from 'react';
 import { useThree } from '@react-three/fiber';
-import { useQuality3d } from '@state/realLight';
+import { useLight3dPrefs, useQuality3d } from '@state/realLight';
 import { usePlantsStand } from '../vegetation/pictured';
 import { ChunkBoundary } from './ChunkBoundary';
 import { EarlyFrames3D } from './EarlyFrames3D';
 import { useLight3d } from './Light3D';
 import { MovingPicture3D } from './MovingPicture3D';
-import { MOVING_SCALE } from './renderScale';
+import { previewMode } from './adaptiveScale';
 
 const EffectsComposer3D = lazy(() => import('./EffectsComposer3D'));
 
@@ -47,32 +47,43 @@ const FrameTimer = () => {
     };
     // `state()` gives the canvas's R3F state (camera, controls) for scripted camera moves.
     w.__caddFrame3d = { gl, measure, state: get };
+    let active = true;
+    let detach: (() => void) | undefined;
+    if (import.meta.env.DEV && new URLSearchParams(location.search).get('bench') === 'orbit') {
+      void import('../../../scripts/stress/viewportBenchmark').then(({ attachBenchmark }) => {
+        if (active) detach = attachBenchmark(get);
+      });
+    }
     return () => {
+      active = false;
+      detach?.();
       if ((w.__caddFrame3d as { gl?: unknown } | undefined)?.gl === gl) delete w.__caddFrame3d;
     };
   }, [gl, advance, get]);
   return null;
 };
 
-export const PostEffects3D = ({ children }: { children: (composerLive: boolean) => ReactNode }) => {
+export const PostEffects3D = ({ children, liveView }: { liveView: boolean; children: (composerLive: boolean) => ReactNode }) => {
   const { on, effects, bloom } = useLight3d();
   const quality = useQuality3d();
+  const automatic = useLight3dPrefs((s) => s.quality === 'auto');
+  const preview = previewMode(liveView, automatic, quality);
   const runs = on || effects !== 'off';
   const [live, setLive] = useState(false);
-  // Planting is what a small machine cannot draw in full while the view turns.
+  // Manual Laptop retains its plant-only reduction in plain views.
   const plants = usePlantsStand();
-  const lean = !runs && plants && MOVING_SCALE[quality] < 1;
+  const lean = !runs && (preview === 'adaptive' || (plants && preview === 'laptop'));
   return (
     <>
-      {import.meta.env.DEV && <FrameTimer />}
+      {import.meta.env.DEV && liveView && <FrameTimer />}
       {runs && (
         <ChunkBoundary what="3D effects">
           <Suspense fallback={on && <EarlyFrames3D />}>
-            <EffectsComposer3D mode={effects} bloom={on ? bloom : 0} daylight={on} quality={quality} onLive={setLive} />
+            <EffectsComposer3D mode={effects} bloom={on ? bloom : 0} daylight={on} quality={quality} preview={preview} onLive={setLive} />
           </Suspense>
         </ChunkBoundary>
       )}
-      {lean && <MovingPicture3D quality={quality} />}
+      {lean && <MovingPicture3D quality={quality} preview={preview} />}
       {children((live && runs) || lean)}
     </>
   );

@@ -322,7 +322,7 @@ export const Viewport3D = ({ tileId = null, picture, warm }: { tileId?: string |
         {/* Screen effects (off by default). While their composer draws the frame
             at priority 1, the gizmo's Hud draws after it at 2; at 1 the Hud
             renders the scene itself. */}
-        <PostEffects3D>{(composerLive) => seen && <Gizmo3D composerLive={composerLive} />}</PostEffects3D>
+        <PostEffects3D liveView={seen}>{(composerLive) => seen && <Gizmo3D composerLive={composerLive} />}</PostEffects3D>
         </Style3dProvider>
         </Within>
         </TileAlive>
