@@ -46,12 +46,17 @@ const useNext = (): keyof typeof NEXT => {
   return bare ? 'empty' : demo ? 'demo' : 'project';
 };
 
-/** The marketing panel: what Ownplan is, in five short user-facing points. */
+/** The marketing panel: what Ownplan is, in short user-facing points. */
 const WelcomePanel = ({ next }: { next: keyof typeof NEXT }) => (
   <div className="welcome-body">
     <div className="welcome-tag">
       Parametric architectural CAD that runs entirely in your browser — draft in 2D, model in 3D,
       lay it out on paper.
+    </div>
+    <div className="welcome-point">
+      <div className="welcome-point-title">Free for personal use and small and medium-sized businesses*</div>
+      * Businesses and organisations qualify if their whole group has fewer than 100 staff and less than USD 10 million in gross revenue over the past 12 months.{' '}
+      <a href="https://github.com/DavorPetranovic/ownplan-source/blob/main/LICENSE" target="_blank" rel="noopener noreferrer">Licence terms</a>
     </div>
     <div className="welcome-point">
       <div className="welcome-point-title">A live plan and a live model</div>
